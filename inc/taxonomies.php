@@ -156,7 +156,7 @@ class SimpleTags_Admin_Taxonomies
     {
         // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only page routing.
         if (isset($_GET['templates'])) {
-            TaxoPress_Taxonomy_Templates::render();
+            PublishPress_Taxonomies_Templates::render();
             SimpleTags_Admin::printAdminFooter();
             return;
         }
