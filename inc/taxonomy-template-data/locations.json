@@ -1,0 +1,146 @@
+{
+  "source": {
+    "name": "Unicode CLDR",
+    "url": "https://cldr.unicode.org/",
+    "version": "49",
+    "license": "Unicode-3.0",
+    "note": "Geographic regions and subregions; country-level entries are offered in Countries."
+  },
+  "terms": [
+    {
+      "id": "019",
+      "name": "Americas",
+      "parent": ""
+    },
+    {
+      "id": "021",
+      "name": "Northern America",
+      "parent": "019"
+    },
+    {
+      "id": "013",
+      "name": "Central America",
+      "parent": "019"
+    },
+    {
+      "id": "029",
+      "name": "Caribbean",
+      "parent": "019"
+    },
+    {
+      "id": "005",
+      "name": "South America",
+      "parent": "019"
+    },
+    {
+      "id": "002",
+      "name": "Africa",
+      "parent": ""
+    },
+    {
+      "id": "015",
+      "name": "Northern Africa",
+      "parent": "002"
+    },
+    {
+      "id": "011",
+      "name": "Western Africa",
+      "parent": "002"
+    },
+    {
+      "id": "017",
+      "name": "Middle Africa",
+      "parent": "002"
+    },
+    {
+      "id": "014",
+      "name": "Eastern Africa",
+      "parent": "002"
+    },
+    {
+      "id": "018",
+      "name": "Southern Africa",
+      "parent": "002"
+    },
+    {
+      "id": "150",
+      "name": "Europe",
+      "parent": ""
+    },
+    {
+      "id": "154",
+      "name": "Northern Europe",
+      "parent": "150"
+    },
+    {
+      "id": "155",
+      "name": "Western Europe",
+      "parent": "150"
+    },
+    {
+      "id": "151",
+      "name": "Eastern Europe",
+      "parent": "150"
+    },
+    {
+      "id": "039",
+      "name": "Southern Europe",
+      "parent": "150"
+    },
+    {
+      "id": "142",
+      "name": "Asia",
+      "parent": ""
+    },
+    {
+      "id": "145",
+      "name": "Western Asia",
+      "parent": "142"
+    },
+    {
+      "id": "143",
+      "name": "Central Asia",
+      "parent": "142"
+    },
+    {
+      "id": "030",
+      "name": "Eastern Asia",
+      "parent": "142"
+    },
+    {
+      "id": "034",
+      "name": "Southern Asia",
+      "parent": "142"
+    },
+    {
+      "id": "035",
+      "name": "Southeast Asia",
+      "parent": "142"
+    },
+    {
+      "id": "009",
+      "name": "Oceania",
+      "parent": ""
+    },
+    {
+      "id": "053",
+      "name": "Australasia",
+      "parent": "009"
+    },
+    {
+      "id": "054",
+      "name": "Melanesia",
+      "parent": "009"
+    },
+    {
+      "id": "057",
+      "name": "Micronesian Region",
+      "parent": "009"
+    },
+    {
+      "id": "061",
+      "name": "Polynesia",
+      "parent": "009"
+    }
+  ]
+}

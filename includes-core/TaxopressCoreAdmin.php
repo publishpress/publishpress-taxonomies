@@ -30,7 +30,7 @@ class TaxopressCoreAdmin
         add_action('taxopress_admin_class_before_assets_register', [$this, 'taxopress_load_admin_core_assets']);
         add_action('taxopress_admin_class_after_styles_enqueue', [$this, 'taxopress_load_admin_core_styles']);
         add_action('taxopress_admin_after_sidebar', [$this, 'taxopress_admin_advertising_sidebar_banner']);
-        add_action('taxopress_autoterms_after_taxonomy_field', [$this, 'taxopress_core_autoterm_additional_taxonomies_field']);
+        add_action('taxopress_autoterms_after_taxonomy_field', [$this, 'taxopress_core_autoterm_additional_taxonomies_field'], 10, 0);
         add_filter('taxopress_prepare_autoterm_data', [$this, 'taxopress_core_preserve_pro_autoterm_data'], 10, 2);
         add_action('taxopress_autoterms_after_autoterm_terms_to_use', [$this, 'taxopress_core_autoterm_terms_to_use_field']);
         add_action('taxopress_suggestterm_after_api_fields', [$this, 'taxopress_core_suggestterm_after_api_fields']);
@@ -86,7 +86,9 @@ class TaxopressCoreAdmin
 
     public function taxopress_load_admin_core_assets()
     {
-        wp_register_style('st-admin-core', STAGS_URL . '/includes-core/assets/css/core.css', array(), STAGS_VERSION, 'all');
+        $style_path = STAGS_DIR . '/includes-core/assets/css/core.css';
+        $style_version = file_exists($style_path) ? STAGS_VERSION . '.' . filemtime($style_path) : STAGS_VERSION;
+        wp_register_style('st-admin-core', STAGS_URL . '/includes-core/assets/css/core.css', array(), $style_version, 'all');
     }
 
     public function taxopress_load_admin_core_styles()
@@ -478,14 +480,14 @@ class TaxopressCoreAdmin
         <?php
     }
 
-    public function taxopress_core_autoterm_additional_taxonomies_field($options)
+    /** Render an empty, disabled preview of multi-taxonomy term generation. */
+    public function taxopress_core_autoterm_additional_taxonomies_field()
     {
-        $sample_options = array_slice(array_values((array) $options), 0, 4);
         ?>
         <tr class="taxopress-select-with-icon">
             <th scope="row">
                 <label for="taxopress-autoterm-additional-taxonomies-promo">
-                    <?php echo esc_html__('Additional taxonomies', 'simple-tags'); ?>
+                    <?php echo esc_html__('Generate terms for multiple taxonomies.', 'simple-tags'); ?>
                 </label>
             </th>
             <td>
@@ -497,11 +499,6 @@ class TaxopressCoreAdmin
                         disabled="disabled"
                         data-placeholder="<?php echo esc_attr__('Select additional taxonomies...', 'simple-tags'); ?>"
                     >
-                        <?php foreach ($sample_options as $option) : ?>
-                            <option value="<?php echo esc_attr($option['attr']); ?>" selected="selected">
-                                <?php echo esc_html($option['text']); ?>
-                            </option>
-                        <?php endforeach; ?>
                     </select>
                     <span class="pp-tooltips-library" data-toggle="tooltip">
                         <span class="dashicons dashicons-lock taxopress-select-icon" tabindex="0" role="img" aria-label="<?php echo esc_attr__('Upgrade to PublishPress Taxonomies Pro to generate separate terms for multiple taxonomies in one OpenAI request.', 'simple-tags'); ?>"></span>
@@ -855,23 +852,20 @@ class TaxopressCoreAdmin
             [ 'attr' => 'random_free', 'text' => esc_attr__('Random (Pro)', 'simple-tags') ],
             [ 'attr' => 'taxopress_term_order_free', 'text' => esc_attr__('Term Order (Pro)', 'simple-tags') ],
         ];
-        $selected_orderby = isset($current['orderby']) ? $current['orderby'] : '';
 
-        $name = isset($current['name']) ? $current['name'] : '';
-        $terms_table_url = esc_url(
-            admin_url(
-                'admin.php?page=st_terms&taxopress_terms_taxonomy=' . rawurlencode($name) . '&taxopress_pro_notice=term_order'
-            )
-        );
         ?>
             <tr>
                 <th scope="row"><?php echo esc_html__('Order terms for display by', 'simple-tags'); ?></th>
                 <td>
                     <?php foreach ($orderby_options as $option) :
-                        $is_id = ($option['attr'] === 'term_id');
-                        $disabled = $is_id ? '' : 'disabled';
-                        $blur_class = $is_id ? '' : 'taxopress-blur-option';
-                        $checked = $is_id ? 'checked="checked"' : '';
+                        $disabled = 'disabled';
+                        $blur_class = 'taxopress-blur-option';
+                        $checked = '';
+                        if ($option['attr'] === 'term_id') {
+                            $disabled = '';
+                            $blur_class = '';
+                            $checked = 'checked="checked"';
+                        }
                         ?>
                         <label style="display:block;margin-bottom:4px;" class="<?php echo esc_attr($blur_class); ?>">
                             <input type="radio"
@@ -902,14 +896,13 @@ class TaxopressCoreAdmin
                 [ 'attr' => 'asc', 'text' => esc_attr__('Ascending', 'simple-tags'), 'default' => true ],
                 [ 'attr' => 'desc', 'text' => esc_attr__('Descending', 'simple-tags') ],
             ];
-            $selected_order = isset($current['order']) ? $current['order'] : '';
+            $selected_order = !empty($current['order']) ? $current['order'] : 'asc';
             ?>
             <tr>
                 <th scope="row"><?php echo esc_html__('Order direction', 'simple-tags'); ?></th>
                 <td>
                 <?php foreach ($order_options as $option) :
-                    $is_asc = ($option['attr'] === 'asc');
-                    $checked = ($selected_order === $option['attr'] || (empty($selected_order) && $is_asc)) ? 'checked="checked"' : '';
+                    $checked = $selected_order === $option['attr'] ? 'checked="checked"' : '';
                     ?>
                     <label style="display:block;margin-bottom:4px;">
                         <input type="radio"
