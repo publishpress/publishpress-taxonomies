@@ -29,7 +29,7 @@ class PublishPress_Taxonomies_Template_View
         return add_query_arg(['page' => 'st_taxonomies', 'templates' => 1, 'taxonomy_template' => $name, 'template_setup' => $step === 'setup' ? 1 : 0], admin_url('admin.php'));
     }
 
-    /** Explain each list's scope without filling the taxonomy description. */
+    /** Supply a shared description for template cards and the setup form. */
     public static function summary($name)
     {
         $summaries = [
@@ -45,6 +45,22 @@ class PublishPress_Taxonomies_Template_View
         return $summaries[$name] ?? '';
     }
 
+    /** Describe each list's published source without implying upstream endorsement. */
+    private static function source_description($name)
+    {
+        $sources = [
+            'countries' => __('This list uses country and territory names from Unicode CLDR.', 'simple-tags'),
+            'us_states' => __('This list uses the U.S. Census Bureau state reference, including the 50 states and Washington, DC.', 'simple-tags'),
+            'locations' => __('This list uses continents and geographic subregions from Unicode CLDR.', 'simple-tags'),
+            'languages' => __('This list uses two-letter language codes from IANA and English names from Unicode CLDR.', 'simple-tags'),
+            'subjects' => __('This list uses active English topics from the official IPTC Media Topics taxonomy.', 'simple-tags'),
+            'industries' => __('This list uses the 20 broad sectors from the 2022 NAICS classification published by the U.S. Census Bureau.', 'simple-tags'),
+            'product_categories' => __('This is the official product taxonomy used by Google Shopping.', 'simple-tags'),
+            'content_categories' => __('This list uses hierarchical categories from the official IAB Tech Lab Content Taxonomy 3.1.', 'simple-tags'),
+        ];
+        return $sources[$name] ?? '';
+    }
+
     /** Browse compact cards before showing configuration fields. */
     private static function catalog($cards)
     {
@@ -55,6 +71,7 @@ class PublishPress_Taxonomies_Template_View
                 <section class="card taxonomies-template">
                     <h2><?php echo esc_html($card['label']); ?></h2>
                     <p><?php echo esc_html(self::summary($name)); ?></p>
+                    <p class="description taxonomies-template-source"><?php echo esc_html(self::source_description($name)); ?></p>
                     <?php /* translators: %d: the total terms available in a template. */ ?>
                     <p class="taxonomies-template-term-count"><?php echo esc_html(sprintf(_n('%d term available', '%d terms available', $card['data']['count'], 'simple-tags'), $card['data']['count'])); ?></p>
                     <?php self::card_actions($name, $card); ?>

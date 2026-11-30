@@ -69,6 +69,10 @@
     font-weight: 600;
 }
 
+.taxonomies-template-source {
+    margin: 0 0 12px;
+}
+
 .st-taxonomy-templates-page [hidden] {
     display: none !important;
 }

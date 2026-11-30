@@ -24,6 +24,7 @@ function esc_attr__($text, ...$args) { return htmlspecialchars($text, ENT_QUOTES
 function esc_html_e($text, ...$args) { echo esc_html__($text); }
 function esc_html($text) { return htmlspecialchars((string) $text, ENT_QUOTES); }
 function esc_attr($text) { return esc_html($text); }
+function esc_textarea($text) { return esc_html($text); }
 function esc_url($text) { return esc_html($text); }
 function wp_json_file_decode($file, $args) { return json_decode(file_get_contents($file), true, 512, JSON_THROW_ON_ERROR); }
 function is_wp_error($value) { return $value instanceof WP_Error; }
@@ -203,10 +204,10 @@ $transient_failure = true;
 check(PublishPress_Taxonomies_Templates::create('countries', ['post'])->get_error_code() === 'import_start_failed' && isset($saved['countries']) && !$terms, 'Queue failures report partial creation without deleting the taxonomy');
 reset_fixture();
 ob_start(); PublishPress_Taxonomies_Templates::render(); $html = ob_get_clean();
-check(!str_contains($html, '<form') && str_contains($html, '5595 terms available') && substr_count($html, 'Choose Template') === 8, 'Browse cards show counts and choices without eight configuration forms');
+check(!str_contains($html, '<form') && str_contains($html, '5595 terms available') && substr_count($html, 'Choose Template') === 8 && substr_count($html, 'class="description taxonomies-template-source"') === 8 && str_contains($html, 'This is the official product taxonomy used by Google Shopping.'), 'Browse cards show their counts, choices, and published sources without configuration forms');
 $_GET = ['taxonomy_template' => 'countries', 'template_setup' => 1];
 ob_start(); PublishPress_Taxonomies_Templates::render(); $html = ob_get_clean();
-check(substr_count($html, '<form') === 1 && substr_count($html, 'Description (optional)') === 1, 'Only the chosen template has settings; description remains optional');
+check(substr_count($html, '<form') === 1 && str_contains($html, '>Description</label>') && !str_contains($html, 'Description (optional)') && str_contains($html, 'rows="3">Countries and territories around the world.</textarea>'), 'The chosen template has one setup form with a prefilled, editable description');
 check(str_contains($html, 'min="1" max="249" step="1"') && str_contains($html, 'Create Countries and Territories and import 249 terms'), 'Setup shows exact limits and an explicit primary action');
 check(substr_count($html, '<li data-position=') === 10 && !str_contains($html, 'taxonomies-template-source') && !str_contains($html, 'Keep this page'), 'Preview stays bounded and source links and warnings stay removed');
 $_POST = ['taxonomy_template' => ['bad'], 'post_types' => [['bad']], 'template_descriptions' => ['countries' => ['bad']], 'template_visibility' => ['countries' => ['bad']]];
@@ -259,7 +260,7 @@ $state = finish_import('product_categories');
 check($state['created'] === 7 && $state['existing'] === 53 && count($terms) === 60, 'A larger later import reuses earlier terms');
 $_GET = ['taxonomy_template' => 'product_categories', 'template_setup' => 1];
 ob_start(); PublishPress_Taxonomies_Templates::render(); $html = ob_get_clean();
-check(!str_contains($html, 'Description (optional)') && !str_contains($html, 'name="post_types[]"') && str_contains($html, 'Import 5595 terms'), 'Importing into an existing taxonomy only shows import options');
+check(!str_contains($html, 'name="template_descriptions[') && !str_contains($html, 'name="post_types[]"') && str_contains($html, 'Import 5595 terms'), 'Importing into an existing taxonomy only shows import options');
 PublishPress_Taxonomies_Template_Import::start('product_categories', ['restart' => true, 'term_count' => 5]);
 ob_start(); PublishPress_Taxonomies_Templates::render(); $html = ob_get_clean();
 check(str_contains($html, 'Resume import') && !str_contains($html, '<form') && !str_contains($html, 'Restart import'), 'An unfinished import shows recovery rather than competing setup or restart controls');

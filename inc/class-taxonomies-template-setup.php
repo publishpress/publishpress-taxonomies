@@ -71,8 +71,8 @@ class PublishPress_Taxonomies_Template_Setup
             </select>
         </div>
         <div class="taxonomies-template-description">
-            <label for="template-description"><?php esc_html_e('Description (optional)', 'simple-tags'); ?></label>
-            <textarea id="template-description" name="template_descriptions[<?php echo esc_attr($name); ?>]" rows="3"></textarea>
+            <label for="template-description"><?php esc_html_e('Description', 'simple-tags'); ?></label>
+            <textarea id="template-description" name="template_descriptions[<?php echo esc_attr($name); ?>]" rows="3"><?php echo esc_textarea(PublishPress_Taxonomies_Template_View::summary($name)); ?></textarea>
         </div>
         <label class="taxonomies-template-include-terms"><input class="taxonomies-template-include-checkbox" type="checkbox" name="template_terms[<?php echo esc_attr($name); ?>]" value="1" checked> <?php esc_html_e('Import terms with this taxonomy', 'simple-tags'); ?></label>
         <?php

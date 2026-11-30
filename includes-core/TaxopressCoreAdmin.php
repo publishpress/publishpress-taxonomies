@@ -30,7 +30,7 @@ class TaxopressCoreAdmin
         add_action('taxopress_admin_class_before_assets_register', [$this, 'taxopress_load_admin_core_assets']);
         add_action('taxopress_admin_class_after_styles_enqueue', [$this, 'taxopress_load_admin_core_styles']);
         add_action('taxopress_admin_after_sidebar', [$this, 'taxopress_admin_advertising_sidebar_banner']);
-        add_action('taxopress_autoterms_after_taxonomy_field', [$this, 'taxopress_core_autoterm_additional_taxonomies_field']);
+        add_action('taxopress_autoterms_after_taxonomy_field', [$this, 'taxopress_core_autoterm_additional_taxonomies_field'], 10, 0);
         add_filter('taxopress_prepare_autoterm_data', [$this, 'taxopress_core_preserve_pro_autoterm_data'], 10, 2);
         add_action('taxopress_autoterms_after_autoterm_terms_to_use', [$this, 'taxopress_core_autoterm_terms_to_use_field']);
         add_action('taxopress_suggestterm_after_api_fields', [$this, 'taxopress_core_suggestterm_after_api_fields']);
@@ -480,14 +480,14 @@ class TaxopressCoreAdmin
         <?php
     }
 
-    public function taxopress_core_autoterm_additional_taxonomies_field($options)
+    /** Render an empty, disabled preview of multi-taxonomy term generation. */
+    public function taxopress_core_autoterm_additional_taxonomies_field()
     {
-        $sample_options = array_slice(array_values((array) $options), 0, 4);
         ?>
         <tr class="taxopress-select-with-icon">
             <th scope="row">
                 <label for="taxopress-autoterm-additional-taxonomies-promo">
-                    <?php echo esc_html__('Additional taxonomies', 'simple-tags'); ?>
+                    <?php echo esc_html__('Generate terms for multiple taxonomies.', 'simple-tags'); ?>
                 </label>
             </th>
             <td>
@@ -499,11 +499,6 @@ class TaxopressCoreAdmin
                         disabled="disabled"
                         data-placeholder="<?php echo esc_attr__('Select additional taxonomies...', 'simple-tags'); ?>"
                     >
-                        <?php foreach ($sample_options as $option) : ?>
-                            <option value="<?php echo esc_attr($option['attr']); ?>" selected="selected">
-                                <?php echo esc_html($option['text']); ?>
-                            </option>
-                        <?php endforeach; ?>
                     </select>
                     <span class="pp-tooltips-library" data-toggle="tooltip">
                         <span class="dashicons dashicons-lock taxopress-select-icon" tabindex="0" role="img" aria-label="<?php echo esc_attr__('Upgrade to PublishPress Taxonomies Pro to generate separate terms for multiple taxonomies in one OpenAI request.', 'simple-tags'); ?>"></span>
