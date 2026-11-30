@@ -728,15 +728,15 @@ class SimpleTags_Autoterms
                                                 }
                                             }
 
-                                            echo '<tr valign="top"><th scope="row"><label>' . esc_html__(
+                                            echo '<tr valign="top"><th scope="row" id="taxonomies-autoterm-post-types-label">' . esc_html__(
                                                 'Post Types to scan:',
                                                 'simple-tags'
-                                            ) . '</label> </th><td>
-                                                    <table class="visbile-table">';
+                                            ) . '</th><td>
+                                                    <div class="auto-terms-options-wrap checkbox" role="group" aria-labelledby="taxonomies-autoterm-post-types-label">';
                                             foreach ($term_auto_locations as $key => $value) {
 
 
-                                                echo '<tr valign="top"><th scope="row"><label for="' . esc_attr($key) . '">' . esc_html($value) . '</label></th><td>';
+                                                echo '<div>';
                                                 // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
                                                 echo $ui->get_check_input([
                                                     'checkvalue' => esc_attr($key),
@@ -744,15 +744,15 @@ class SimpleTags_Autoterms
                                                     'name'       => esc_attr($key),
                                                     'namearray'  => 'post_types',
                                                     'textvalue'  => esc_attr($key),
-                                                    'labeltext'  => "",
+                                                    'labeltext'  => esc_html($value),
                                                     'wrap'       => false,
                                                 ]);
 
-                                                echo '</td></tr>';
+                                                echo '</div>';
 
 
                                             }
-                                            echo '</table></td></tr>';
+                                            echo '</div></td></tr>';
 
                                             if (taxopress_is_pro_version() && taxopress_is_synonyms_enabled()) {
                                                 $select = [

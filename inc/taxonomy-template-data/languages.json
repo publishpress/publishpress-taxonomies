@@ -1,0 +1,931 @@
+{
+  "source": {
+    "name": "Unicode CLDR",
+    "url": "https://cldr.unicode.org/",
+    "version": "49",
+    "license": "Unicode-3.0",
+    "note": "Current two-letter language subtags from the IANA Language Subtag Registry; English display names from CLDR."
+  },
+  "terms": [
+    {
+      "id": "ab",
+      "name": "Abkhazian",
+      "parent": ""
+    },
+    {
+      "id": "aa",
+      "name": "Afar",
+      "parent": ""
+    },
+    {
+      "id": "af",
+      "name": "Afrikaans",
+      "parent": ""
+    },
+    {
+      "id": "ak",
+      "name": "Akan",
+      "parent": ""
+    },
+    {
+      "id": "sq",
+      "name": "Albanian",
+      "parent": ""
+    },
+    {
+      "id": "am",
+      "name": "Amharic",
+      "parent": ""
+    },
+    {
+      "id": "ar",
+      "name": "Arabic",
+      "parent": ""
+    },
+    {
+      "id": "an",
+      "name": "Aragonese",
+      "parent": ""
+    },
+    {
+      "id": "hy",
+      "name": "Armenian",
+      "parent": ""
+    },
+    {
+      "id": "as",
+      "name": "Assamese",
+      "parent": ""
+    },
+    {
+      "id": "av",
+      "name": "Avaric",
+      "parent": ""
+    },
+    {
+      "id": "ae",
+      "name": "Avestan",
+      "parent": ""
+    },
+    {
+      "id": "ay",
+      "name": "Aymara",
+      "parent": ""
+    },
+    {
+      "id": "az",
+      "name": "Azerbaijani",
+      "parent": ""
+    },
+    {
+      "id": "bm",
+      "name": "Bambara",
+      "parent": ""
+    },
+    {
+      "id": "bn",
+      "name": "Bangla",
+      "parent": ""
+    },
+    {
+      "id": "ba",
+      "name": "Bashkir",
+      "parent": ""
+    },
+    {
+      "id": "eu",
+      "name": "Basque",
+      "parent": ""
+    },
+    {
+      "id": "be",
+      "name": "Belarusian",
+      "parent": ""
+    },
+    {
+      "id": "bi",
+      "name": "Bislama",
+      "parent": ""
+    },
+    {
+      "id": "bs",
+      "name": "Bosnian",
+      "parent": ""
+    },
+    {
+      "id": "br",
+      "name": "Breton",
+      "parent": ""
+    },
+    {
+      "id": "bg",
+      "name": "Bulgarian",
+      "parent": ""
+    },
+    {
+      "id": "my",
+      "name": "Burmese",
+      "parent": ""
+    },
+    {
+      "id": "ca",
+      "name": "Catalan",
+      "parent": ""
+    },
+    {
+      "id": "ch",
+      "name": "Chamorro",
+      "parent": ""
+    },
+    {
+      "id": "ce",
+      "name": "Chechen",
+      "parent": ""
+    },
+    {
+      "id": "zh",
+      "name": "Chinese",
+      "parent": ""
+    },
+    {
+      "id": "cu",
+      "name": "Church Slavic",
+      "parent": ""
+    },
+    {
+      "id": "cv",
+      "name": "Chuvash",
+      "parent": ""
+    },
+    {
+      "id": "kw",
+      "name": "Cornish",
+      "parent": ""
+    },
+    {
+      "id": "co",
+      "name": "Corsican",
+      "parent": ""
+    },
+    {
+      "id": "cr",
+      "name": "Cree",
+      "parent": ""
+    },
+    {
+      "id": "hr",
+      "name": "Croatian",
+      "parent": ""
+    },
+    {
+      "id": "cs",
+      "name": "Czech",
+      "parent": ""
+    },
+    {
+      "id": "da",
+      "name": "Danish",
+      "parent": ""
+    },
+    {
+      "id": "dv",
+      "name": "Divehi",
+      "parent": ""
+    },
+    {
+      "id": "nl",
+      "name": "Dutch",
+      "parent": ""
+    },
+    {
+      "id": "dz",
+      "name": "Dzongkha",
+      "parent": ""
+    },
+    {
+      "id": "en",
+      "name": "English",
+      "parent": ""
+    },
+    {
+      "id": "eo",
+      "name": "Esperanto",
+      "parent": ""
+    },
+    {
+      "id": "et",
+      "name": "Estonian",
+      "parent": ""
+    },
+    {
+      "id": "ee",
+      "name": "Ewe",
+      "parent": ""
+    },
+    {
+      "id": "fo",
+      "name": "Faroese",
+      "parent": ""
+    },
+    {
+      "id": "fj",
+      "name": "Fijian",
+      "parent": ""
+    },
+    {
+      "id": "fi",
+      "name": "Finnish",
+      "parent": ""
+    },
+    {
+      "id": "fr",
+      "name": "French",
+      "parent": ""
+    },
+    {
+      "id": "ff",
+      "name": "Fula",
+      "parent": ""
+    },
+    {
+      "id": "gl",
+      "name": "Galician",
+      "parent": ""
+    },
+    {
+      "id": "lg",
+      "name": "Ganda",
+      "parent": ""
+    },
+    {
+      "id": "ka",
+      "name": "Georgian",
+      "parent": ""
+    },
+    {
+      "id": "de",
+      "name": "German",
+      "parent": ""
+    },
+    {
+      "id": "el",
+      "name": "Greek",
+      "parent": ""
+    },
+    {
+      "id": "gn",
+      "name": "Guarani",
+      "parent": ""
+    },
+    {
+      "id": "gu",
+      "name": "Gujarati",
+      "parent": ""
+    },
+    {
+      "id": "ht",
+      "name": "Haitian Creole",
+      "parent": ""
+    },
+    {
+      "id": "ha",
+      "name": "Hausa",
+      "parent": ""
+    },
+    {
+      "id": "he",
+      "name": "Hebrew",
+      "parent": ""
+    },
+    {
+      "id": "hz",
+      "name": "Herero",
+      "parent": ""
+    },
+    {
+      "id": "hi",
+      "name": "Hindi",
+      "parent": ""
+    },
+    {
+      "id": "ho",
+      "name": "Hiri Motu",
+      "parent": ""
+    },
+    {
+      "id": "hu",
+      "name": "Hungarian",
+      "parent": ""
+    },
+    {
+      "id": "is",
+      "name": "Icelandic",
+      "parent": ""
+    },
+    {
+      "id": "io",
+      "name": "Ido",
+      "parent": ""
+    },
+    {
+      "id": "ig",
+      "name": "Igbo",
+      "parent": ""
+    },
+    {
+      "id": "id",
+      "name": "Indonesian",
+      "parent": ""
+    },
+    {
+      "id": "ia",
+      "name": "Interlingua",
+      "parent": ""
+    },
+    {
+      "id": "ie",
+      "name": "Interlingue",
+      "parent": ""
+    },
+    {
+      "id": "iu",
+      "name": "Inuktitut",
+      "parent": ""
+    },
+    {
+      "id": "ik",
+      "name": "Inupiaq",
+      "parent": ""
+    },
+    {
+      "id": "ga",
+      "name": "Irish",
+      "parent": ""
+    },
+    {
+      "id": "it",
+      "name": "Italian",
+      "parent": ""
+    },
+    {
+      "id": "ja",
+      "name": "Japanese",
+      "parent": ""
+    },
+    {
+      "id": "jv",
+      "name": "Javanese",
+      "parent": ""
+    },
+    {
+      "id": "kl",
+      "name": "Kalaallisut",
+      "parent": ""
+    },
+    {
+      "id": "kn",
+      "name": "Kannada",
+      "parent": ""
+    },
+    {
+      "id": "kr",
+      "name": "Kanuri",
+      "parent": ""
+    },
+    {
+      "id": "ks",
+      "name": "Kashmiri",
+      "parent": ""
+    },
+    {
+      "id": "kk",
+      "name": "Kazakh",
+      "parent": ""
+    },
+    {
+      "id": "km",
+      "name": "Khmer",
+      "parent": ""
+    },
+    {
+      "id": "ki",
+      "name": "Kikuyu",
+      "parent": ""
+    },
+    {
+      "id": "rw",
+      "name": "Kinyarwanda",
+      "parent": ""
+    },
+    {
+      "id": "kv",
+      "name": "Komi",
+      "parent": ""
+    },
+    {
+      "id": "kg",
+      "name": "Kongo",
+      "parent": ""
+    },
+    {
+      "id": "ko",
+      "name": "Korean",
+      "parent": ""
+    },
+    {
+      "id": "kj",
+      "name": "Kuanyama",
+      "parent": ""
+    },
+    {
+      "id": "ku",
+      "name": "Kurdish",
+      "parent": ""
+    },
+    {
+      "id": "ky",
+      "name": "Kyrgyz",
+      "parent": ""
+    },
+    {
+      "id": "lo",
+      "name": "Lao",
+      "parent": ""
+    },
+    {
+      "id": "la",
+      "name": "Latin",
+      "parent": ""
+    },
+    {
+      "id": "lv",
+      "name": "Latvian",
+      "parent": ""
+    },
+    {
+      "id": "li",
+      "name": "Limburgish",
+      "parent": ""
+    },
+    {
+      "id": "ln",
+      "name": "Lingala",
+      "parent": ""
+    },
+    {
+      "id": "lt",
+      "name": "Lithuanian",
+      "parent": ""
+    },
+    {
+      "id": "lu",
+      "name": "Luba-Katanga",
+      "parent": ""
+    },
+    {
+      "id": "lb",
+      "name": "Luxembourgish",
+      "parent": ""
+    },
+    {
+      "id": "mk",
+      "name": "Macedonian",
+      "parent": ""
+    },
+    {
+      "id": "mg",
+      "name": "Malagasy",
+      "parent": ""
+    },
+    {
+      "id": "ms",
+      "name": "Malay",
+      "parent": ""
+    },
+    {
+      "id": "ml",
+      "name": "Malayalam",
+      "parent": ""
+    },
+    {
+      "id": "mt",
+      "name": "Maltese",
+      "parent": ""
+    },
+    {
+      "id": "gv",
+      "name": "Manx",
+      "parent": ""
+    },
+    {
+      "id": "mi",
+      "name": "Māori",
+      "parent": ""
+    },
+    {
+      "id": "mr",
+      "name": "Marathi",
+      "parent": ""
+    },
+    {
+      "id": "mh",
+      "name": "Marshallese",
+      "parent": ""
+    },
+    {
+      "id": "mn",
+      "name": "Mongolian",
+      "parent": ""
+    },
+    {
+      "id": "na",
+      "name": "Nauru",
+      "parent": ""
+    },
+    {
+      "id": "nv",
+      "name": "Navajo",
+      "parent": ""
+    },
+    {
+      "id": "ng",
+      "name": "Ndonga",
+      "parent": ""
+    },
+    {
+      "id": "ne",
+      "name": "Nepali",
+      "parent": ""
+    },
+    {
+      "id": "nd",
+      "name": "North Ndebele",
+      "parent": ""
+    },
+    {
+      "id": "se",
+      "name": "Northern Sami",
+      "parent": ""
+    },
+    {
+      "id": "no",
+      "name": "Norwegian",
+      "parent": ""
+    },
+    {
+      "id": "nb",
+      "name": "Norwegian Bokmål",
+      "parent": ""
+    },
+    {
+      "id": "nn",
+      "name": "Norwegian Nynorsk",
+      "parent": ""
+    },
+    {
+      "id": "ny",
+      "name": "Nyanja",
+      "parent": ""
+    },
+    {
+      "id": "oc",
+      "name": "Occitan",
+      "parent": ""
+    },
+    {
+      "id": "or",
+      "name": "Odia",
+      "parent": ""
+    },
+    {
+      "id": "oj",
+      "name": "Ojibwa",
+      "parent": ""
+    },
+    {
+      "id": "om",
+      "name": "Oromo",
+      "parent": ""
+    },
+    {
+      "id": "os",
+      "name": "Ossetic",
+      "parent": ""
+    },
+    {
+      "id": "pi",
+      "name": "Pali",
+      "parent": ""
+    },
+    {
+      "id": "ps",
+      "name": "Pashto",
+      "parent": ""
+    },
+    {
+      "id": "fa",
+      "name": "Persian",
+      "parent": ""
+    },
+    {
+      "id": "pl",
+      "name": "Polish",
+      "parent": ""
+    },
+    {
+      "id": "pt",
+      "name": "Portuguese",
+      "parent": ""
+    },
+    {
+      "id": "pa",
+      "name": "Punjabi",
+      "parent": ""
+    },
+    {
+      "id": "qu",
+      "name": "Quechua",
+      "parent": ""
+    },
+    {
+      "id": "ro",
+      "name": "Romanian",
+      "parent": ""
+    },
+    {
+      "id": "rm",
+      "name": "Romansh",
+      "parent": ""
+    },
+    {
+      "id": "rn",
+      "name": "Rundi",
+      "parent": ""
+    },
+    {
+      "id": "ru",
+      "name": "Russian",
+      "parent": ""
+    },
+    {
+      "id": "sm",
+      "name": "Samoan",
+      "parent": ""
+    },
+    {
+      "id": "sg",
+      "name": "Sango",
+      "parent": ""
+    },
+    {
+      "id": "sa",
+      "name": "Sanskrit",
+      "parent": ""
+    },
+    {
+      "id": "sc",
+      "name": "Sardinian",
+      "parent": ""
+    },
+    {
+      "id": "gd",
+      "name": "Scottish Gaelic",
+      "parent": ""
+    },
+    {
+      "id": "sr",
+      "name": "Serbian",
+      "parent": ""
+    },
+    {
+      "id": "sh",
+      "name": "Serbo-Croatian",
+      "parent": ""
+    },
+    {
+      "id": "sn",
+      "name": "Shona",
+      "parent": ""
+    },
+    {
+      "id": "ii",
+      "name": "Sichuan Yi",
+      "parent": ""
+    },
+    {
+      "id": "sd",
+      "name": "Sindhi",
+      "parent": ""
+    },
+    {
+      "id": "si",
+      "name": "Sinhala",
+      "parent": ""
+    },
+    {
+      "id": "sk",
+      "name": "Slovak",
+      "parent": ""
+    },
+    {
+      "id": "sl",
+      "name": "Slovenian",
+      "parent": ""
+    },
+    {
+      "id": "so",
+      "name": "Somali",
+      "parent": ""
+    },
+    {
+      "id": "nr",
+      "name": "South Ndebele",
+      "parent": ""
+    },
+    {
+      "id": "st",
+      "name": "Southern Sotho",
+      "parent": ""
+    },
+    {
+      "id": "es",
+      "name": "Spanish",
+      "parent": ""
+    },
+    {
+      "id": "su",
+      "name": "Sundanese",
+      "parent": ""
+    },
+    {
+      "id": "sw",
+      "name": "Swahili",
+      "parent": ""
+    },
+    {
+      "id": "ss",
+      "name": "Swati",
+      "parent": ""
+    },
+    {
+      "id": "sv",
+      "name": "Swedish",
+      "parent": ""
+    },
+    {
+      "id": "tl",
+      "name": "Tagalog",
+      "parent": ""
+    },
+    {
+      "id": "ty",
+      "name": "Tahitian",
+      "parent": ""
+    },
+    {
+      "id": "tg",
+      "name": "Tajik",
+      "parent": ""
+    },
+    {
+      "id": "ta",
+      "name": "Tamil",
+      "parent": ""
+    },
+    {
+      "id": "tt",
+      "name": "Tatar",
+      "parent": ""
+    },
+    {
+      "id": "te",
+      "name": "Telugu",
+      "parent": ""
+    },
+    {
+      "id": "th",
+      "name": "Thai",
+      "parent": ""
+    },
+    {
+      "id": "bo",
+      "name": "Tibetan",
+      "parent": ""
+    },
+    {
+      "id": "ti",
+      "name": "Tigrinya",
+      "parent": ""
+    },
+    {
+      "id": "to",
+      "name": "Tongan",
+      "parent": ""
+    },
+    {
+      "id": "ts",
+      "name": "Tsonga",
+      "parent": ""
+    },
+    {
+      "id": "tn",
+      "name": "Tswana",
+      "parent": ""
+    },
+    {
+      "id": "tr",
+      "name": "Turkish",
+      "parent": ""
+    },
+    {
+      "id": "tk",
+      "name": "Turkmen",
+      "parent": ""
+    },
+    {
+      "id": "tw",
+      "name": "Twi",
+      "parent": ""
+    },
+    {
+      "id": "uk",
+      "name": "Ukrainian",
+      "parent": ""
+    },
+    {
+      "id": "ur",
+      "name": "Urdu",
+      "parent": ""
+    },
+    {
+      "id": "ug",
+      "name": "Uyghur",
+      "parent": ""
+    },
+    {
+      "id": "uz",
+      "name": "Uzbek",
+      "parent": ""
+    },
+    {
+      "id": "ve",
+      "name": "Venda",
+      "parent": ""
+    },
+    {
+      "id": "vi",
+      "name": "Vietnamese",
+      "parent": ""
+    },
+    {
+      "id": "vo",
+      "name": "Volapük",
+      "parent": ""
+    },
+    {
+      "id": "wa",
+      "name": "Walloon",
+      "parent": ""
+    },
+    {
+      "id": "cy",
+      "name": "Welsh",
+      "parent": ""
+    },
+    {
+      "id": "fy",
+      "name": "Western Frisian",
+      "parent": ""
+    },
+    {
+      "id": "wo",
+      "name": "Wolof",
+      "parent": ""
+    },
+    {
+      "id": "xh",
+      "name": "Xhosa",
+      "parent": ""
+    },
+    {
+      "id": "yi",
+      "name": "Yiddish",
+      "parent": ""
+    },
+    {
+      "id": "yo",
+      "name": "Yoruba",
+      "parent": ""
+    },
+    {
+      "id": "za",
+      "name": "Zhuang",
+      "parent": ""
+    },
+    {
+      "id": "zu",
+      "name": "Zulu",
+      "parent": ""
+    }
+  ]
+}
