@@ -1,0 +1,111 @@
+{
+  "source": {
+    "name": "U.S. Census Bureau: NAICS",
+    "url": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+    "version": "2022 sectors",
+    "license": "U.S. government public domain",
+    "note": "The 20 top-level NAICS sectors; not the full six-digit industry classification."
+  },
+  "terms": [
+    {
+      "id": "11",
+      "name": "Agriculture, Forestry, Fishing and Hunting",
+      "parent": ""
+    },
+    {
+      "id": "21",
+      "name": "Mining, Quarrying, and Oil and Gas Extraction",
+      "parent": ""
+    },
+    {
+      "id": "22",
+      "name": "Utilities",
+      "parent": ""
+    },
+    {
+      "id": "23",
+      "name": "Construction",
+      "parent": ""
+    },
+    {
+      "id": "31-33",
+      "name": "Manufacturing",
+      "parent": ""
+    },
+    {
+      "id": "42",
+      "name": "Wholesale Trade",
+      "parent": ""
+    },
+    {
+      "id": "44-45",
+      "name": "Retail Trade",
+      "parent": ""
+    },
+    {
+      "id": "48-49",
+      "name": "Transportation and Warehousing",
+      "parent": ""
+    },
+    {
+      "id": "51",
+      "name": "Information",
+      "parent": ""
+    },
+    {
+      "id": "52",
+      "name": "Finance and Insurance",
+      "parent": ""
+    },
+    {
+      "id": "53",
+      "name": "Real Estate and Rental and Leasing",
+      "parent": ""
+    },
+    {
+      "id": "54",
+      "name": "Professional, Scientific, and Technical Services",
+      "parent": ""
+    },
+    {
+      "id": "55",
+      "name": "Management of Companies and Enterprises",
+      "parent": ""
+    },
+    {
+      "id": "56",
+      "name": "Administrative and Support and Waste Management and Remediation Services",
+      "parent": ""
+    },
+    {
+      "id": "61",
+      "name": "Educational Services",
+      "parent": ""
+    },
+    {
+      "id": "62",
+      "name": "Health Care and Social Assistance",
+      "parent": ""
+    },
+    {
+      "id": "71",
+      "name": "Arts, Entertainment, and Recreation",
+      "parent": ""
+    },
+    {
+      "id": "72",
+      "name": "Accommodation and Food Services",
+      "parent": ""
+    },
+    {
+      "id": "81",
+      "name": "Other Services (except Public Administration)",
+      "parent": ""
+    },
+    {
+      "id": "92",
+      "name": "Public Administration",
+      "parent": ""
+    }
+  ]
+}
