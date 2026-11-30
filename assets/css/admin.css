@@ -2743,7 +2743,7 @@ ul.st-taxonomy-tab li a:focus-visible {
 .st-manage-terms-page .simple-tags-nav-tab-wrapper {
     display: flex;
     flex-wrap: wrap;
-    gap: 4px;
+    gap: 10px 4px;
     margin: 24px 0 0;
     padding: 0;
     border-bottom: 1px solid #c3c4c7;

@@ -1,0 +1,42 @@
+{
+  "countries": {
+    "count": 249,
+    "has_parents": false,
+    "sha256": "733c626acd8cbe563ccefa4f73dc1ed4d8c785b6fc71e1901baefefcf5f0eaa9"
+  },
+  "locations": {
+    "count": 27,
+    "has_parents": true,
+    "sha256": "bc52699d88cc573b985231c6c6becb003cf9675f7405e97e70b4cdb59db05adf"
+  },
+  "us_states": {
+    "count": 51,
+    "has_parents": false,
+    "sha256": "7f40d6df756a950405f8581138f07237e2d9402bf2f6052b7ffdb76e91c4dbdf"
+  },
+  "languages": {
+    "count": 184,
+    "has_parents": false,
+    "sha256": "1e21aa1409412c60e873d3f43974a5cae931f1238d1fe729581b0288de9656f3"
+  },
+  "industries": {
+    "count": 20,
+    "has_parents": false,
+    "sha256": "d71ed1867bf49adba309a3d366bf956b9f392fd69275d5e24c37477825353289"
+  },
+  "subjects": {
+    "count": 1059,
+    "has_parents": true,
+    "sha256": "7c52f0a11345251cf9c7267b98c2bd354f801f725840579f939af9ba322f8098"
+  },
+  "product_categories": {
+    "count": 5595,
+    "has_parents": true,
+    "sha256": "44368cae1827c289740e47584fa6de467b3f19bd56e19a45cdff98e2372da079"
+  },
+  "content_categories": {
+    "count": 704,
+    "has_parents": true,
+    "sha256": "e041552c5216b5e93ee0ed30745e898ff95de7f5d02ea6857ca2e2fba1164b77"
+  }
+}

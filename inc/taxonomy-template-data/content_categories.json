@@ -1,0 +1,3531 @@
+{
+  "source": {
+    "name": "IAB Tech Lab Content Taxonomy",
+    "url": "https://iabtechlab.com/standards/content-taxonomy/",
+    "version": "3.1",
+    "license": "https://creativecommons.org/licenses/by/3.0/",
+    "note": "Tiered aboutness categories. Descriptive vectors are not imported."
+  },
+  "terms": [
+    {
+      "id": "150",
+      "name": "Attractions",
+      "parent": ""
+    },
+    {
+      "id": "151",
+      "name": "Amusement and Theme Parks",
+      "parent": "150"
+    },
+    {
+      "id": "179",
+      "name": "Bars & Restaurants",
+      "parent": "150"
+    },
+    {
+      "id": "181",
+      "name": "Casinos & Gambling",
+      "parent": "150"
+    },
+    {
+      "id": "153",
+      "name": "Historic Site and Landmark Tours",
+      "parent": "150"
+    },
+    {
+      "id": "154",
+      "name": "Malls & Shopping Centers",
+      "parent": "150"
+    },
+    {
+      "id": "155",
+      "name": "Museums & Galleries",
+      "parent": "150"
+    },
+    {
+      "id": "158",
+      "name": "Nightclubs",
+      "parent": "150"
+    },
+    {
+      "id": "159",
+      "name": "Outdoor Activities",
+      "parent": "150"
+    },
+    {
+      "id": "160",
+      "name": "Parks & Nature",
+      "parent": "150"
+    },
+    {
+      "id": "177",
+      "name": "Theater Venues",
+      "parent": "150"
+    },
+    {
+      "id": "178",
+      "name": "Zoos & Aquariums",
+      "parent": "150"
+    },
+    {
+      "id": "1",
+      "name": "Automotive",
+      "parent": ""
+    },
+    {
+      "id": "2",
+      "name": "Auto Body Styles",
+      "parent": "1"
+    },
+    {
+      "id": "3",
+      "name": "Commercial Trucks",
+      "parent": "2"
+    },
+    {
+      "id": "8",
+      "name": "Convertible",
+      "parent": "2"
+    },
+    {
+      "id": "9",
+      "name": "Coupe",
+      "parent": "2"
+    },
+    {
+      "id": "10",
+      "name": "Crossover",
+      "parent": "2"
+    },
+    {
+      "id": "11",
+      "name": "Hatchback",
+      "parent": "2"
+    },
+    {
+      "id": "12",
+      "name": "Microcar",
+      "parent": "2"
+    },
+    {
+      "id": "13",
+      "name": "Minivan",
+      "parent": "2"
+    },
+    {
+      "id": "14",
+      "name": "Off-Road Vehicles",
+      "parent": "2"
+    },
+    {
+      "id": "15",
+      "name": "Pickup Trucks",
+      "parent": "2"
+    },
+    {
+      "id": "4",
+      "name": "Sedan",
+      "parent": "2"
+    },
+    {
+      "id": "5",
+      "name": "Station Wagon",
+      "parent": "2"
+    },
+    {
+      "id": "6",
+      "name": "SUV",
+      "parent": "2"
+    },
+    {
+      "id": "7",
+      "name": "Van",
+      "parent": "2"
+    },
+    {
+      "id": "30",
+      "name": "Auto Buying and Selling",
+      "parent": "1"
+    },
+    {
+      "id": "31",
+      "name": "Auto Insurance",
+      "parent": "1"
+    },
+    {
+      "id": "32",
+      "name": "Auto Parts",
+      "parent": "1"
+    },
+    {
+      "id": "33",
+      "name": "Auto Recalls",
+      "parent": "1"
+    },
+    {
+      "id": "41",
+      "name": "Auto Rentals",
+      "parent": "1"
+    },
+    {
+      "id": "34",
+      "name": "Auto Repair",
+      "parent": "1"
+    },
+    {
+      "id": "35",
+      "name": "Auto Safety",
+      "parent": "1"
+    },
+    {
+      "id": "36",
+      "name": "Auto Shows",
+      "parent": "1"
+    },
+    {
+      "id": "37",
+      "name": "Auto Technology",
+      "parent": "1"
+    },
+    {
+      "id": "38",
+      "name": "Auto Infotainment Technologies",
+      "parent": "37"
+    },
+    {
+      "id": "39",
+      "name": "Auto Navigation Systems",
+      "parent": "37"
+    },
+    {
+      "id": "40",
+      "name": "Auto Safety Technologies",
+      "parent": "37"
+    },
+    {
+      "id": "16",
+      "name": "Auto Type",
+      "parent": "1"
+    },
+    {
+      "id": "17",
+      "name": "Budget Cars",
+      "parent": "16"
+    },
+    {
+      "id": "18",
+      "name": "Certified Pre-Owned Cars",
+      "parent": "16"
+    },
+    {
+      "id": "19",
+      "name": "Classic Cars",
+      "parent": "16"
+    },
+    {
+      "id": "20",
+      "name": "Concept Cars",
+      "parent": "16"
+    },
+    {
+      "id": "21",
+      "name": "Driverless Cars",
+      "parent": "16"
+    },
+    {
+      "id": "22",
+      "name": "Green Vehicles",
+      "parent": "16"
+    },
+    {
+      "id": "23",
+      "name": "Luxury Cars",
+      "parent": "16"
+    },
+    {
+      "id": "24",
+      "name": "Performance Cars",
+      "parent": "16"
+    },
+    {
+      "id": "25",
+      "name": "Car Culture",
+      "parent": "1"
+    },
+    {
+      "id": "26",
+      "name": "Dash Cam Videos",
+      "parent": "1"
+    },
+    {
+      "id": "27",
+      "name": "Motorcycles",
+      "parent": "1"
+    },
+    {
+      "id": "28",
+      "name": "Road-Side Assistance",
+      "parent": "1"
+    },
+    {
+      "id": "29",
+      "name": "Scooters",
+      "parent": "1"
+    },
+    {
+      "id": "42",
+      "name": "Books and Literature",
+      "parent": ""
+    },
+    {
+      "id": "43",
+      "name": "Art and Photography",
+      "parent": "42"
+    },
+    {
+      "id": "46",
+      "name": "Comics and Graphic Novels",
+      "parent": "42"
+    },
+    {
+      "id": "48",
+      "name": "Fiction",
+      "parent": "42"
+    },
+    {
+      "id": "49",
+      "name": "Poetry",
+      "parent": "42"
+    },
+    {
+      "id": "52",
+      "name": "Business and Finance",
+      "parent": ""
+    },
+    {
+      "id": "53",
+      "name": "Business",
+      "parent": "52"
+    },
+    {
+      "id": "54",
+      "name": "Business Accounting & Finance",
+      "parent": "53"
+    },
+    {
+      "id": "62",
+      "name": "Business Administration",
+      "parent": "53"
+    },
+    {
+      "id": "63",
+      "name": "Business Banking & Finance",
+      "parent": "53"
+    },
+    {
+      "id": "64",
+      "name": "Angel Investment",
+      "parent": "63"
+    },
+    {
+      "id": "65",
+      "name": "Bankruptcy",
+      "parent": "63"
+    },
+    {
+      "id": "66",
+      "name": "Business Loans",
+      "parent": "63"
+    },
+    {
+      "id": "67",
+      "name": "Debt Factoring & Invoice Discounting",
+      "parent": "63"
+    },
+    {
+      "id": "68",
+      "name": "Mergers and Acquisitions",
+      "parent": "63"
+    },
+    {
+      "id": "69",
+      "name": "Private Equity",
+      "parent": "63"
+    },
+    {
+      "id": "70",
+      "name": "Sale & Lease Back",
+      "parent": "63"
+    },
+    {
+      "id": "71",
+      "name": "Venture Capital",
+      "parent": "63"
+    },
+    {
+      "id": "72",
+      "name": "Business I.T.",
+      "parent": "53"
+    },
+    {
+      "id": "73",
+      "name": "Business Operations",
+      "parent": "53"
+    },
+    {
+      "id": "79",
+      "name": "Business Utilities",
+      "parent": "53"
+    },
+    {
+      "id": "74",
+      "name": "Consumer Issues",
+      "parent": "53"
+    },
+    {
+      "id": "75",
+      "name": "Recalls",
+      "parent": "74"
+    },
+    {
+      "id": "76",
+      "name": "Executive Leadership & Management",
+      "parent": "53"
+    },
+    {
+      "id": "77",
+      "name": "Government Business",
+      "parent": "53"
+    },
+    {
+      "id": "78",
+      "name": "Green Solutions",
+      "parent": "53"
+    },
+    {
+      "id": "55",
+      "name": "Human Resources",
+      "parent": "53"
+    },
+    {
+      "id": "56",
+      "name": "Large Business",
+      "parent": "53"
+    },
+    {
+      "id": "57",
+      "name": "Logistics",
+      "parent": "53"
+    },
+    {
+      "id": "58",
+      "name": "Marketing and Advertising",
+      "parent": "53"
+    },
+    {
+      "id": "59",
+      "name": "Sales",
+      "parent": "53"
+    },
+    {
+      "id": "60",
+      "name": "Small and Medium-sized Business",
+      "parent": "53"
+    },
+    {
+      "id": "61",
+      "name": "Startups",
+      "parent": "53"
+    },
+    {
+      "id": "80",
+      "name": "Economy",
+      "parent": "52"
+    },
+    {
+      "id": "81",
+      "name": "Commodities",
+      "parent": "80"
+    },
+    {
+      "id": "82",
+      "name": "Currencies",
+      "parent": "80"
+    },
+    {
+      "id": "83",
+      "name": "Financial Crisis",
+      "parent": "80"
+    },
+    {
+      "id": "84",
+      "name": "Financial Reform",
+      "parent": "80"
+    },
+    {
+      "id": "85",
+      "name": "Financial Regulation",
+      "parent": "80"
+    },
+    {
+      "id": "86",
+      "name": "Gasoline Prices",
+      "parent": "80"
+    },
+    {
+      "id": "87",
+      "name": "Housing Market",
+      "parent": "80"
+    },
+    {
+      "id": "88",
+      "name": "Interest Rates",
+      "parent": "80"
+    },
+    {
+      "id": "89",
+      "name": "Job Market",
+      "parent": "80"
+    },
+    {
+      "id": "90",
+      "name": "Industries",
+      "parent": "52"
+    },
+    {
+      "id": "91",
+      "name": "Advertising Industry",
+      "parent": "90"
+    },
+    {
+      "id": "102",
+      "name": "Agriculture",
+      "parent": "90"
+    },
+    {
+      "id": "113",
+      "name": "Apparel Industry",
+      "parent": "90"
+    },
+    {
+      "id": "117",
+      "name": "Automotive Industry",
+      "parent": "90"
+    },
+    {
+      "id": "118",
+      "name": "Aviation Industry",
+      "parent": "90"
+    },
+    {
+      "id": "119",
+      "name": "Biotech and Biomedical Industry",
+      "parent": "90"
+    },
+    {
+      "id": "120",
+      "name": "Civil Engineering Industry",
+      "parent": "90"
+    },
+    {
+      "id": "121",
+      "name": "Construction Industry",
+      "parent": "90"
+    },
+    {
+      "id": "122",
+      "name": "Defense Industry",
+      "parent": "90"
+    },
+    {
+      "id": "92",
+      "name": "Education industry",
+      "parent": "90"
+    },
+    {
+      "id": "93",
+      "name": "Entertainment Industry",
+      "parent": "90"
+    },
+    {
+      "id": "94",
+      "name": "Environmental Services Industry",
+      "parent": "90"
+    },
+    {
+      "id": "95",
+      "name": "Financial Industry",
+      "parent": "90"
+    },
+    {
+      "id": "96",
+      "name": "Food Industry",
+      "parent": "90"
+    },
+    {
+      "id": "97",
+      "name": "Healthcare Industry",
+      "parent": "90"
+    },
+    {
+      "id": "98",
+      "name": "Hospitality Industry",
+      "parent": "90"
+    },
+    {
+      "id": "99",
+      "name": "Information Services Industry",
+      "parent": "90"
+    },
+    {
+      "id": "100",
+      "name": "Legal Services Industry",
+      "parent": "90"
+    },
+    {
+      "id": "101",
+      "name": "Logistics and Transportation Industry",
+      "parent": "90"
+    },
+    {
+      "id": "103",
+      "name": "Management Consulting Industry",
+      "parent": "90"
+    },
+    {
+      "id": "104",
+      "name": "Manufacturing Industry",
+      "parent": "90"
+    },
+    {
+      "id": "105",
+      "name": "Mechanical and Industrial Engineering Industry",
+      "parent": "90"
+    },
+    {
+      "id": "106",
+      "name": "Media Industry",
+      "parent": "90"
+    },
+    {
+      "id": "107",
+      "name": "Metals Industry",
+      "parent": "90"
+    },
+    {
+      "id": "108",
+      "name": "Non-Profit Organizations",
+      "parent": "90"
+    },
+    {
+      "id": "109",
+      "name": "Pharmaceutical Industry",
+      "parent": "90"
+    },
+    {
+      "id": "110",
+      "name": "Power and Energy Industry",
+      "parent": "90"
+    },
+    {
+      "id": "111",
+      "name": "Publishing Industry",
+      "parent": "90"
+    },
+    {
+      "id": "112",
+      "name": "Real Estate Industry",
+      "parent": "90"
+    },
+    {
+      "id": "114",
+      "name": "Retail Industry",
+      "parent": "90"
+    },
+    {
+      "id": "115",
+      "name": "Technology Industry",
+      "parent": "90"
+    },
+    {
+      "id": "116",
+      "name": "Telecommunications Industry",
+      "parent": "90"
+    },
+    {
+      "id": "123",
+      "name": "Careers",
+      "parent": ""
+    },
+    {
+      "id": "124",
+      "name": "Apprenticeships",
+      "parent": "123"
+    },
+    {
+      "id": "125",
+      "name": "Career Advice",
+      "parent": "123"
+    },
+    {
+      "id": "126",
+      "name": "Career Planning",
+      "parent": "123"
+    },
+    {
+      "id": "127",
+      "name": "Job Search",
+      "parent": "123"
+    },
+    {
+      "id": "128",
+      "name": "Job Fairs",
+      "parent": "127"
+    },
+    {
+      "id": "129",
+      "name": "Resume Writing and Advice",
+      "parent": "127"
+    },
+    {
+      "id": "130",
+      "name": "Remote Working",
+      "parent": "123"
+    },
+    {
+      "id": "131",
+      "name": "Vocational Training",
+      "parent": "123"
+    },
+    {
+      "id": "80DV8O",
+      "name": "Communication",
+      "parent": ""
+    },
+    {
+      "id": "380",
+      "name": "Crime",
+      "parent": ""
+    },
+    {
+      "id": "381",
+      "name": "Disasters",
+      "parent": ""
+    },
+    {
+      "id": "132",
+      "name": "Education",
+      "parent": ""
+    },
+    {
+      "id": "133",
+      "name": "Adult Education",
+      "parent": "132"
+    },
+    {
+      "id": "137",
+      "name": "College Education",
+      "parent": "132"
+    },
+    {
+      "id": "138",
+      "name": "College Planning",
+      "parent": "137"
+    },
+    {
+      "id": "139",
+      "name": "Postgraduate Education",
+      "parent": "137"
+    },
+    {
+      "id": "140",
+      "name": "Professional School",
+      "parent": "139"
+    },
+    {
+      "id": "141",
+      "name": "Undergraduate Education",
+      "parent": "137"
+    },
+    {
+      "id": "142",
+      "name": "Early Childhood Education",
+      "parent": "132"
+    },
+    {
+      "id": "143",
+      "name": "Educational Assessment",
+      "parent": "132"
+    },
+    {
+      "id": "144",
+      "name": "Standardized Testing",
+      "parent": "143"
+    },
+    {
+      "id": "145",
+      "name": "Homeschooling",
+      "parent": "132"
+    },
+    {
+      "id": "146",
+      "name": "Homework and Study",
+      "parent": "132"
+    },
+    {
+      "id": "147",
+      "name": "Language Learning",
+      "parent": "132"
+    },
+    {
+      "id": "148",
+      "name": "Online Education",
+      "parent": "132"
+    },
+    {
+      "id": "149",
+      "name": "Primary Education",
+      "parent": "132"
+    },
+    {
+      "id": "134",
+      "name": "Private School",
+      "parent": "132"
+    },
+    {
+      "id": "135",
+      "name": "Secondary Education",
+      "parent": "132"
+    },
+    {
+      "id": "136",
+      "name": "Special Education",
+      "parent": "132"
+    },
+    {
+      "id": "JLBCU7",
+      "name": "Entertainment",
+      "parent": ""
+    },
+    {
+      "id": "324",
+      "name": "Movies",
+      "parent": "JLBCU7"
+    },
+    {
+      "id": "338",
+      "name": "Music",
+      "parent": "JLBCU7"
+    },
+    {
+      "id": "640",
+      "name": "Television",
+      "parent": "JLBCU7"
+    },
+    {
+      "id": "8VZQHL",
+      "name": "Events",
+      "parent": ""
+    },
+    {
+      "id": "162",
+      "name": "Awards Shows",
+      "parent": "8VZQHL"
+    },
+    {
+      "id": "180",
+      "name": "Business Expos & Conferences",
+      "parent": "8VZQHL"
+    },
+    {
+      "id": "185",
+      "name": "Fan Conventions",
+      "parent": "8VZQHL"
+    },
+    {
+      "id": "186",
+      "name": "Family and Relationships",
+      "parent": ""
+    },
+    {
+      "id": "187",
+      "name": "Bereavement",
+      "parent": "186"
+    },
+    {
+      "id": "188",
+      "name": "Dating",
+      "parent": "186"
+    },
+    {
+      "id": "189",
+      "name": "Divorce",
+      "parent": "186"
+    },
+    {
+      "id": "190",
+      "name": "Eldercare",
+      "parent": "186"
+    },
+    {
+      "id": "191",
+      "name": "Marriage and Civil Unions",
+      "parent": "186"
+    },
+    {
+      "id": "192",
+      "name": "Parenting",
+      "parent": "186"
+    },
+    {
+      "id": "193",
+      "name": "Adoption and Fostering",
+      "parent": "192"
+    },
+    {
+      "id": "194",
+      "name": "Daycare and Pre-School",
+      "parent": "192"
+    },
+    {
+      "id": "195",
+      "name": "Internet Safety",
+      "parent": "192"
+    },
+    {
+      "id": "196",
+      "name": "Parenting Babies and Toddlers",
+      "parent": "192"
+    },
+    {
+      "id": "197",
+      "name": "Parenting Children Aged 4-11",
+      "parent": "192"
+    },
+    {
+      "id": "198",
+      "name": "Parenting Teens",
+      "parent": "192"
+    },
+    {
+      "id": "199",
+      "name": "Special Needs Kids",
+      "parent": "192"
+    },
+    {
+      "id": "200",
+      "name": "Single Life",
+      "parent": "186"
+    },
+    {
+      "id": "201",
+      "name": "Fine Art",
+      "parent": ""
+    },
+    {
+      "id": "202",
+      "name": "Costume",
+      "parent": "201"
+    },
+    {
+      "id": "203",
+      "name": "Dance",
+      "parent": "201"
+    },
+    {
+      "id": "204",
+      "name": "Design",
+      "parent": "201"
+    },
+    {
+      "id": "205",
+      "name": "Digital Arts",
+      "parent": "201"
+    },
+    {
+      "id": "206",
+      "name": "Fine Art Photography",
+      "parent": "201"
+    },
+    {
+      "id": "207",
+      "name": "Modern Art",
+      "parent": "201"
+    },
+    {
+      "id": "208",
+      "name": "Opera",
+      "parent": "201"
+    },
+    {
+      "id": "209",
+      "name": "Theater",
+      "parent": "201"
+    },
+    {
+      "id": "210",
+      "name": "Food & Drink",
+      "parent": ""
+    },
+    {
+      "id": "211",
+      "name": "Alcoholic Beverages",
+      "parent": "210"
+    },
+    {
+      "id": "215",
+      "name": "Barbecues and Grilling",
+      "parent": "210"
+    },
+    {
+      "id": "216",
+      "name": "Cooking",
+      "parent": "210"
+    },
+    {
+      "id": "217",
+      "name": "Desserts and Baking",
+      "parent": "210"
+    },
+    {
+      "id": "218",
+      "name": "Dining Out",
+      "parent": "210"
+    },
+    {
+      "id": "219",
+      "name": "Food Allergies",
+      "parent": "210"
+    },
+    {
+      "id": "220",
+      "name": "Food Movements",
+      "parent": "210"
+    },
+    {
+      "id": "221",
+      "name": "Healthy Cooking and Eating",
+      "parent": "210"
+    },
+    {
+      "id": "222",
+      "name": "Non-Alcoholic Beverages",
+      "parent": "210"
+    },
+    {
+      "id": "212",
+      "name": "Vegan Diets",
+      "parent": "210"
+    },
+    {
+      "id": "213",
+      "name": "Vegetarian Diets",
+      "parent": "210"
+    },
+    {
+      "id": "214",
+      "name": "World Cuisines",
+      "parent": "210"
+    },
+    {
+      "id": "SPSHQ5",
+      "name": "Genres",
+      "parent": ""
+    },
+    {
+      "id": "VKIV56",
+      "name": "Nature",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "325",
+      "name": "Action/Adventure",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "641",
+      "name": "Animation & Anime",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "44",
+      "name": "Biographies",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "646",
+      "name": "Comedy",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "332",
+      "name": "Documentary",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "647",
+      "name": "Drama",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "648",
+      "name": "Factual",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "645",
+      "name": "Family/Children",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "335",
+      "name": "Fantasy",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "EZWB7V",
+      "name": "History",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "649",
+      "name": "Holiday",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "336",
+      "name": "Horror",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "TIFQA5",
+      "name": "Lifestyle",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "650",
+      "name": "Music Video",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "156",
+      "name": "Musical",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "331",
+      "name": "Mystery",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "651",
+      "name": "Reality TV",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "326",
+      "name": "Romance",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "652",
+      "name": "Science Fiction",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "642",
+      "name": "Soap Opera",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "643",
+      "name": "Special Interest (Indie/Art House)",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "370",
+      "name": "Sports Radio",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "371",
+      "name": "Talk Radio",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "376",
+      "name": "Public Radio",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "A0AH3G",
+      "name": "Talk Show",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "KHPC5A",
+      "name": "True Crime",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "KHPC6A",
+      "name": "Western",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "51",
+      "name": "Young Adult",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "700",
+      "name": "Thriller",
+      "parent": "SPSHQ5"
+    },
+    {
+      "id": "223",
+      "name": "Healthy Living",
+      "parent": ""
+    },
+    {
+      "id": "224",
+      "name": "Children's Health",
+      "parent": "223"
+    },
+    {
+      "id": "225",
+      "name": "Fitness and Exercise",
+      "parent": "223"
+    },
+    {
+      "id": "226",
+      "name": "Participant Sports",
+      "parent": "225"
+    },
+    {
+      "id": "227",
+      "name": "Running and Jogging",
+      "parent": "225"
+    },
+    {
+      "id": "228",
+      "name": "Men's Health",
+      "parent": "223"
+    },
+    {
+      "id": "229",
+      "name": "Nutrition",
+      "parent": "223"
+    },
+    {
+      "id": "230",
+      "name": "Senior Health",
+      "parent": "223"
+    },
+    {
+      "id": "231",
+      "name": "Weight Loss",
+      "parent": "223"
+    },
+    {
+      "id": "232",
+      "name": "Wellness",
+      "parent": "223"
+    },
+    {
+      "id": "233",
+      "name": "Alternative Medicine",
+      "parent": "232"
+    },
+    {
+      "id": "234",
+      "name": "Herbs and Supplements",
+      "parent": "233"
+    },
+    {
+      "id": "235",
+      "name": "Holistic Health",
+      "parent": "233"
+    },
+    {
+      "id": "236",
+      "name": "Physical Therapy",
+      "parent": "232"
+    },
+    {
+      "id": "237",
+      "name": "Smoking Cessation",
+      "parent": "232"
+    },
+    {
+      "id": "238",
+      "name": "Women's Health",
+      "parent": "223"
+    },
+    {
+      "id": "239",
+      "name": "Hobbies & Interests",
+      "parent": ""
+    },
+    {
+      "id": "240",
+      "name": "Antiquing and Antiques",
+      "parent": "239"
+    },
+    {
+      "id": "248",
+      "name": "Arts and Crafts",
+      "parent": "239"
+    },
+    {
+      "id": "249",
+      "name": "Beadwork",
+      "parent": "248"
+    },
+    {
+      "id": "250",
+      "name": "Candle and Soap Making",
+      "parent": "248"
+    },
+    {
+      "id": "251",
+      "name": "Drawing and Sketching",
+      "parent": "248"
+    },
+    {
+      "id": "252",
+      "name": "Jewelry Making",
+      "parent": "248"
+    },
+    {
+      "id": "253",
+      "name": "Needlework",
+      "parent": "248"
+    },
+    {
+      "id": "254",
+      "name": "Painting",
+      "parent": "248"
+    },
+    {
+      "id": "255",
+      "name": "Photography",
+      "parent": "248"
+    },
+    {
+      "id": "256",
+      "name": "Scrapbooking",
+      "parent": "248"
+    },
+    {
+      "id": "257",
+      "name": "Woodworking",
+      "parent": "248"
+    },
+    {
+      "id": "258",
+      "name": "Beekeeping",
+      "parent": "239"
+    },
+    {
+      "id": "259",
+      "name": "Birdwatching",
+      "parent": "239"
+    },
+    {
+      "id": "260",
+      "name": "Cigars",
+      "parent": "239"
+    },
+    {
+      "id": "261",
+      "name": "Collecting",
+      "parent": "239"
+    },
+    {
+      "id": "262",
+      "name": "Comic Books",
+      "parent": "261"
+    },
+    {
+      "id": "263",
+      "name": "Stamps and Coins",
+      "parent": "261"
+    },
+    {
+      "id": "264",
+      "name": "Content Production",
+      "parent": "239"
+    },
+    {
+      "id": "265",
+      "name": "Audio Production",
+      "parent": "264"
+    },
+    {
+      "id": "266",
+      "name": "Freelance Writing",
+      "parent": "264"
+    },
+    {
+      "id": "267",
+      "name": "Screenwriting",
+      "parent": "264"
+    },
+    {
+      "id": "268",
+      "name": "Video Production",
+      "parent": "264"
+    },
+    {
+      "id": "269",
+      "name": "Games and Puzzles",
+      "parent": "239"
+    },
+    {
+      "id": "270",
+      "name": "Board Games and Puzzles",
+      "parent": "269"
+    },
+    {
+      "id": "271",
+      "name": "Card Games",
+      "parent": "269"
+    },
+    {
+      "id": "272",
+      "name": "Roleplaying Games",
+      "parent": "269"
+    },
+    {
+      "id": "273",
+      "name": "Genealogy and Ancestry",
+      "parent": "239"
+    },
+    {
+      "id": "241",
+      "name": "Magic and Illusion",
+      "parent": "239"
+    },
+    {
+      "id": "242",
+      "name": "Model Toys",
+      "parent": "239"
+    },
+    {
+      "id": "243",
+      "name": "Musical Instruments",
+      "parent": "239"
+    },
+    {
+      "id": "244",
+      "name": "Paranormal Phenomena",
+      "parent": "239"
+    },
+    {
+      "id": "245",
+      "name": "Radio Control",
+      "parent": "239"
+    },
+    {
+      "id": "246",
+      "name": "Sci-fi and Fantasy",
+      "parent": "239"
+    },
+    {
+      "id": "247",
+      "name": "Workshops and Classes",
+      "parent": "239"
+    },
+    {
+      "id": "1KXCLD",
+      "name": "Holidays",
+      "parent": ""
+    },
+    {
+      "id": "157",
+      "name": "National & Civic Holidays",
+      "parent": "1KXCLD"
+    },
+    {
+      "id": "274",
+      "name": "Home & Garden",
+      "parent": ""
+    },
+    {
+      "id": "275",
+      "name": "Gardening",
+      "parent": "274"
+    },
+    {
+      "id": "278",
+      "name": "Home Appliances",
+      "parent": "274"
+    },
+    {
+      "id": "279",
+      "name": "Home Entertaining",
+      "parent": "274"
+    },
+    {
+      "id": "280",
+      "name": "Home Improvement",
+      "parent": "274"
+    },
+    {
+      "id": "281",
+      "name": "Home Security",
+      "parent": "274"
+    },
+    {
+      "id": "282",
+      "name": "Indoor Environmental Quality",
+      "parent": "274"
+    },
+    {
+      "id": "283",
+      "name": "Interior Decorating",
+      "parent": "274"
+    },
+    {
+      "id": "284",
+      "name": "Landscaping",
+      "parent": "274"
+    },
+    {
+      "id": "285",
+      "name": "Outdoor Decorating",
+      "parent": "274"
+    },
+    {
+      "id": "276",
+      "name": "Remodeling & Construction",
+      "parent": "274"
+    },
+    {
+      "id": "277",
+      "name": "Smart Home",
+      "parent": "274"
+    },
+    {
+      "id": "383",
+      "name": "Law",
+      "parent": ""
+    },
+    {
+      "id": "286",
+      "name": "Medical Health",
+      "parent": ""
+    },
+    {
+      "id": "323",
+      "name": "Cosmetic Medical Services",
+      "parent": "286"
+    },
+    {
+      "id": "287",
+      "name": "Diseases and Conditions",
+      "parent": "286"
+    },
+    {
+      "id": "288",
+      "name": "Allergies",
+      "parent": "287"
+    },
+    {
+      "id": "306",
+      "name": "Blood Disorders",
+      "parent": "287"
+    },
+    {
+      "id": "312",
+      "name": "Bone and Joint Conditions",
+      "parent": "287"
+    },
+    {
+      "id": "313",
+      "name": "Brain and Nervous System Disorders",
+      "parent": "287"
+    },
+    {
+      "id": "314",
+      "name": "Cancer",
+      "parent": "287"
+    },
+    {
+      "id": "315",
+      "name": "Cold and Flu",
+      "parent": "287"
+    },
+    {
+      "id": "316",
+      "name": "Dental Health",
+      "parent": "287"
+    },
+    {
+      "id": "317",
+      "name": "Diabetes",
+      "parent": "287"
+    },
+    {
+      "id": "318",
+      "name": "Digestive Disorders",
+      "parent": "287"
+    },
+    {
+      "id": "289",
+      "name": "Ear, Nose and Throat Conditions",
+      "parent": "287"
+    },
+    {
+      "id": "290",
+      "name": "Endocrine and Metabolic Diseases",
+      "parent": "287"
+    },
+    {
+      "id": "291",
+      "name": "Hormonal Disorders",
+      "parent": "290"
+    },
+    {
+      "id": "292",
+      "name": "Menopause",
+      "parent": "290"
+    },
+    {
+      "id": "293",
+      "name": "Thyroid Disorders",
+      "parent": "290"
+    },
+    {
+      "id": "294",
+      "name": "Eye and Vision Conditions",
+      "parent": "287"
+    },
+    {
+      "id": "295",
+      "name": "Foot Health",
+      "parent": "287"
+    },
+    {
+      "id": "296",
+      "name": "Heart and Cardiovascular Diseases",
+      "parent": "287"
+    },
+    {
+      "id": "297",
+      "name": "Infectious Diseases",
+      "parent": "287"
+    },
+    {
+      "id": "298",
+      "name": "Injuries",
+      "parent": "287"
+    },
+    {
+      "id": "299",
+      "name": "First Aid",
+      "parent": "298"
+    },
+    {
+      "id": "300",
+      "name": "Lung and Respiratory Health",
+      "parent": "287"
+    },
+    {
+      "id": "301",
+      "name": "Mental Health",
+      "parent": "287"
+    },
+    {
+      "id": "302",
+      "name": "Reproductive Health",
+      "parent": "287"
+    },
+    {
+      "id": "303",
+      "name": "Birth Control",
+      "parent": "302"
+    },
+    {
+      "id": "304",
+      "name": "Infertility",
+      "parent": "302"
+    },
+    {
+      "id": "305",
+      "name": "Pregnancy",
+      "parent": "302"
+    },
+    {
+      "id": "307",
+      "name": "Sexual Health",
+      "parent": "287"
+    },
+    {
+      "id": "308",
+      "name": "Sexual Conditions",
+      "parent": "307"
+    },
+    {
+      "id": "309",
+      "name": "Skin and Dermatology",
+      "parent": "287"
+    },
+    {
+      "id": "310",
+      "name": "Sleep Disorders",
+      "parent": "287"
+    },
+    {
+      "id": "311",
+      "name": "Substance Abuse",
+      "parent": "287"
+    },
+    {
+      "id": "319",
+      "name": "Medical Tests",
+      "parent": "286"
+    },
+    {
+      "id": "320",
+      "name": "Pharmaceutical Drugs",
+      "parent": "286"
+    },
+    {
+      "id": "321",
+      "name": "Surgery",
+      "parent": "286"
+    },
+    {
+      "id": "322",
+      "name": "Vaccines",
+      "parent": "286"
+    },
+    {
+      "id": "342",
+      "name": "Adult Album Alternative",
+      "parent": "338"
+    },
+    {
+      "id": "339",
+      "name": "Adult Contemporary Music",
+      "parent": "338"
+    },
+    {
+      "id": "340",
+      "name": "Soft AC Music",
+      "parent": "339"
+    },
+    {
+      "id": "341",
+      "name": "Urban AC Music",
+      "parent": "339"
+    },
+    {
+      "id": "343",
+      "name": "Alternative Music",
+      "parent": "338"
+    },
+    {
+      "id": "360",
+      "name": "Blues",
+      "parent": "338"
+    },
+    {
+      "id": "344",
+      "name": "Children's Music",
+      "parent": "338"
+    },
+    {
+      "id": "345",
+      "name": "Classic Hits",
+      "parent": "338"
+    },
+    {
+      "id": "346",
+      "name": "Classical Music",
+      "parent": "338"
+    },
+    {
+      "id": "347",
+      "name": "College Radio",
+      "parent": "338"
+    },
+    {
+      "id": "348",
+      "name": "Comedy (Music and Audio)",
+      "parent": "338"
+    },
+    {
+      "id": "349",
+      "name": "Contemporary Hits/Pop/Top 40",
+      "parent": "338"
+    },
+    {
+      "id": "350",
+      "name": "Country Music",
+      "parent": "338"
+    },
+    {
+      "id": "351",
+      "name": "Dance and Electronic Music",
+      "parent": "338"
+    },
+    {
+      "id": "354",
+      "name": "Gospel Music",
+      "parent": "338"
+    },
+    {
+      "id": "355",
+      "name": "Hip Hop Music",
+      "parent": "338"
+    },
+    {
+      "id": "356",
+      "name": "Inspirational/New Age Music",
+      "parent": "338"
+    },
+    {
+      "id": "357",
+      "name": "Jazz",
+      "parent": "338"
+    },
+    {
+      "id": "358",
+      "name": "Oldies/Adult Standards",
+      "parent": "338"
+    },
+    {
+      "id": "362",
+      "name": "R&B/Soul/Funk",
+      "parent": "338"
+    },
+    {
+      "id": "359",
+      "name": "Reggae",
+      "parent": "338"
+    },
+    {
+      "id": "361",
+      "name": "Religious (Music and Audio)",
+      "parent": "338"
+    },
+    {
+      "id": "363",
+      "name": "Rock Music",
+      "parent": "338"
+    },
+    {
+      "id": "364",
+      "name": "Album-oriented Rock",
+      "parent": "363"
+    },
+    {
+      "id": "365",
+      "name": "Alternative Rock",
+      "parent": "363"
+    },
+    {
+      "id": "366",
+      "name": "Classic Rock",
+      "parent": "363"
+    },
+    {
+      "id": "367",
+      "name": "Hard Rock",
+      "parent": "363"
+    },
+    {
+      "id": "368",
+      "name": "Soft Rock",
+      "parent": "363"
+    },
+    {
+      "id": "353",
+      "name": "Songwriters/Folk",
+      "parent": "338"
+    },
+    {
+      "id": "369",
+      "name": "Soundtracks, TV and Showtunes",
+      "parent": "338"
+    },
+    {
+      "id": "352",
+      "name": "World/International Music",
+      "parent": "338"
+    },
+    {
+      "id": "377",
+      "name": "Urban Contemporary Music",
+      "parent": "338"
+    },
+    {
+      "id": "378",
+      "name": "Variety (Music and Audio)",
+      "parent": "338"
+    },
+    {
+      "id": "163",
+      "name": "Personal Celebrations & Life Events",
+      "parent": ""
+    },
+    {
+      "id": "164",
+      "name": "Anniversary",
+      "parent": "163"
+    },
+    {
+      "id": "166",
+      "name": "Baby Shower",
+      "parent": "163"
+    },
+    {
+      "id": "167",
+      "name": "Bachelor Party",
+      "parent": "163"
+    },
+    {
+      "id": "168",
+      "name": "Bachelorette Party",
+      "parent": "163"
+    },
+    {
+      "id": "169",
+      "name": "Birth",
+      "parent": "163"
+    },
+    {
+      "id": "170",
+      "name": "Birthday",
+      "parent": "163"
+    },
+    {
+      "id": "171",
+      "name": "Funeral",
+      "parent": "163"
+    },
+    {
+      "id": "172",
+      "name": "Graduation",
+      "parent": "163"
+    },
+    {
+      "id": "173",
+      "name": "Prom",
+      "parent": "163"
+    },
+    {
+      "id": "165",
+      "name": "Wedding",
+      "parent": "163"
+    },
+    {
+      "id": "391",
+      "name": "Personal Finance",
+      "parent": ""
+    },
+    {
+      "id": "392",
+      "name": "Consumer Banking",
+      "parent": "391"
+    },
+    {
+      "id": "393",
+      "name": "Financial Assistance",
+      "parent": "391"
+    },
+    {
+      "id": "394",
+      "name": "Government Support and Welfare",
+      "parent": "393"
+    },
+    {
+      "id": "395",
+      "name": "Student Financial Aid",
+      "parent": "393"
+    },
+    {
+      "id": "396",
+      "name": "Financial Planning",
+      "parent": "391"
+    },
+    {
+      "id": "397",
+      "name": "Frugal Living",
+      "parent": "391"
+    },
+    {
+      "id": "417",
+      "name": "Home Utilities",
+      "parent": "391"
+    },
+    {
+      "id": "418",
+      "name": "Gas and Electric",
+      "parent": "417"
+    },
+    {
+      "id": "419",
+      "name": "Internet Service Providers",
+      "parent": "417"
+    },
+    {
+      "id": "420",
+      "name": "Phone Services",
+      "parent": "417"
+    },
+    {
+      "id": "421",
+      "name": "Water Services",
+      "parent": "417"
+    },
+    {
+      "id": "398",
+      "name": "Insurance",
+      "parent": "391"
+    },
+    {
+      "id": "399",
+      "name": "Health Insurance",
+      "parent": "398"
+    },
+    {
+      "id": "400",
+      "name": "Home Insurance",
+      "parent": "398"
+    },
+    {
+      "id": "401",
+      "name": "Life Insurance",
+      "parent": "398"
+    },
+    {
+      "id": "402",
+      "name": "Motor Insurance",
+      "parent": "398"
+    },
+    {
+      "id": "403",
+      "name": "Pet Insurance",
+      "parent": "398"
+    },
+    {
+      "id": "404",
+      "name": "Travel Insurance",
+      "parent": "398"
+    },
+    {
+      "id": "405",
+      "name": "Personal Debt",
+      "parent": "391"
+    },
+    {
+      "id": "406",
+      "name": "Credit Cards",
+      "parent": "405"
+    },
+    {
+      "id": "407",
+      "name": "Home Financing",
+      "parent": "405"
+    },
+    {
+      "id": "408",
+      "name": "Personal Loans",
+      "parent": "405"
+    },
+    {
+      "id": "409",
+      "name": "Student Loans",
+      "parent": "405"
+    },
+    {
+      "id": "410",
+      "name": "Personal Investing",
+      "parent": "391"
+    },
+    {
+      "id": "411",
+      "name": "Hedge Funds",
+      "parent": "410"
+    },
+    {
+      "id": "412",
+      "name": "Mutual Funds",
+      "parent": "410"
+    },
+    {
+      "id": "413",
+      "name": "Options",
+      "parent": "410"
+    },
+    {
+      "id": "414",
+      "name": "Stocks and Bonds",
+      "parent": "410"
+    },
+    {
+      "id": "415",
+      "name": "Personal Taxes",
+      "parent": "391"
+    },
+    {
+      "id": "416",
+      "name": "Retirement Planning",
+      "parent": "391"
+    },
+    {
+      "id": "422",
+      "name": "Pets",
+      "parent": ""
+    },
+    {
+      "id": "423",
+      "name": "Birds",
+      "parent": "422"
+    },
+    {
+      "id": "424",
+      "name": "Cats",
+      "parent": "422"
+    },
+    {
+      "id": "425",
+      "name": "Dogs",
+      "parent": "422"
+    },
+    {
+      "id": "426",
+      "name": "Fish and Aquariums",
+      "parent": "422"
+    },
+    {
+      "id": "427",
+      "name": "Large Animals",
+      "parent": "422"
+    },
+    {
+      "id": "428",
+      "name": "Pet Adoptions",
+      "parent": "422"
+    },
+    {
+      "id": "431",
+      "name": "Pet Supplies",
+      "parent": "422"
+    },
+    {
+      "id": "429",
+      "name": "Reptiles",
+      "parent": "422"
+    },
+    {
+      "id": "430",
+      "name": "Veterinary Medicine",
+      "parent": "422"
+    },
+    {
+      "id": "386",
+      "name": "Politics",
+      "parent": ""
+    },
+    {
+      "id": "8YPBBL",
+      "name": "Civic affairs",
+      "parent": "386"
+    },
+    {
+      "id": "387",
+      "name": "Elections",
+      "parent": "386"
+    },
+    {
+      "id": "388",
+      "name": "Political Issues & Policy",
+      "parent": "386"
+    },
+    {
+      "id": "432",
+      "name": "Pop Culture",
+      "parent": ""
+    },
+    {
+      "id": "433",
+      "name": "Celebrity Deaths",
+      "parent": "432"
+    },
+    {
+      "id": "434",
+      "name": "Celebrity Families",
+      "parent": "432"
+    },
+    {
+      "id": "435",
+      "name": "Celebrity Homes",
+      "parent": "432"
+    },
+    {
+      "id": "436",
+      "name": "Celebrity Pregnancy",
+      "parent": "432"
+    },
+    {
+      "id": "437",
+      "name": "Celebrity Relationships",
+      "parent": "432"
+    },
+    {
+      "id": "438",
+      "name": "Celebrity Scandal",
+      "parent": "432"
+    },
+    {
+      "id": "439",
+      "name": "Celebrity Style",
+      "parent": "432"
+    },
+    {
+      "id": "440",
+      "name": "Humor and Satire",
+      "parent": "432"
+    },
+    {
+      "id": "596",
+      "name": "Technology & Computing",
+      "parent": ""
+    },
+    {
+      "id": "599",
+      "name": "Computing",
+      "parent": "596"
+    },
+    {
+      "id": "602",
+      "name": "Computer Software and Applications",
+      "parent": "599"
+    },
+    {
+      "id": "W3CW2J",
+      "name": "Productivity",
+      "parent": "602"
+    },
+    {
+      "id": "441",
+      "name": "Real Estate",
+      "parent": ""
+    },
+    {
+      "id": "442",
+      "name": "Apartments",
+      "parent": "441"
+    },
+    {
+      "id": "445",
+      "name": "Developmental Sites",
+      "parent": "441"
+    },
+    {
+      "id": "446",
+      "name": "Hotel Properties",
+      "parent": "441"
+    },
+    {
+      "id": "447",
+      "name": "Houses",
+      "parent": "441"
+    },
+    {
+      "id": "448",
+      "name": "Industrial Property",
+      "parent": "441"
+    },
+    {
+      "id": "449",
+      "name": "Land and Farms",
+      "parent": "441"
+    },
+    {
+      "id": "450",
+      "name": "Office Property",
+      "parent": "441"
+    },
+    {
+      "id": "451",
+      "name": "Real Estate Buying and Selling",
+      "parent": "441"
+    },
+    {
+      "id": "452",
+      "name": "Real Estate Renting and Leasing",
+      "parent": "441"
+    },
+    {
+      "id": "443",
+      "name": "Retail Property",
+      "parent": "441"
+    },
+    {
+      "id": "444",
+      "name": "Vacation Properties",
+      "parent": "441"
+    },
+    {
+      "id": "453",
+      "name": "Religion & Spirituality",
+      "parent": ""
+    },
+    {
+      "id": "454",
+      "name": "Agnosticism",
+      "parent": "453"
+    },
+    {
+      "id": "456",
+      "name": "Astrology",
+      "parent": "453"
+    },
+    {
+      "id": "457",
+      "name": "Atheism",
+      "parent": "453"
+    },
+    {
+      "id": "458",
+      "name": "Buddhism",
+      "parent": "453"
+    },
+    {
+      "id": "459",
+      "name": "Christianity",
+      "parent": "453"
+    },
+    {
+      "id": "460",
+      "name": "Hinduism",
+      "parent": "453"
+    },
+    {
+      "id": "461",
+      "name": "Islam",
+      "parent": "453"
+    },
+    {
+      "id": "462",
+      "name": "Judaism",
+      "parent": "453"
+    },
+    {
+      "id": "463",
+      "name": "Sikhism",
+      "parent": "453"
+    },
+    {
+      "id": "455",
+      "name": "Spirituality",
+      "parent": "453"
+    },
+    {
+      "id": "464",
+      "name": "Science",
+      "parent": ""
+    },
+    {
+      "id": "465",
+      "name": "Biological Sciences",
+      "parent": "464"
+    },
+    {
+      "id": "466",
+      "name": "Chemistry",
+      "parent": "464"
+    },
+    {
+      "id": "467",
+      "name": "Environment",
+      "parent": "464"
+    },
+    {
+      "id": "468",
+      "name": "Genetics",
+      "parent": "464"
+    },
+    {
+      "id": "469",
+      "name": "Geography",
+      "parent": "464"
+    },
+    {
+      "id": "470",
+      "name": "Geology",
+      "parent": "464"
+    },
+    {
+      "id": "471",
+      "name": "Physics",
+      "parent": "464"
+    },
+    {
+      "id": "472",
+      "name": "Space and Astronomy",
+      "parent": "464"
+    },
+    {
+      "id": "390",
+      "name": "Weather",
+      "parent": "464"
+    },
+    {
+      "id": "v9i3On",
+      "name": "Sensitive Topics",
+      "parent": ""
+    },
+    {
+      "id": "Rm3SiT",
+      "name": "Adult & Explicit Sexual Content",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "avbNf2",
+      "name": "Arms & Ammunition",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "XtODT3",
+      "name": "Crime & Harmful Acts to Individuals, Society & Human Right Violations",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "I4GWl6",
+      "name": "Death, Injury, or Military Conflict",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "Z7rJBM",
+      "name": "Debated Sensitive Social Issues",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "HxqYV1",
+      "name": "Hate Speech and Acts of Aggression",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "pg0WhF",
+      "name": "Illegal Drugs, Tobacco, eCigarettes, Vaping, Alcohol",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "j9PaO9",
+      "name": "Obscenity and Profanity",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "mm3UXx",
+      "name": "Online Piracy",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "6i4dB6",
+      "name": "Spam or Harmful Content",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "8FD8nI",
+      "name": "Terrorism",
+      "parent": "v9i3On"
+    },
+    {
+      "id": "473",
+      "name": "Shopping",
+      "parent": ""
+    },
+    {
+      "id": "482",
+      "name": "Children's Games and Toys",
+      "parent": "473"
+    },
+    {
+      "id": "474",
+      "name": "Coupons and Discounts",
+      "parent": "473"
+    },
+    {
+      "id": "475",
+      "name": "Flower Shopping",
+      "parent": "473"
+    },
+    {
+      "id": "476",
+      "name": "Gifts and Greetings Cards",
+      "parent": "473"
+    },
+    {
+      "id": "477",
+      "name": "Grocery Shopping",
+      "parent": "473"
+    },
+    {
+      "id": "478",
+      "name": "Holiday Shopping",
+      "parent": "473"
+    },
+    {
+      "id": "479",
+      "name": "Household Supplies",
+      "parent": "473"
+    },
+    {
+      "id": "480",
+      "name": "Lotteries and Scratchcards",
+      "parent": "473"
+    },
+    {
+      "id": "161",
+      "name": "Party Supplies and Decorations",
+      "parent": "473"
+    },
+    {
+      "id": "481",
+      "name": "Sales and Promotions",
+      "parent": "473"
+    },
+    {
+      "id": "483",
+      "name": "Sports",
+      "parent": ""
+    },
+    {
+      "id": "484",
+      "name": "American Football",
+      "parent": "483"
+    },
+    {
+      "id": "507",
+      "name": "Australian Rules Football",
+      "parent": "483"
+    },
+    {
+      "id": "518",
+      "name": "Auto Racing",
+      "parent": "483"
+    },
+    {
+      "id": "519",
+      "name": "Motorcycle Sports",
+      "parent": "518"
+    },
+    {
+      "id": "534",
+      "name": "Badminton",
+      "parent": "483"
+    },
+    {
+      "id": "545",
+      "name": "Baseball",
+      "parent": "483"
+    },
+    {
+      "id": "547",
+      "name": "Basketball",
+      "parent": "483"
+    },
+    {
+      "id": "548",
+      "name": "Beach Volleyball",
+      "parent": "483"
+    },
+    {
+      "id": "549",
+      "name": "Bodybuilding",
+      "parent": "483"
+    },
+    {
+      "id": "550",
+      "name": "Bowling",
+      "parent": "483"
+    },
+    {
+      "id": "485",
+      "name": "Boxing",
+      "parent": "483"
+    },
+    {
+      "id": "486",
+      "name": "Cheerleading",
+      "parent": "483"
+    },
+    {
+      "id": "487",
+      "name": "College Sports",
+      "parent": "483"
+    },
+    {
+      "id": "490",
+      "name": "College Baseball",
+      "parent": "487"
+    },
+    {
+      "id": "489",
+      "name": "College Basketball",
+      "parent": "487"
+    },
+    {
+      "id": "488",
+      "name": "College Football",
+      "parent": "487"
+    },
+    {
+      "id": "491",
+      "name": "Cricket",
+      "parent": "483"
+    },
+    {
+      "id": "492",
+      "name": "Cycling",
+      "parent": "483"
+    },
+    {
+      "id": "493",
+      "name": "Darts",
+      "parent": "483"
+    },
+    {
+      "id": "494",
+      "name": "Disabled Sports",
+      "parent": "483"
+    },
+    {
+      "id": "495",
+      "name": "Diving",
+      "parent": "483"
+    },
+    {
+      "id": "496",
+      "name": "Equine Sports",
+      "parent": "483"
+    },
+    {
+      "id": "497",
+      "name": "Horse Racing",
+      "parent": "483"
+    },
+    {
+      "id": "498",
+      "name": "Extreme Sports",
+      "parent": "483"
+    },
+    {
+      "id": "499",
+      "name": "Canoeing and Kayaking",
+      "parent": "498"
+    },
+    {
+      "id": "500",
+      "name": "Climbing",
+      "parent": "498"
+    },
+    {
+      "id": "501",
+      "name": "Paintball",
+      "parent": "498"
+    },
+    {
+      "id": "502",
+      "name": "Scuba Diving",
+      "parent": "498"
+    },
+    {
+      "id": "503",
+      "name": "Skateboarding",
+      "parent": "498"
+    },
+    {
+      "id": "504",
+      "name": "Snowboarding",
+      "parent": "498"
+    },
+    {
+      "id": "505",
+      "name": "Surfing and Bodyboarding",
+      "parent": "498"
+    },
+    {
+      "id": "506",
+      "name": "Waterskiing and Wakeboarding",
+      "parent": "498"
+    },
+    {
+      "id": "508",
+      "name": "Fantasy Sports",
+      "parent": "483"
+    },
+    {
+      "id": "509",
+      "name": "Field Hockey",
+      "parent": "483"
+    },
+    {
+      "id": "510",
+      "name": "Figure Skating",
+      "parent": "483"
+    },
+    {
+      "id": "511",
+      "name": "Fishing Sports",
+      "parent": "483"
+    },
+    {
+      "id": "512",
+      "name": "Golf",
+      "parent": "483"
+    },
+    {
+      "id": "513",
+      "name": "Gymnastics",
+      "parent": "483"
+    },
+    {
+      "id": "514",
+      "name": "Hunting and Shooting",
+      "parent": "483"
+    },
+    {
+      "id": "515",
+      "name": "Ice Hockey",
+      "parent": "483"
+    },
+    {
+      "id": "516",
+      "name": "Inline Skating",
+      "parent": "483"
+    },
+    {
+      "id": "517",
+      "name": "Lacrosse",
+      "parent": "483"
+    },
+    {
+      "id": "520",
+      "name": "Martial Arts",
+      "parent": "483"
+    },
+    {
+      "id": "521",
+      "name": "Olympic Sports",
+      "parent": "483"
+    },
+    {
+      "id": "522",
+      "name": "Summer Olympic Sports",
+      "parent": "521"
+    },
+    {
+      "id": "523",
+      "name": "Winter Olympic Sports",
+      "parent": "521"
+    },
+    {
+      "id": "524",
+      "name": "Poker and Professional Gambling",
+      "parent": "483"
+    },
+    {
+      "id": "525",
+      "name": "Rodeo",
+      "parent": "483"
+    },
+    {
+      "id": "526",
+      "name": "Rowing",
+      "parent": "483"
+    },
+    {
+      "id": "527",
+      "name": "Rugby",
+      "parent": "483"
+    },
+    {
+      "id": "528",
+      "name": "Rugby League",
+      "parent": "527"
+    },
+    {
+      "id": "529",
+      "name": "Rugby Union",
+      "parent": "527"
+    },
+    {
+      "id": "530",
+      "name": "Sailing",
+      "parent": "483"
+    },
+    {
+      "id": "531",
+      "name": "Skiing",
+      "parent": "483"
+    },
+    {
+      "id": "532",
+      "name": "Snooker/Pool/Billiards",
+      "parent": "483"
+    },
+    {
+      "id": "533",
+      "name": "Soccer",
+      "parent": "483"
+    },
+    {
+      "id": "535",
+      "name": "Softball",
+      "parent": "483"
+    },
+    {
+      "id": "551",
+      "name": "Sports Equipment",
+      "parent": "483"
+    },
+    {
+      "id": "536",
+      "name": "Squash",
+      "parent": "483"
+    },
+    {
+      "id": "537",
+      "name": "Swimming",
+      "parent": "483"
+    },
+    {
+      "id": "538",
+      "name": "Table Tennis",
+      "parent": "483"
+    },
+    {
+      "id": "539",
+      "name": "Tennis",
+      "parent": "483"
+    },
+    {
+      "id": "540",
+      "name": "Track and Field",
+      "parent": "483"
+    },
+    {
+      "id": "541",
+      "name": "Volleyball",
+      "parent": "483"
+    },
+    {
+      "id": "542",
+      "name": "Walking",
+      "parent": "483"
+    },
+    {
+      "id": "543",
+      "name": "Water Polo",
+      "parent": "483"
+    },
+    {
+      "id": "544",
+      "name": "Weightlifting",
+      "parent": "483"
+    },
+    {
+      "id": "546",
+      "name": "Wrestling",
+      "parent": "483"
+    },
+    {
+      "id": "552",
+      "name": "Style & Fashion",
+      "parent": ""
+    },
+    {
+      "id": "553",
+      "name": "Beauty",
+      "parent": "552"
+    },
+    {
+      "id": "554",
+      "name": "Hair Care",
+      "parent": "553"
+    },
+    {
+      "id": "555",
+      "name": "Makeup and Accessories",
+      "parent": "553"
+    },
+    {
+      "id": "556",
+      "name": "Nail Care",
+      "parent": "553"
+    },
+    {
+      "id": "557",
+      "name": "Natural and Organic Beauty",
+      "parent": "553"
+    },
+    {
+      "id": "558",
+      "name": "Perfume and Fragrance",
+      "parent": "553"
+    },
+    {
+      "id": "559",
+      "name": "Skin Care",
+      "parent": "553"
+    },
+    {
+      "id": "574",
+      "name": "Body Art",
+      "parent": "552"
+    },
+    {
+      "id": "575",
+      "name": "Children's Clothing",
+      "parent": "552"
+    },
+    {
+      "id": "576",
+      "name": "Designer Clothing",
+      "parent": "552"
+    },
+    {
+      "id": "577",
+      "name": "Fashion Trends",
+      "parent": "552"
+    },
+    {
+      "id": "578",
+      "name": "High Fashion",
+      "parent": "552"
+    },
+    {
+      "id": "579",
+      "name": "Men's Fashion",
+      "parent": "552"
+    },
+    {
+      "id": "580",
+      "name": "Men's Accessories",
+      "parent": "579"
+    },
+    {
+      "id": "581",
+      "name": "Men's Jewelry and Watches",
+      "parent": "580"
+    },
+    {
+      "id": "582",
+      "name": "Men's Clothing",
+      "parent": "579"
+    },
+    {
+      "id": "583",
+      "name": "Men's Business Wear",
+      "parent": "582"
+    },
+    {
+      "id": "584",
+      "name": "Men's Casual Wear",
+      "parent": "582"
+    },
+    {
+      "id": "585",
+      "name": "Men's Formal Wear",
+      "parent": "582"
+    },
+    {
+      "id": "586",
+      "name": "Men's Outerwear",
+      "parent": "582"
+    },
+    {
+      "id": "587",
+      "name": "Men's Sportswear",
+      "parent": "582"
+    },
+    {
+      "id": "588",
+      "name": "Men's Underwear and Sleepwear",
+      "parent": "582"
+    },
+    {
+      "id": "589",
+      "name": "Men's Shoes and Footwear",
+      "parent": "579"
+    },
+    {
+      "id": "590",
+      "name": "Personal Care",
+      "parent": "552"
+    },
+    {
+      "id": "591",
+      "name": "Bath and Shower",
+      "parent": "590"
+    },
+    {
+      "id": "592",
+      "name": "Deodorant and Antiperspirant",
+      "parent": "590"
+    },
+    {
+      "id": "593",
+      "name": "Oral care",
+      "parent": "590"
+    },
+    {
+      "id": "594",
+      "name": "Shaving",
+      "parent": "590"
+    },
+    {
+      "id": "595",
+      "name": "Street Style",
+      "parent": "552"
+    },
+    {
+      "id": "560",
+      "name": "Women's Fashion",
+      "parent": "552"
+    },
+    {
+      "id": "561",
+      "name": "Women's Accessories",
+      "parent": "560"
+    },
+    {
+      "id": "562",
+      "name": "Women's Glasses",
+      "parent": "561"
+    },
+    {
+      "id": "563",
+      "name": "Women's Handbags and Wallets",
+      "parent": "561"
+    },
+    {
+      "id": "564",
+      "name": "Women's Hats and Scarves",
+      "parent": "561"
+    },
+    {
+      "id": "565",
+      "name": "Women's Jewelry and Watches",
+      "parent": "561"
+    },
+    {
+      "id": "566",
+      "name": "Women's Clothing",
+      "parent": "560"
+    },
+    {
+      "id": "567",
+      "name": "Women's Business Wear",
+      "parent": "566"
+    },
+    {
+      "id": "568",
+      "name": "Women's Casual Wear",
+      "parent": "566"
+    },
+    {
+      "id": "569",
+      "name": "Women's Formal Wear",
+      "parent": "566"
+    },
+    {
+      "id": "570",
+      "name": "Women's Intimates and Sleepwear",
+      "parent": "566"
+    },
+    {
+      "id": "571",
+      "name": "Women's Outerwear",
+      "parent": "566"
+    },
+    {
+      "id": "572",
+      "name": "Women's Sportswear",
+      "parent": "566"
+    },
+    {
+      "id": "573",
+      "name": "Women's Shoes and Footwear",
+      "parent": "560"
+    },
+    {
+      "id": "597",
+      "name": "Artificial Intelligence",
+      "parent": "596"
+    },
+    {
+      "id": "598",
+      "name": "Augmented Reality",
+      "parent": "596"
+    },
+    {
+      "id": "600",
+      "name": "Computer Networking",
+      "parent": "599"
+    },
+    {
+      "id": "601",
+      "name": "Computer Peripherals",
+      "parent": "599"
+    },
+    {
+      "id": "603",
+      "name": "3-D Graphics",
+      "parent": "602"
+    },
+    {
+      "id": "608",
+      "name": "Antivirus Software",
+      "parent": "602"
+    },
+    {
+      "id": "609",
+      "name": "Browsers",
+      "parent": "602"
+    },
+    {
+      "id": "610",
+      "name": "Computer Animation",
+      "parent": "602"
+    },
+    {
+      "id": "611",
+      "name": "Databases",
+      "parent": "602"
+    },
+    {
+      "id": "612",
+      "name": "Desktop Publishing",
+      "parent": "602"
+    },
+    {
+      "id": "613",
+      "name": "Digital Audio",
+      "parent": "602"
+    },
+    {
+      "id": "WQC6HR",
+      "name": "Maps & Navigation",
+      "parent": "602"
+    },
+    {
+      "id": "614",
+      "name": "Graphics Software",
+      "parent": "602"
+    },
+    {
+      "id": "615",
+      "name": "Operating Systems",
+      "parent": "602"
+    },
+    {
+      "id": "604",
+      "name": "Photo Editing Software",
+      "parent": "602"
+    },
+    {
+      "id": "605",
+      "name": "Shareware and Freeware",
+      "parent": "602"
+    },
+    {
+      "id": "606",
+      "name": "Video Software",
+      "parent": "602"
+    },
+    {
+      "id": "607",
+      "name": "Web Conferencing",
+      "parent": "602"
+    },
+    {
+      "id": "616",
+      "name": "Data Storage and Warehousing",
+      "parent": "599"
+    },
+    {
+      "id": "617",
+      "name": "Desktops",
+      "parent": "599"
+    },
+    {
+      "id": "618",
+      "name": "Information and Network Security",
+      "parent": "599"
+    },
+    {
+      "id": "619",
+      "name": "Internet",
+      "parent": "599"
+    },
+    {
+      "id": "620",
+      "name": "Cloud Computing",
+      "parent": "619"
+    },
+    {
+      "id": "623",
+      "name": "Email",
+      "parent": "619"
+    },
+    {
+      "id": "624",
+      "name": "Internet for Beginners",
+      "parent": "619"
+    },
+    {
+      "id": "625",
+      "name": "Internet of Things",
+      "parent": "619"
+    },
+    {
+      "id": "626",
+      "name": "IT and Internet Support",
+      "parent": "619"
+    },
+    {
+      "id": "627",
+      "name": "Search",
+      "parent": "619"
+    },
+    {
+      "id": "628",
+      "name": "Social Networking",
+      "parent": "619"
+    },
+    {
+      "id": "629",
+      "name": "Web Design and HTML",
+      "parent": "619"
+    },
+    {
+      "id": "621",
+      "name": "Web Development",
+      "parent": "619"
+    },
+    {
+      "id": "622",
+      "name": "Web Hosting",
+      "parent": "619"
+    },
+    {
+      "id": "630",
+      "name": "Laptops",
+      "parent": "599"
+    },
+    {
+      "id": "631",
+      "name": "Programming Languages",
+      "parent": "599"
+    },
+    {
+      "id": "632",
+      "name": "Consumer Electronics",
+      "parent": "596"
+    },
+    {
+      "id": "633",
+      "name": "Cameras and Camcorders",
+      "parent": "632"
+    },
+    {
+      "id": "634",
+      "name": "Home Entertainment Systems",
+      "parent": "632"
+    },
+    {
+      "id": "635",
+      "name": "Smartphones",
+      "parent": "632"
+    },
+    {
+      "id": "636",
+      "name": "Tablets and E-readers",
+      "parent": "632"
+    },
+    {
+      "id": "637",
+      "name": "Wearable Technology",
+      "parent": "632"
+    },
+    {
+      "id": "638",
+      "name": "Robotics",
+      "parent": "596"
+    },
+    {
+      "id": "639",
+      "name": "Virtual Reality",
+      "parent": "596"
+    },
+    {
+      "id": "653",
+      "name": "Travel",
+      "parent": ""
+    },
+    {
+      "id": "654",
+      "name": "Travel Accessories",
+      "parent": "653"
+    },
+    {
+      "id": "655",
+      "name": "Travel Locations",
+      "parent": "653"
+    },
+    {
+      "id": "656",
+      "name": "Africa Travel",
+      "parent": "655"
+    },
+    {
+      "id": "657",
+      "name": "Asia Travel",
+      "parent": "655"
+    },
+    {
+      "id": "658",
+      "name": "Australia and Oceania Travel",
+      "parent": "655"
+    },
+    {
+      "id": "659",
+      "name": "Europe Travel",
+      "parent": "655"
+    },
+    {
+      "id": "660",
+      "name": "North America Travel",
+      "parent": "655"
+    },
+    {
+      "id": "661",
+      "name": "Polar Travel",
+      "parent": "655"
+    },
+    {
+      "id": "662",
+      "name": "South America Travel",
+      "parent": "655"
+    },
+    {
+      "id": "663",
+      "name": "Travel Preparation and Advice",
+      "parent": "653"
+    },
+    {
+      "id": "664",
+      "name": "Travel Type",
+      "parent": "653"
+    },
+    {
+      "id": "665",
+      "name": "Adventure Travel",
+      "parent": "664"
+    },
+    {
+      "id": "672",
+      "name": "Air Travel",
+      "parent": "664"
+    },
+    {
+      "id": "673",
+      "name": "Beach Travel",
+      "parent": "664"
+    },
+    {
+      "id": "674",
+      "name": "Bed & Breakfasts",
+      "parent": "664"
+    },
+    {
+      "id": "675",
+      "name": "Budget Travel",
+      "parent": "664"
+    },
+    {
+      "id": "676",
+      "name": "Business Travel",
+      "parent": "664"
+    },
+    {
+      "id": "677",
+      "name": "Camping",
+      "parent": "664"
+    },
+    {
+      "id": "678",
+      "name": "Cruises",
+      "parent": "664"
+    },
+    {
+      "id": "679",
+      "name": "Day Trips",
+      "parent": "664"
+    },
+    {
+      "id": "666",
+      "name": "Family Travel",
+      "parent": "664"
+    },
+    {
+      "id": "667",
+      "name": "Honeymoons and Getaways",
+      "parent": "664"
+    },
+    {
+      "id": "668",
+      "name": "Hotels and Motels",
+      "parent": "664"
+    },
+    {
+      "id": "669",
+      "name": "Rail Travel",
+      "parent": "664"
+    },
+    {
+      "id": "670",
+      "name": "Road Trips",
+      "parent": "664"
+    },
+    {
+      "id": "671",
+      "name": "Spas",
+      "parent": "664"
+    },
+    {
+      "id": "680",
+      "name": "Video Gaming",
+      "parent": ""
+    },
+    {
+      "id": "681",
+      "name": "Console Games",
+      "parent": "680"
+    },
+    {
+      "id": "682",
+      "name": "eSports",
+      "parent": "680"
+    },
+    {
+      "id": "683",
+      "name": "Mobile Games",
+      "parent": "680"
+    },
+    {
+      "id": "684",
+      "name": "PC Games",
+      "parent": "680"
+    },
+    {
+      "id": "685",
+      "name": "Video Game Genres",
+      "parent": "680"
+    },
+    {
+      "id": "686",
+      "name": "Action Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "691",
+      "name": "Action-Adventure Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "MQ2XML",
+      "name": "Adult Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "692",
+      "name": "Adventure Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "ZJG29S",
+      "name": "Casino and Gambling Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "693",
+      "name": "Casual Games",
+      "parent": "685"
+    },
+    {
+      "id": "694",
+      "name": "Educational Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "695",
+      "name": "Exercise and Fitness Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "VWGKS7",
+      "name": "Family Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "II436J",
+      "name": "Horror Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "696",
+      "name": "MMOs",
+      "parent": "685"
+    },
+    {
+      "id": "697",
+      "name": "Music and Party Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "698",
+      "name": "Puzzle Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "VK7KD0",
+      "name": "Racing Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "687",
+      "name": "Role-Playing Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "688",
+      "name": "Simulation Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "689",
+      "name": "Sports Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "690",
+      "name": "Strategy Video Games",
+      "parent": "685"
+    },
+    {
+      "id": "389",
+      "name": "War and Conflicts",
+      "parent": ""
+    }
+  ]
+}
