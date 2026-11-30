@@ -1,0 +1,5306 @@
+{
+  "source": {
+    "name": "IPTC Media Topics",
+    "url": "https://iptc.org/standards/media-topics/",
+    "version": "2026-09-30T12:00:00+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "note": "Active English (en-GB) Media Topics. Retired concepts are omitted."
+  },
+  "terms": [
+    {
+      "id": "01000000",
+      "name": "arts, culture, entertainment and media",
+      "parent": ""
+    },
+    {
+      "id": "02000000",
+      "name": "crime, law and justice",
+      "parent": ""
+    },
+    {
+      "id": "03000000",
+      "name": "disaster, accident and emergency incident",
+      "parent": ""
+    },
+    {
+      "id": "04000000",
+      "name": "economy, business and finance",
+      "parent": ""
+    },
+    {
+      "id": "05000000",
+      "name": "education",
+      "parent": ""
+    },
+    {
+      "id": "06000000",
+      "name": "environment",
+      "parent": ""
+    },
+    {
+      "id": "07000000",
+      "name": "health",
+      "parent": ""
+    },
+    {
+      "id": "08000000",
+      "name": "human interest",
+      "parent": ""
+    },
+    {
+      "id": "09000000",
+      "name": "labour",
+      "parent": ""
+    },
+    {
+      "id": "10000000",
+      "name": "lifestyle and leisure",
+      "parent": ""
+    },
+    {
+      "id": "11000000",
+      "name": "politics and government",
+      "parent": ""
+    },
+    {
+      "id": "12000000",
+      "name": "religion",
+      "parent": ""
+    },
+    {
+      "id": "13000000",
+      "name": "science and technology",
+      "parent": ""
+    },
+    {
+      "id": "14000000",
+      "name": "society",
+      "parent": ""
+    },
+    {
+      "id": "15000000",
+      "name": "sport",
+      "parent": ""
+    },
+    {
+      "id": "16000000",
+      "name": "conflict, war and peace",
+      "parent": ""
+    },
+    {
+      "id": "17000000",
+      "name": "weather",
+      "parent": ""
+    },
+    {
+      "id": "20000002",
+      "name": "arts and entertainment",
+      "parent": "01000000"
+    },
+    {
+      "id": "20000003",
+      "name": "animation",
+      "parent": "20000002"
+    },
+    {
+      "id": "20000004",
+      "name": "cartoon",
+      "parent": "20000002"
+    },
+    {
+      "id": "20000005",
+      "name": "cinema",
+      "parent": "20000002"
+    },
+    {
+      "id": "20001181",
+      "name": "festival",
+      "parent": "20000002"
+    },
+    {
+      "id": "20000006",
+      "name": "film festival",
+      "parent": "20001181"
+    },
+    {
+      "id": "20000007",
+      "name": "dance",
+      "parent": "20000002"
+    },
+    {
+      "id": "20000008",
+      "name": "ballet",
+      "parent": "20000007"
+    },
+    {
+      "id": "20000009",
+      "name": "modern dance",
+      "parent": "20000007"
+    },
+    {
+      "id": "20000010",
+      "name": "traditional dance",
+      "parent": "20000007"
+    },
+    {
+      "id": "20000011",
+      "name": "fashion",
+      "parent": "20000002"
+    },
+    {
+      "id": "20000012",
+      "name": "jewellery",
+      "parent": "20000011"
+    },
+    {
+      "id": "20000013",
+      "name": "literature",
+      "parent": "20000002"
+    },
+    {
+      "id": "20000014",
+      "name": "drama (literature)",
+      "parent": "20000013"
+    },
+    {
+      "id": "20000015",
+      "name": "fiction",
+      "parent": "20000013"
+    },
+    {
+      "id": "20000016",
+      "name": "non-fiction",
+      "parent": "20000013"
+    },
+    {
+      "id": "20000017",
+      "name": "poetry",
+      "parent": "20000013"
+    },
+    {
+      "id": "20000018",
+      "name": "music",
+      "parent": "20000002"
+    },
+    {
+      "id": "20000019",
+      "name": "musical instrument",
+      "parent": "20000018"
+    },
+    {
+      "id": "20000020",
+      "name": "musical performance",
+      "parent": "20000018"
+    },
+    {
+      "id": "20000021",
+      "name": "musical genre",
+      "parent": "20000018"
+    },
+    {
+      "id": "20000022",
+      "name": "classical music",
+      "parent": "20000021"
+    },
+    {
+      "id": "20000023",
+      "name": "country music",
+      "parent": "20000021"
+    },
+    {
+      "id": "20000024",
+      "name": "folk music",
+      "parent": "20000021"
+    },
+    {
+      "id": "20000025",
+      "name": "jazz music",
+      "parent": "20000021"
+    },
+    {
+      "id": "20000026",
+      "name": "popular music",
+      "parent": "20000021"
+    },
+    {
+      "id": "20000027",
+      "name": "rock and roll music",
+      "parent": "20000021"
+    },
+    {
+      "id": "20000029",
+      "name": "theatre",
+      "parent": "20000002"
+    },
+    {
+      "id": "20000028",
+      "name": "opera",
+      "parent": "20000029"
+    },
+    {
+      "id": "20000031",
+      "name": "visual arts",
+      "parent": "20000002"
+    },
+    {
+      "id": "20000032",
+      "name": "architecture",
+      "parent": "20000031"
+    },
+    {
+      "id": "20000033",
+      "name": "design (visual arts)",
+      "parent": "20000031"
+    },
+    {
+      "id": "20000034",
+      "name": "drawing",
+      "parent": "20000031"
+    },
+    {
+      "id": "20000035",
+      "name": "painting",
+      "parent": "20000031"
+    },
+    {
+      "id": "20000036",
+      "name": "photography",
+      "parent": "20000031"
+    },
+    {
+      "id": "20000037",
+      "name": "sculpture",
+      "parent": "20000031"
+    },
+    {
+      "id": "20000038",
+      "name": "culture",
+      "parent": "01000000"
+    },
+    {
+      "id": "20000039",
+      "name": "cultural development",
+      "parent": "20000038"
+    },
+    {
+      "id": "20000040",
+      "name": "customs and tradition",
+      "parent": "20000038"
+    },
+    {
+      "id": "20000041",
+      "name": "festive event (culture)",
+      "parent": "20000038"
+    },
+    {
+      "id": "20000042",
+      "name": "language",
+      "parent": "20000038"
+    },
+    {
+      "id": "20000043",
+      "name": "library and museum",
+      "parent": "20000038"
+    },
+    {
+      "id": "20000044",
+      "name": "monument and heritage site",
+      "parent": "20000038"
+    },
+    {
+      "id": "20000045",
+      "name": "mass media",
+      "parent": "01000000"
+    },
+    {
+      "id": "20000046",
+      "name": "news media",
+      "parent": "20000045"
+    },
+    {
+      "id": "20000047",
+      "name": "newspaper",
+      "parent": "20000045"
+    },
+    {
+      "id": "20000048",
+      "name": "online media outlet",
+      "parent": "20000045"
+    },
+    {
+      "id": "20000049",
+      "name": "periodical",
+      "parent": "20000045"
+    },
+    {
+      "id": "20000050",
+      "name": "radio",
+      "parent": "20000045"
+    },
+    {
+      "id": "20000051",
+      "name": "television",
+      "parent": "20000045"
+    },
+    {
+      "id": "20000053",
+      "name": "act of terror",
+      "parent": "16000000"
+    },
+    {
+      "id": "20000054",
+      "name": "act of bioterrorism",
+      "parent": "20000053"
+    },
+    {
+      "id": "20000055",
+      "name": "terrorist bombings",
+      "parent": "20000053"
+    },
+    {
+      "id": "20000056",
+      "name": "armed conflict",
+      "parent": "16000000"
+    },
+    {
+      "id": "20000057",
+      "name": "guerrilla activity",
+      "parent": "20000056"
+    },
+    {
+      "id": "20000058",
+      "name": "international military intervention",
+      "parent": "20000056"
+    },
+    {
+      "id": "20000073",
+      "name": "peace process",
+      "parent": "16000000"
+    },
+    {
+      "id": "20000059",
+      "name": "peacekeeping force",
+      "parent": "20000073"
+    },
+    {
+      "id": "20000060",
+      "name": "military occupation",
+      "parent": "20000056"
+    },
+    {
+      "id": "20001377",
+      "name": "war victims",
+      "parent": "16000000"
+    },
+    {
+      "id": "20000061",
+      "name": "missing in action",
+      "parent": "20001377"
+    },
+    {
+      "id": "20000062",
+      "name": "war",
+      "parent": "20000056"
+    },
+    {
+      "id": "20000063",
+      "name": "civil war",
+      "parent": "20000062"
+    },
+    {
+      "id": "20000065",
+      "name": "civil unrest",
+      "parent": "16000000"
+    },
+    {
+      "id": "20000066",
+      "name": "protests and demonstrations",
+      "parent": "20000065"
+    },
+    {
+      "id": "20000067",
+      "name": "rebellion",
+      "parent": "20000065"
+    },
+    {
+      "id": "20000068",
+      "name": "revolution",
+      "parent": "20000065"
+    },
+    {
+      "id": "20000069",
+      "name": "riot",
+      "parent": "20000065"
+    },
+    {
+      "id": "20000070",
+      "name": "coup d'etat",
+      "parent": "16000000"
+    },
+    {
+      "id": "20000071",
+      "name": "massacre",
+      "parent": "16000000"
+    },
+    {
+      "id": "20000082",
+      "name": "crime",
+      "parent": "02000000"
+    },
+    {
+      "id": "20000072",
+      "name": "genocide",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000074",
+      "name": "peace envoy",
+      "parent": "20000073"
+    },
+    {
+      "id": "20000075",
+      "name": "peace plan",
+      "parent": "20000073"
+    },
+    {
+      "id": "20000076",
+      "name": "peace talks",
+      "parent": "20000073"
+    },
+    {
+      "id": "20000077",
+      "name": "post-war reconstruction",
+      "parent": "16000000"
+    },
+    {
+      "id": "20000078",
+      "name": "disarmament",
+      "parent": "20000073"
+    },
+    {
+      "id": "20000079",
+      "name": "ordnance clearance",
+      "parent": "20000077"
+    },
+    {
+      "id": "20000080",
+      "name": "prisoners of war",
+      "parent": "20001377"
+    },
+    {
+      "id": "20000083",
+      "name": "arson",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000084",
+      "name": "assault",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000085",
+      "name": "sex crime",
+      "parent": "20000084"
+    },
+    {
+      "id": "20000086",
+      "name": "cyber crime",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000087",
+      "name": "corporate crime",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000088",
+      "name": "anti-trust crime",
+      "parent": "20000087"
+    },
+    {
+      "id": "20000089",
+      "name": "breach of contract",
+      "parent": "20000087"
+    },
+    {
+      "id": "20000090",
+      "name": "embezzlement",
+      "parent": "20000087"
+    },
+    {
+      "id": "20000091",
+      "name": "insider trading",
+      "parent": "20000087"
+    },
+    {
+      "id": "20000092",
+      "name": "restraint of trade",
+      "parent": "20000087"
+    },
+    {
+      "id": "20000093",
+      "name": "corruption",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000094",
+      "name": "bribery",
+      "parent": "20000093"
+    },
+    {
+      "id": "20000095",
+      "name": "drug related crimes",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000096",
+      "name": "drug trafficking",
+      "parent": "20000095"
+    },
+    {
+      "id": "20000097",
+      "name": "fraud",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000098",
+      "name": "hijacking",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000099",
+      "name": "homicide",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000100",
+      "name": "kidnapping",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000101",
+      "name": "organised crime",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000102",
+      "name": "gang activity",
+      "parent": "20000101"
+    },
+    {
+      "id": "20000103",
+      "name": "terrorism",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000104",
+      "name": "robbery and theft",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000105",
+      "name": "war crime",
+      "parent": "20000082"
+    },
+    {
+      "id": "20000106",
+      "name": "judiciary",
+      "parent": "02000000"
+    },
+    {
+      "id": "20000107",
+      "name": "court",
+      "parent": "20000106"
+    },
+    {
+      "id": "20000108",
+      "name": "appeal (court)",
+      "parent": "20000107"
+    },
+    {
+      "id": "20000110",
+      "name": "judge",
+      "parent": "20000107"
+    },
+    {
+      "id": "20000111",
+      "name": "trial (court)",
+      "parent": "20000107"
+    },
+    {
+      "id": "20000112",
+      "name": "pre-trial",
+      "parent": "20000111"
+    },
+    {
+      "id": "20000114",
+      "name": "litigation",
+      "parent": "20000111"
+    },
+    {
+      "id": "20000116",
+      "name": "out of court procedures",
+      "parent": "20000106"
+    },
+    {
+      "id": "20000117",
+      "name": "arbitration and mediation",
+      "parent": "20000116"
+    },
+    {
+      "id": "20000118",
+      "name": "prosecution and prosecutors",
+      "parent": "20000106"
+    },
+    {
+      "id": "20000587",
+      "name": "fundamental rights",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000120",
+      "name": "civil rights",
+      "parent": "20000587"
+    },
+    {
+      "id": "20000121",
+      "name": "law",
+      "parent": "02000000"
+    },
+    {
+      "id": "20000122",
+      "name": "civil law",
+      "parent": "20000121"
+    },
+    {
+      "id": "20000124",
+      "name": "regulations",
+      "parent": "20000122"
+    },
+    {
+      "id": "20000123",
+      "name": "antitrust regulations",
+      "parent": "20000124"
+    },
+    {
+      "id": "20000125",
+      "name": "criminal law",
+      "parent": "20000121"
+    },
+    {
+      "id": "20000126",
+      "name": "international law",
+      "parent": "20000121"
+    },
+    {
+      "id": "20000127",
+      "name": "extradition",
+      "parent": "20000126"
+    },
+    {
+      "id": "20000128",
+      "name": "international court and tribunal",
+      "parent": "20000126"
+    },
+    {
+      "id": "20000129",
+      "name": "law enforcement",
+      "parent": "02000000"
+    },
+    {
+      "id": "20000130",
+      "name": "arrest",
+      "parent": "20000129"
+    },
+    {
+      "id": "20000131",
+      "name": "investigation (criminal)",
+      "parent": "20000129"
+    },
+    {
+      "id": "20000132",
+      "name": "missing person",
+      "parent": "20000131"
+    },
+    {
+      "id": "20000133",
+      "name": "police",
+      "parent": "20000129"
+    },
+    {
+      "id": "20000134",
+      "name": "sentencing (criminal)",
+      "parent": "20000111"
+    },
+    {
+      "id": "20000135",
+      "name": "capital punishment",
+      "parent": "20000134"
+    },
+    {
+      "id": "20000136",
+      "name": "fine (penalty)",
+      "parent": "20000134"
+    },
+    {
+      "id": "20000137",
+      "name": "prison",
+      "parent": "20000134"
+    },
+    {
+      "id": "20000139",
+      "name": "accident and emergency incident",
+      "parent": "03000000"
+    },
+    {
+      "id": "20000140",
+      "name": "explosion accident and incident",
+      "parent": "20000139"
+    },
+    {
+      "id": "20000141",
+      "name": "industrial accident and incident",
+      "parent": "20000139"
+    },
+    {
+      "id": "20000142",
+      "name": "nuclear accident and incident",
+      "parent": "20000141"
+    },
+    {
+      "id": "20000143",
+      "name": "transportation accident and incident",
+      "parent": "20000139"
+    },
+    {
+      "id": "20000144",
+      "name": "air and space accident and incident",
+      "parent": "20000143"
+    },
+    {
+      "id": "20000145",
+      "name": "maritime accident and incident",
+      "parent": "20000143"
+    },
+    {
+      "id": "20000146",
+      "name": "railway accident and incident",
+      "parent": "20000143"
+    },
+    {
+      "id": "20000147",
+      "name": "road accident and incident",
+      "parent": "20000143"
+    },
+    {
+      "id": "20000148",
+      "name": "disaster",
+      "parent": "03000000"
+    },
+    {
+      "id": "20000149",
+      "name": "famine",
+      "parent": "20000148"
+    },
+    {
+      "id": "20000150",
+      "name": "fire",
+      "parent": "20000148"
+    },
+    {
+      "id": "20000151",
+      "name": "natural disaster",
+      "parent": "20000148"
+    },
+    {
+      "id": "20000152",
+      "name": "drought",
+      "parent": "20000151"
+    },
+    {
+      "id": "20000153",
+      "name": "earthquake",
+      "parent": "20000151"
+    },
+    {
+      "id": "20000154",
+      "name": "flood",
+      "parent": "20000151"
+    },
+    {
+      "id": "20000155",
+      "name": "landslide",
+      "parent": "20000151"
+    },
+    {
+      "id": "20000156",
+      "name": "avalanche",
+      "parent": "20000155"
+    },
+    {
+      "id": "20000157",
+      "name": "meteorological disaster",
+      "parent": "20000151"
+    },
+    {
+      "id": "20000158",
+      "name": "windstorms",
+      "parent": "20000157"
+    },
+    {
+      "id": "20000159",
+      "name": "volcanic eruption",
+      "parent": "20000151"
+    },
+    {
+      "id": "20000161",
+      "name": "structural failure",
+      "parent": "20000139"
+    },
+    {
+      "id": "20000168",
+      "name": "emergency response",
+      "parent": "03000000"
+    },
+    {
+      "id": "20000170",
+      "name": "business information",
+      "parent": "04000000"
+    },
+    {
+      "id": "20000183",
+      "name": "business financing",
+      "parent": "20000170"
+    },
+    {
+      "id": "20000174",
+      "name": "bankruptcy",
+      "parent": "20000183"
+    },
+    {
+      "id": "20000396",
+      "name": "stocks and securities",
+      "parent": "20000183"
+    },
+    {
+      "id": "20000175",
+      "name": "stock buyback",
+      "parent": "20000396"
+    },
+    {
+      "id": "20001365",
+      "name": "business reporting and performance",
+      "parent": "20000170"
+    },
+    {
+      "id": "20000176",
+      "name": "credit rating",
+      "parent": "20001365"
+    },
+    {
+      "id": "20000177",
+      "name": "corporate dividends",
+      "parent": "20000396"
+    },
+    {
+      "id": "20000178",
+      "name": "corporate earnings",
+      "parent": "20001365"
+    },
+    {
+      "id": "20000180",
+      "name": "financial statement",
+      "parent": "20001365"
+    },
+    {
+      "id": "20000199",
+      "name": "business governance",
+      "parent": "20000170"
+    },
+    {
+      "id": "20000181",
+      "name": "proxy filing",
+      "parent": "20000199"
+    },
+    {
+      "id": "20000182",
+      "name": "financially distressed company",
+      "parent": "20000183"
+    },
+    {
+      "id": "20000185",
+      "name": "shareholder activity",
+      "parent": "20000199"
+    },
+    {
+      "id": "20000186",
+      "name": "stock activity",
+      "parent": "20000396"
+    },
+    {
+      "id": "20000187",
+      "name": "stock flotation",
+      "parent": "20000396"
+    },
+    {
+      "id": "20000188",
+      "name": "human resources",
+      "parent": "20000170"
+    },
+    {
+      "id": "20000189",
+      "name": "layoffs and downsizing",
+      "parent": "20000188"
+    },
+    {
+      "id": "20000190",
+      "name": "executive officer",
+      "parent": "20000188"
+    },
+    {
+      "id": "20000192",
+      "name": "business strategy and marketing",
+      "parent": "20000170"
+    },
+    {
+      "id": "20000193",
+      "name": "annual and special corporate meeting",
+      "parent": "20000199"
+    },
+    {
+      "id": "20000194",
+      "name": "annual report",
+      "parent": "20000199"
+    },
+    {
+      "id": "20000195",
+      "name": "board of directors",
+      "parent": "20000199"
+    },
+    {
+      "id": "20000196",
+      "name": "commercial contract",
+      "parent": "20000192"
+    },
+    {
+      "id": "20001366",
+      "name": "business restructuring",
+      "parent": "20000170"
+    },
+    {
+      "id": "20000197",
+      "name": "company spin-off",
+      "parent": "20001366"
+    },
+    {
+      "id": "20000198",
+      "name": "economic globalisation",
+      "parent": "20000192"
+    },
+    {
+      "id": "20000200",
+      "name": "joint venture",
+      "parent": "20001366"
+    },
+    {
+      "id": "20000201",
+      "name": "leveraged buyout",
+      "parent": "20001366"
+    },
+    {
+      "id": "20000203",
+      "name": "management buyout",
+      "parent": "20001366"
+    },
+    {
+      "id": "20000204",
+      "name": "merger or acquisition",
+      "parent": "20001366"
+    },
+    {
+      "id": "20000205",
+      "name": "new product or service",
+      "parent": "20000192"
+    },
+    {
+      "id": "20000206",
+      "name": "patent, copyright and trademark",
+      "parent": "20000192"
+    },
+    {
+      "id": "20000207",
+      "name": "product recall",
+      "parent": "20000192"
+    },
+    {
+      "id": "20000208",
+      "name": "research and development",
+      "parent": "20000192"
+    },
+    {
+      "id": "20000209",
+      "name": "products and services",
+      "parent": "04000000"
+    },
+    {
+      "id": "20000210",
+      "name": "agriculture",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000213",
+      "name": "commercial fishing",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000214",
+      "name": "forestry and timber",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000217",
+      "name": "chemicals",
+      "parent": "20000209"
+    },
+    {
+      "id": "20001354",
+      "name": "healthcare industry",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000218",
+      "name": "biotechnology business",
+      "parent": "20001354"
+    },
+    {
+      "id": "20000223",
+      "name": "pharmaceutical",
+      "parent": "20001354"
+    },
+    {
+      "id": "20000224",
+      "name": "plastic",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000225",
+      "name": "computing and information technology",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000226",
+      "name": "computer and telecommunications hardware",
+      "parent": "20000225"
+    },
+    {
+      "id": "20000228",
+      "name": "satellite technology",
+      "parent": "20000225"
+    },
+    {
+      "id": "20000230",
+      "name": "semiconductor and electronic component",
+      "parent": "20000225"
+    },
+    {
+      "id": "20000231",
+      "name": "software and applications",
+      "parent": "20000225"
+    },
+    {
+      "id": "20000233",
+      "name": "telecommunication service",
+      "parent": "20000225"
+    },
+    {
+      "id": "20000234",
+      "name": "wireless technology",
+      "parent": "20000225"
+    },
+    {
+      "id": "20000235",
+      "name": "construction and property",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000242",
+      "name": "restoration",
+      "parent": "20000044"
+    },
+    {
+      "id": "20000243",
+      "name": "consumer goods",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000245",
+      "name": "clothing",
+      "parent": "20000243"
+    },
+    {
+      "id": "20001289",
+      "name": "sales channel",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000252",
+      "name": "retail",
+      "parent": "20001289"
+    },
+    {
+      "id": "20000246",
+      "name": "department store",
+      "parent": "20000252"
+    },
+    {
+      "id": "20000247",
+      "name": "online shopping",
+      "parent": "20000252"
+    },
+    {
+      "id": "20000249",
+      "name": "luxury good",
+      "parent": "20000243"
+    },
+    {
+      "id": "20000253",
+      "name": "specialty store",
+      "parent": "20000252"
+    },
+    {
+      "id": "20000254",
+      "name": "toy and game",
+      "parent": "20000243"
+    },
+    {
+      "id": "20000255",
+      "name": "wholesale",
+      "parent": "20001289"
+    },
+    {
+      "id": "20000256",
+      "name": "energy and resource",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000257",
+      "name": "renewable energy",
+      "parent": "20000256"
+    },
+    {
+      "id": "20000258",
+      "name": "coal",
+      "parent": "20000256"
+    },
+    {
+      "id": "20001243",
+      "name": "oil and gas",
+      "parent": "20000256"
+    },
+    {
+      "id": "20000259",
+      "name": "diesel fuel",
+      "parent": "20001243"
+    },
+    {
+      "id": "20001244",
+      "name": "utilities",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000260",
+      "name": "electricity",
+      "parent": "20001244"
+    },
+    {
+      "id": "20000263",
+      "name": "natural gas",
+      "parent": "20001243"
+    },
+    {
+      "id": "20000265",
+      "name": "nuclear power",
+      "parent": "20000256"
+    },
+    {
+      "id": "20000268",
+      "name": "petrol",
+      "parent": "20001243"
+    },
+    {
+      "id": "20000269",
+      "name": "waste management",
+      "parent": "20001244"
+    },
+    {
+      "id": "20000270",
+      "name": "water supply",
+      "parent": "20001244"
+    },
+    {
+      "id": "20001370",
+      "name": "financial service",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000272",
+      "name": "accountancy and auditing",
+      "parent": "20001370"
+    },
+    {
+      "id": "20000273",
+      "name": "auction",
+      "parent": "20001289"
+    },
+    {
+      "id": "20000274",
+      "name": "banking",
+      "parent": "20001370"
+    },
+    {
+      "id": "20001371",
+      "name": "business service",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000275",
+      "name": "consultancy",
+      "parent": "20001371"
+    },
+    {
+      "id": "20000276",
+      "name": "employment agency",
+      "parent": "20001371"
+    },
+    {
+      "id": "20000278",
+      "name": "health care provider",
+      "parent": "20001354"
+    },
+    {
+      "id": "20000279",
+      "name": "insurance",
+      "parent": "20001370"
+    },
+    {
+      "id": "20000280",
+      "name": "financial advisory service",
+      "parent": "20001370"
+    },
+    {
+      "id": "20000282",
+      "name": "legal service",
+      "parent": "20001371"
+    },
+    {
+      "id": "20000283",
+      "name": "market research",
+      "parent": "20000192"
+    },
+    {
+      "id": "20000284",
+      "name": "market trend",
+      "parent": "20000192"
+    },
+    {
+      "id": "20000287",
+      "name": "personal finance and investment",
+      "parent": "20001370"
+    },
+    {
+      "id": "20000290",
+      "name": "rental service",
+      "parent": "20001371"
+    },
+    {
+      "id": "20000291",
+      "name": "shipping and postal service",
+      "parent": "20001371"
+    },
+    {
+      "id": "20000292",
+      "name": "stock broking",
+      "parent": "20001370"
+    },
+    {
+      "id": "20000294",
+      "name": "manufacturing and engineering",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000295",
+      "name": "aerospace",
+      "parent": "20000294"
+    },
+    {
+      "id": "20000296",
+      "name": "automotive",
+      "parent": "20000294"
+    },
+    {
+      "id": "20000297",
+      "name": "defence equipment",
+      "parent": "20000294"
+    },
+    {
+      "id": "20000298",
+      "name": "electrical appliance",
+      "parent": "20000294"
+    },
+    {
+      "id": "20000299",
+      "name": "heavy engineering",
+      "parent": "20000294"
+    },
+    {
+      "id": "20000302",
+      "name": "machine manufacturing",
+      "parent": "20000294"
+    },
+    {
+      "id": "20000303",
+      "name": "shipbuilding",
+      "parent": "20000294"
+    },
+    {
+      "id": "20000304",
+      "name": "media and entertainment industry",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000305",
+      "name": "advertising",
+      "parent": "20000304"
+    },
+    {
+      "id": "20000306",
+      "name": "books and publishing",
+      "parent": "20000304"
+    },
+    {
+      "id": "20000307",
+      "name": "film industry",
+      "parent": "20000304"
+    },
+    {
+      "id": "20000308",
+      "name": "music industry",
+      "parent": "20000304"
+    },
+    {
+      "id": "20000312",
+      "name": "public relations",
+      "parent": "20000304"
+    },
+    {
+      "id": "20000313",
+      "name": "radio industry",
+      "parent": "20000304"
+    },
+    {
+      "id": "20000314",
+      "name": "satellite and cable service",
+      "parent": "20000304"
+    },
+    {
+      "id": "20000315",
+      "name": "television industry",
+      "parent": "20000304"
+    },
+    {
+      "id": "20000316",
+      "name": "metal and mineral mining and refining",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000317",
+      "name": "building material",
+      "parent": "20000235"
+    },
+    {
+      "id": "20000318",
+      "name": "precious material",
+      "parent": "20000316"
+    },
+    {
+      "id": "20000324",
+      "name": "beverage and grocery",
+      "parent": "20000243"
+    },
+    {
+      "id": "20000325",
+      "name": "furnishings and furniture",
+      "parent": "20000243"
+    },
+    {
+      "id": "20000330",
+      "name": "tobacco and nicotine",
+      "parent": "20000243"
+    },
+    {
+      "id": "20000331",
+      "name": "tourism and leisure industry",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000332",
+      "name": "casinos and gambling",
+      "parent": "20000331"
+    },
+    {
+      "id": "20000333",
+      "name": "hotel and accommodation",
+      "parent": "20000331"
+    },
+    {
+      "id": "20000334",
+      "name": "recreational and sporting goods",
+      "parent": "20000331"
+    },
+    {
+      "id": "20000335",
+      "name": "restaurant and catering",
+      "parent": "20000331"
+    },
+    {
+      "id": "20000336",
+      "name": "tour operator",
+      "parent": "20000331"
+    },
+    {
+      "id": "20000337",
+      "name": "transport",
+      "parent": "20000209"
+    },
+    {
+      "id": "20000338",
+      "name": "air transport",
+      "parent": "20000337"
+    },
+    {
+      "id": "20000509",
+      "name": "employment",
+      "parent": "09000000"
+    },
+    {
+      "id": "20000339",
+      "name": "commuting",
+      "parent": "20000509"
+    },
+    {
+      "id": "20000340",
+      "name": "railway transport",
+      "parent": "20000337"
+    },
+    {
+      "id": "20000341",
+      "name": "road transport",
+      "parent": "20000337"
+    },
+    {
+      "id": "20000343",
+      "name": "waterway and maritime transport",
+      "parent": "20000337"
+    },
+    {
+      "id": "20000344",
+      "name": "economy",
+      "parent": "04000000"
+    },
+    {
+      "id": "20000621",
+      "name": "government policy",
+      "parent": "11000000"
+    },
+    {
+      "id": "20000345",
+      "name": "economic policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000346",
+      "name": "economic trends and indicators",
+      "parent": "20000344"
+    },
+    {
+      "id": "20000349",
+      "name": "business enterprise",
+      "parent": "04000000"
+    },
+    {
+      "id": "20000350",
+      "name": "central bank",
+      "parent": "20000344"
+    },
+    {
+      "id": "20000352",
+      "name": "consumer confidence",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000355",
+      "name": "currency",
+      "parent": "20000344"
+    },
+    {
+      "id": "20000356",
+      "name": "deflation",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000357",
+      "name": "economic growth",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000359",
+      "name": "gross domestic product",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000360",
+      "name": "industrial production",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000361",
+      "name": "inventories",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000362",
+      "name": "productivity",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000363",
+      "name": "economic organisation",
+      "parent": "20000344"
+    },
+    {
+      "id": "20000364",
+      "name": "emerging market",
+      "parent": "20000344"
+    },
+    {
+      "id": "20000365",
+      "name": "employment statistics",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000366",
+      "name": "exporting",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000368",
+      "name": "government debt",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000369",
+      "name": "importing",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000370",
+      "name": "inflation",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000379",
+      "name": "monetary policy",
+      "parent": "20000344"
+    },
+    {
+      "id": "20000371",
+      "name": "interest rates",
+      "parent": "20000379"
+    },
+    {
+      "id": "20000372",
+      "name": "international economic institution",
+      "parent": "20000344"
+    },
+    {
+      "id": "20000373",
+      "name": "international trade",
+      "parent": "20000344"
+    },
+    {
+      "id": "20000374",
+      "name": "trade agreements",
+      "parent": "20000373"
+    },
+    {
+      "id": "20000375",
+      "name": "balance of trade",
+      "parent": "20000373"
+    },
+    {
+      "id": "20000376",
+      "name": "trade dispute",
+      "parent": "20000373"
+    },
+    {
+      "id": "20000377",
+      "name": "trade policy",
+      "parent": "20000373"
+    },
+    {
+      "id": "20000380",
+      "name": "mortgages",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000381",
+      "name": "mutual funds",
+      "parent": "20000344"
+    },
+    {
+      "id": "20000383",
+      "name": "recession",
+      "parent": "20000346"
+    },
+    {
+      "id": "20000384",
+      "name": "tariff",
+      "parent": "20000373"
+    },
+    {
+      "id": "20000385",
+      "name": "market and exchange",
+      "parent": "04000000"
+    },
+    {
+      "id": "20000386",
+      "name": "commodities market",
+      "parent": "20000385"
+    },
+    {
+      "id": "20000387",
+      "name": "energy market",
+      "parent": "20000386"
+    },
+    {
+      "id": "20000388",
+      "name": "metal",
+      "parent": "20000386"
+    },
+    {
+      "id": "20000390",
+      "name": "debt market",
+      "parent": "20000385"
+    },
+    {
+      "id": "20000391",
+      "name": "foreign exchange market",
+      "parent": "20000385"
+    },
+    {
+      "id": "20000392",
+      "name": "loan market",
+      "parent": "20000385"
+    },
+    {
+      "id": "20000393",
+      "name": "loans and lending",
+      "parent": "20001370"
+    },
+    {
+      "id": "20000395",
+      "name": "derivatives",
+      "parent": "20000396"
+    },
+    {
+      "id": "20000398",
+      "name": "parents group",
+      "parent": "05000000"
+    },
+    {
+      "id": "20000399",
+      "name": "religious education",
+      "parent": "05000000"
+    },
+    {
+      "id": "20000400",
+      "name": "school",
+      "parent": "05000000"
+    },
+    {
+      "id": "20000401",
+      "name": "primary education",
+      "parent": "20000400"
+    },
+    {
+      "id": "20000403",
+      "name": "adult and continuing education",
+      "parent": "20000400"
+    },
+    {
+      "id": "20000404",
+      "name": "upper secondary education",
+      "parent": "20000400"
+    },
+    {
+      "id": "20000405",
+      "name": "college and university",
+      "parent": "20000400"
+    },
+    {
+      "id": "20000408",
+      "name": "lower secondary education",
+      "parent": "20000400"
+    },
+    {
+      "id": "20000409",
+      "name": "early childhood education",
+      "parent": "20000400"
+    },
+    {
+      "id": "20000410",
+      "name": "social learning",
+      "parent": "05000000"
+    },
+    {
+      "id": "20000412",
+      "name": "curriculum",
+      "parent": "05000000"
+    },
+    {
+      "id": "20000413",
+      "name": "educational testing and examinations",
+      "parent": "05000000"
+    },
+    {
+      "id": "20000414",
+      "name": "entrance examination",
+      "parent": "05000000"
+    },
+    {
+      "id": "20000415",
+      "name": "students",
+      "parent": "05000000"
+    },
+    {
+      "id": "20000416",
+      "name": "teachers",
+      "parent": "05000000"
+    },
+    {
+      "id": "20000418",
+      "name": "climate change",
+      "parent": "06000000"
+    },
+    {
+      "id": "20000420",
+      "name": "conservation",
+      "parent": "06000000"
+    },
+    {
+      "id": "20000422",
+      "name": "nature preserve",
+      "parent": "20000420"
+    },
+    {
+      "id": "20000423",
+      "name": "environmental policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000424",
+      "name": "environmental pollution",
+      "parent": "06000000"
+    },
+    {
+      "id": "20000425",
+      "name": "air pollution",
+      "parent": "20000424"
+    },
+    {
+      "id": "20000426",
+      "name": "environmental clean-up",
+      "parent": "20000424"
+    },
+    {
+      "id": "20000427",
+      "name": "hazardous material",
+      "parent": "20000424"
+    },
+    {
+      "id": "20000428",
+      "name": "waste material",
+      "parent": "20000424"
+    },
+    {
+      "id": "20000429",
+      "name": "water pollution",
+      "parent": "20000424"
+    },
+    {
+      "id": "20000430",
+      "name": "natural resource",
+      "parent": "06000000"
+    },
+    {
+      "id": "20000441",
+      "name": "nature",
+      "parent": "06000000"
+    },
+    {
+      "id": "20000433",
+      "name": "forest",
+      "parent": "20000441"
+    },
+    {
+      "id": "20000434",
+      "name": "mountain",
+      "parent": "20000441"
+    },
+    {
+      "id": "20000438",
+      "name": "ocean",
+      "parent": "20000441"
+    },
+    {
+      "id": "20000439",
+      "name": "river",
+      "parent": "20000441"
+    },
+    {
+      "id": "20000440",
+      "name": "wetland",
+      "parent": "20000441"
+    },
+    {
+      "id": "20000442",
+      "name": "ecosystem",
+      "parent": "20000441"
+    },
+    {
+      "id": "20000443",
+      "name": "endangered species",
+      "parent": "20000441"
+    },
+    {
+      "id": "20000444",
+      "name": "invasive species",
+      "parent": "20000441"
+    },
+    {
+      "id": "20000446",
+      "name": "disease and condition",
+      "parent": "07000000"
+    },
+    {
+      "id": "20000447",
+      "name": "cancer",
+      "parent": "20000446"
+    },
+    {
+      "id": "20000448",
+      "name": "communicable disease",
+      "parent": "20000446"
+    },
+    {
+      "id": "20000449",
+      "name": "epidemic and pandemic",
+      "parent": "20000448"
+    },
+    {
+      "id": "20000451",
+      "name": "viral disease",
+      "parent": "20000448"
+    },
+    {
+      "id": "20000452",
+      "name": "HIV and AIDS",
+      "parent": "20000451"
+    },
+    {
+      "id": "20000454",
+      "name": "heart disease",
+      "parent": "20000446"
+    },
+    {
+      "id": "20000456",
+      "name": "injury",
+      "parent": "20000446"
+    },
+    {
+      "id": "20000457",
+      "name": "medical condition",
+      "parent": "20000446"
+    },
+    {
+      "id": "20000458",
+      "name": "mental health and disorder",
+      "parent": "20000446"
+    },
+    {
+      "id": "20000459",
+      "name": "eating disorder",
+      "parent": "20000458"
+    },
+    {
+      "id": "20000460",
+      "name": "obesity",
+      "parent": "20000457"
+    },
+    {
+      "id": "20000461",
+      "name": "health facility",
+      "parent": "07000000"
+    },
+    {
+      "id": "20000462",
+      "name": "hospital",
+      "parent": "20000461"
+    },
+    {
+      "id": "20000463",
+      "name": "health organisation",
+      "parent": "07000000"
+    },
+    {
+      "id": "20000464",
+      "name": "health treatment and procedure",
+      "parent": "07000000"
+    },
+    {
+      "id": "20000465",
+      "name": "diet",
+      "parent": "20000464"
+    },
+    {
+      "id": "20000466",
+      "name": "dietary supplement",
+      "parent": "20000465"
+    },
+    {
+      "id": "20000467",
+      "name": "non-prescription drug",
+      "parent": "20000464"
+    },
+    {
+      "id": "20000468",
+      "name": "prescription drug",
+      "parent": "20000464"
+    },
+    {
+      "id": "20000469",
+      "name": "medical test",
+      "parent": "20000464"
+    },
+    {
+      "id": "20000470",
+      "name": "health care approach",
+      "parent": "20000464"
+    },
+    {
+      "id": "20000471",
+      "name": "herbal medicine",
+      "parent": "20000470"
+    },
+    {
+      "id": "20000472",
+      "name": "holistic medicine",
+      "parent": "20000470"
+    },
+    {
+      "id": "20000473",
+      "name": "traditional Chinese medicine",
+      "parent": "20000470"
+    },
+    {
+      "id": "20000474",
+      "name": "conventional medicine",
+      "parent": "20000470"
+    },
+    {
+      "id": "20000477",
+      "name": "vaccine",
+      "parent": "20000464"
+    },
+    {
+      "id": "20000478",
+      "name": "therapy",
+      "parent": "20000464"
+    },
+    {
+      "id": "20000479",
+      "name": "healthcare policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000480",
+      "name": "government health care",
+      "parent": "07000000"
+    },
+    {
+      "id": "20000483",
+      "name": "health insurance",
+      "parent": "07000000"
+    },
+    {
+      "id": "20000484",
+      "name": "private health care",
+      "parent": "07000000"
+    },
+    {
+      "id": "20000485",
+      "name": "medical profession",
+      "parent": "07000000"
+    },
+    {
+      "id": "20000486",
+      "name": "medical service",
+      "parent": "20000485"
+    },
+    {
+      "id": "20000487",
+      "name": "medical specialisation",
+      "parent": "20000485"
+    },
+    {
+      "id": "20000490",
+      "name": "paediatrics",
+      "parent": "20000487"
+    },
+    {
+      "id": "20000492",
+      "name": "medical staff",
+      "parent": "20000485"
+    },
+    {
+      "id": "20000500",
+      "name": "animal",
+      "parent": "20000441"
+    },
+    {
+      "id": "20000494",
+      "name": "animal disease",
+      "parent": "20000500"
+    },
+    {
+      "id": "20000507",
+      "name": "flowers and plants",
+      "parent": "20000441"
+    },
+    {
+      "id": "20000495",
+      "name": "plant disease",
+      "parent": "20000507"
+    },
+    {
+      "id": "20000498",
+      "name": "award and prize",
+      "parent": "08000000"
+    },
+    {
+      "id": "20000499",
+      "name": "record and achievement",
+      "parent": "08000000"
+    },
+    {
+      "id": "20000501",
+      "name": "ceremony",
+      "parent": "08000000"
+    },
+    {
+      "id": "20000503",
+      "name": "human mishap",
+      "parent": "08000000"
+    },
+    {
+      "id": "20000504",
+      "name": "high society",
+      "parent": "08000000"
+    },
+    {
+      "id": "20000505",
+      "name": "celebrity",
+      "parent": "08000000"
+    },
+    {
+      "id": "20000506",
+      "name": "royalty",
+      "parent": "20000504"
+    },
+    {
+      "id": "20000510",
+      "name": "apprenticeship",
+      "parent": "20000509"
+    },
+    {
+      "id": "20000511",
+      "name": "child labour",
+      "parent": "20000509"
+    },
+    {
+      "id": "20000512",
+      "name": "employee",
+      "parent": "20000509"
+    },
+    {
+      "id": "20000513",
+      "name": "employer",
+      "parent": "20000509"
+    },
+    {
+      "id": "20000514",
+      "name": "employment training",
+      "parent": "20000509"
+    },
+    {
+      "id": "20000518",
+      "name": "wages and benefits",
+      "parent": "20000509"
+    },
+    {
+      "id": "20000520",
+      "name": "social security",
+      "parent": "20000518"
+    },
+    {
+      "id": "20000521",
+      "name": "employment legislation",
+      "parent": "09000000"
+    },
+    {
+      "id": "20000522",
+      "name": "workplace health and safety",
+      "parent": "20000521"
+    },
+    {
+      "id": "20000523",
+      "name": "labour market",
+      "parent": "09000000"
+    },
+    {
+      "id": "20000524",
+      "name": "labour relations",
+      "parent": "09000000"
+    },
+    {
+      "id": "20000525",
+      "name": "collective agreements",
+      "parent": "20000524"
+    },
+    {
+      "id": "20000529",
+      "name": "labour dispute",
+      "parent": "20000524"
+    },
+    {
+      "id": "20000530",
+      "name": "labour strike",
+      "parent": "20000529"
+    },
+    {
+      "id": "20000531",
+      "name": "retirement",
+      "parent": "09000000"
+    },
+    {
+      "id": "20000532",
+      "name": "pension",
+      "parent": "20000531"
+    },
+    {
+      "id": "20000533",
+      "name": "unemployment",
+      "parent": "09000000"
+    },
+    {
+      "id": "20000535",
+      "name": "unemployment benefits",
+      "parent": "20000533"
+    },
+    {
+      "id": "20000536",
+      "name": "unions",
+      "parent": "09000000"
+    },
+    {
+      "id": "20000538",
+      "name": "leisure",
+      "parent": "10000000"
+    },
+    {
+      "id": "20000539",
+      "name": "club and association",
+      "parent": "20000538"
+    },
+    {
+      "id": "20000540",
+      "name": "game",
+      "parent": "20000538"
+    },
+    {
+      "id": "20000541",
+      "name": "board game",
+      "parent": "20000540"
+    },
+    {
+      "id": "20000542",
+      "name": "card game",
+      "parent": "20000540"
+    },
+    {
+      "id": "20000543",
+      "name": "children's game",
+      "parent": "20000540"
+    },
+    {
+      "id": "20000544",
+      "name": "dice game",
+      "parent": "20000540"
+    },
+    {
+      "id": "20000545",
+      "name": "outdoor game",
+      "parent": "20000540"
+    },
+    {
+      "id": "20000546",
+      "name": "puzzle",
+      "parent": "20000540"
+    },
+    {
+      "id": "20000547",
+      "name": "tile game",
+      "parent": "20000540"
+    },
+    {
+      "id": "20000548",
+      "name": "video game",
+      "parent": "20000540"
+    },
+    {
+      "id": "20000549",
+      "name": "gaming and lottery",
+      "parent": "20000538"
+    },
+    {
+      "id": "20000550",
+      "name": "hobby",
+      "parent": "20000538"
+    },
+    {
+      "id": "20000551",
+      "name": "holiday",
+      "parent": "20000538"
+    },
+    {
+      "id": "20000552",
+      "name": "public holiday",
+      "parent": "20000551"
+    },
+    {
+      "id": "20000553",
+      "name": "leisure venue",
+      "parent": "20000538"
+    },
+    {
+      "id": "20000554",
+      "name": "amusement park",
+      "parent": "20000553"
+    },
+    {
+      "id": "20000555",
+      "name": "bar",
+      "parent": "20000553"
+    },
+    {
+      "id": "20000556",
+      "name": "cafe",
+      "parent": "20000553"
+    },
+    {
+      "id": "20000557",
+      "name": "nightclub",
+      "parent": "20000553"
+    },
+    {
+      "id": "20000558",
+      "name": "restaurant",
+      "parent": "20000553"
+    },
+    {
+      "id": "20000560",
+      "name": "outdoor recreational activities",
+      "parent": "20000538"
+    },
+    {
+      "id": "20000561",
+      "name": "fishing",
+      "parent": "20000560"
+    },
+    {
+      "id": "20000562",
+      "name": "hunting",
+      "parent": "20000560"
+    },
+    {
+      "id": "20000563",
+      "name": "travel and tourism",
+      "parent": "20000538"
+    },
+    {
+      "id": "20000565",
+      "name": "lifestyle",
+      "parent": "10000000"
+    },
+    {
+      "id": "20000566",
+      "name": "automobile enthusiasm",
+      "parent": "20000550"
+    },
+    {
+      "id": "20000567",
+      "name": "bicycle enthusiasm",
+      "parent": "20000550"
+    },
+    {
+      "id": "20000568",
+      "name": "food and drink enthusiasm",
+      "parent": "20000550"
+    },
+    {
+      "id": "20000569",
+      "name": "organic food",
+      "parent": "20000565"
+    },
+    {
+      "id": "20000570",
+      "name": "house and home",
+      "parent": "20000565"
+    },
+    {
+      "id": "20000571",
+      "name": "motorcycle enthusiasm",
+      "parent": "20000550"
+    },
+    {
+      "id": "20000572",
+      "name": "trend",
+      "parent": "20000565"
+    },
+    {
+      "id": "20000574",
+      "name": "election",
+      "parent": "11000000"
+    },
+    {
+      "id": "20000575",
+      "name": "citizens' initiative and recall",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000576",
+      "name": "voting system",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000577",
+      "name": "intergovernmental elections",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000578",
+      "name": "local elections",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000579",
+      "name": "national elections",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000581",
+      "name": "campaign finance",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000582",
+      "name": "political candidates",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000583",
+      "name": "primary elections",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000584",
+      "name": "referendum",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000585",
+      "name": "regional elections",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000586",
+      "name": "voting",
+      "parent": "20000574"
+    },
+    {
+      "id": "20000588",
+      "name": "censorship and freedom of speech",
+      "parent": "20000587"
+    },
+    {
+      "id": "20000590",
+      "name": "freedom of religion",
+      "parent": "20000587"
+    },
+    {
+      "id": "20000591",
+      "name": "freedom of the press",
+      "parent": "20000587"
+    },
+    {
+      "id": "20000592",
+      "name": "human rights",
+      "parent": "20000587"
+    },
+    {
+      "id": "20000593",
+      "name": "government",
+      "parent": "11000000"
+    },
+    {
+      "id": "20000595",
+      "name": "government employee",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000596",
+      "name": "public officials",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000597",
+      "name": "constitution (law)",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000598",
+      "name": "national security",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000599",
+      "name": "armed forces",
+      "parent": "20000598"
+    },
+    {
+      "id": "20000600",
+      "name": "veterans' affairs",
+      "parent": "20000599"
+    },
+    {
+      "id": "20000602",
+      "name": "military weaponry and equipment",
+      "parent": "20000598"
+    },
+    {
+      "id": "20000605",
+      "name": "espionage and intelligence",
+      "parent": "20000598"
+    },
+    {
+      "id": "20000606",
+      "name": "executive (government)",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000607",
+      "name": "government budget",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000610",
+      "name": "head of state",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000611",
+      "name": "impeachment",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000612",
+      "name": "local authority",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000613",
+      "name": "minister or secretary (government)",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000614",
+      "name": "national government",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000615",
+      "name": "legislative body",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000616",
+      "name": "lower house (legislature)",
+      "parent": "20000615"
+    },
+    {
+      "id": "20000617",
+      "name": "upper house (legislature)",
+      "parent": "20000615"
+    },
+    {
+      "id": "20000618",
+      "name": "regional authority",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000620",
+      "name": "taxation policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000623",
+      "name": "nationalisation",
+      "parent": "20000345"
+    },
+    {
+      "id": "20000624",
+      "name": "privatisation",
+      "parent": "20000345"
+    },
+    {
+      "id": "20000625",
+      "name": "state-owned enterprise",
+      "parent": "20000345"
+    },
+    {
+      "id": "20000627",
+      "name": "data protection policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000628",
+      "name": "housing and urban planning policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000629",
+      "name": "policy towards indigenous people",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000630",
+      "name": "pension and welfare policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000632",
+      "name": "personal weapon control policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000634",
+      "name": "immigration policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000635",
+      "name": "nuclear policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000636",
+      "name": "regulation of industry",
+      "parent": "20000621"
+    },
+    {
+      "id": "20000637",
+      "name": "food and drink regulations",
+      "parent": "20000636"
+    },
+    {
+      "id": "20000638",
+      "name": "international relations",
+      "parent": "11000000"
+    },
+    {
+      "id": "20000639",
+      "name": "diplomacy",
+      "parent": "20000638"
+    },
+    {
+      "id": "20000640",
+      "name": "summit meeting",
+      "parent": "20000639"
+    },
+    {
+      "id": "20000641",
+      "name": "treaty",
+      "parent": "20000639"
+    },
+    {
+      "id": "20000642",
+      "name": "economic sanction",
+      "parent": "20000638"
+    },
+    {
+      "id": "20000643",
+      "name": "foreign aid",
+      "parent": "20000638"
+    },
+    {
+      "id": "20000644",
+      "name": "international organisation",
+      "parent": "20000638"
+    },
+    {
+      "id": "20000645",
+      "name": "refugees and internally displaced people",
+      "parent": "20000638"
+    },
+    {
+      "id": "20000646",
+      "name": "non-governmental organisation (NGO)",
+      "parent": "11000000"
+    },
+    {
+      "id": "20000648",
+      "name": "political prisoners and dissenters",
+      "parent": "11000000"
+    },
+    {
+      "id": "20000650",
+      "name": "lobbying",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000653",
+      "name": "political system",
+      "parent": "20000593"
+    },
+    {
+      "id": "20000654",
+      "name": "democracy",
+      "parent": "20000653"
+    },
+    {
+      "id": "20000655",
+      "name": "dictatorship",
+      "parent": "20000653"
+    },
+    {
+      "id": "20000657",
+      "name": "belief systems",
+      "parent": "12000000"
+    },
+    {
+      "id": "20000658",
+      "name": "Buddhism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000659",
+      "name": "Christianity",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000661",
+      "name": "Mormonism",
+      "parent": "20000659"
+    },
+    {
+      "id": "20000663",
+      "name": "Christian Orthodoxy",
+      "parent": "20000659"
+    },
+    {
+      "id": "20000664",
+      "name": "Protestantism",
+      "parent": "20000659"
+    },
+    {
+      "id": "20000673",
+      "name": "Confucianism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000674",
+      "name": "cult",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000676",
+      "name": "Hinduism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000677",
+      "name": "Islam",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000678",
+      "name": "Jainism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000679",
+      "name": "Judaism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000680",
+      "name": "nature religion",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000681",
+      "name": "Zoroastrianism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000682",
+      "name": "Scientology",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000683",
+      "name": "Shintoism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000684",
+      "name": "Sikhism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000685",
+      "name": "Taoism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000686",
+      "name": "Unificationism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20000688",
+      "name": "religious conflict",
+      "parent": "12000000"
+    },
+    {
+      "id": "20000690",
+      "name": "religious festival and holiday",
+      "parent": "12000000"
+    },
+    {
+      "id": "20000691",
+      "name": "Christmas",
+      "parent": "20000690"
+    },
+    {
+      "id": "20000692",
+      "name": "Easter",
+      "parent": "20000690"
+    },
+    {
+      "id": "20000693",
+      "name": "Pentecost",
+      "parent": "20000690"
+    },
+    {
+      "id": "20000694",
+      "name": "Ramadan",
+      "parent": "20000690"
+    },
+    {
+      "id": "20000695",
+      "name": "Yom Kippur",
+      "parent": "20000690"
+    },
+    {
+      "id": "20000696",
+      "name": "religious ritual",
+      "parent": "12000000"
+    },
+    {
+      "id": "20000697",
+      "name": "religious facility",
+      "parent": "12000000"
+    },
+    {
+      "id": "20000698",
+      "name": "church",
+      "parent": "20000697"
+    },
+    {
+      "id": "20000699",
+      "name": "mosque",
+      "parent": "20000697"
+    },
+    {
+      "id": "20000700",
+      "name": "synagogue",
+      "parent": "20000697"
+    },
+    {
+      "id": "20000702",
+      "name": "relations between religion and government",
+      "parent": "12000000"
+    },
+    {
+      "id": "20000703",
+      "name": "religious leader",
+      "parent": "12000000"
+    },
+    {
+      "id": "20000704",
+      "name": "pope",
+      "parent": "20000703"
+    },
+    {
+      "id": "20000705",
+      "name": "religious text",
+      "parent": "12000000"
+    },
+    {
+      "id": "20000706",
+      "name": "Bible",
+      "parent": "20000705"
+    },
+    {
+      "id": "20000707",
+      "name": "Qur'an",
+      "parent": "20000705"
+    },
+    {
+      "id": "20000708",
+      "name": "Torah",
+      "parent": "20000705"
+    },
+    {
+      "id": "20000710",
+      "name": "biomedical science",
+      "parent": "13000000"
+    },
+    {
+      "id": "20000711",
+      "name": "biotechnology",
+      "parent": "20000710"
+    },
+    {
+      "id": "20000712",
+      "name": "dentistry",
+      "parent": "20000487"
+    },
+    {
+      "id": "20000714",
+      "name": "veterinary medicine",
+      "parent": "20000487"
+    },
+    {
+      "id": "20000715",
+      "name": "mathematics",
+      "parent": "13000000"
+    },
+    {
+      "id": "20000756",
+      "name": "technology and engineering",
+      "parent": "13000000"
+    },
+    {
+      "id": "20000716",
+      "name": "mechanical engineering",
+      "parent": "20000756"
+    },
+    {
+      "id": "20000717",
+      "name": "natural science",
+      "parent": "13000000"
+    },
+    {
+      "id": "20000718",
+      "name": "astronomy",
+      "parent": "20000717"
+    },
+    {
+      "id": "20000719",
+      "name": "biology",
+      "parent": "20000717"
+    },
+    {
+      "id": "20000720",
+      "name": "botany",
+      "parent": "20000719"
+    },
+    {
+      "id": "20000721",
+      "name": "genetics",
+      "parent": "20000719"
+    },
+    {
+      "id": "20000722",
+      "name": "palaeontology",
+      "parent": "20000719"
+    },
+    {
+      "id": "20000723",
+      "name": "physiology",
+      "parent": "20000719"
+    },
+    {
+      "id": "20000724",
+      "name": "zoology",
+      "parent": "20000719"
+    },
+    {
+      "id": "20000725",
+      "name": "chemistry",
+      "parent": "20000717"
+    },
+    {
+      "id": "20000726",
+      "name": "cosmology",
+      "parent": "20000717"
+    },
+    {
+      "id": "20000727",
+      "name": "geology",
+      "parent": "20000717"
+    },
+    {
+      "id": "20000728",
+      "name": "horticulture",
+      "parent": "20000717"
+    },
+    {
+      "id": "20000729",
+      "name": "marine science",
+      "parent": "20000717"
+    },
+    {
+      "id": "20000730",
+      "name": "meteorology",
+      "parent": "20000717"
+    },
+    {
+      "id": "20000731",
+      "name": "physics",
+      "parent": "20000717"
+    },
+    {
+      "id": "20000732",
+      "name": "electromagnetism",
+      "parent": "20000731"
+    },
+    {
+      "id": "20000733",
+      "name": "nuclear physics",
+      "parent": "20000731"
+    },
+    {
+      "id": "20000734",
+      "name": "particle physics",
+      "parent": "20000733"
+    },
+    {
+      "id": "20000735",
+      "name": "scientific research",
+      "parent": "13000000"
+    },
+    {
+      "id": "20000736",
+      "name": "scientific innovation",
+      "parent": "20000735"
+    },
+    {
+      "id": "20000737",
+      "name": "medical research",
+      "parent": "20000735"
+    },
+    {
+      "id": "20000738",
+      "name": "scientific exploration",
+      "parent": "20000735"
+    },
+    {
+      "id": "20000739",
+      "name": "space exploration",
+      "parent": "20000738"
+    },
+    {
+      "id": "20000740",
+      "name": "scientific publication",
+      "parent": "20000735"
+    },
+    {
+      "id": "20000741",
+      "name": "scientific institution",
+      "parent": "13000000"
+    },
+    {
+      "id": "20000742",
+      "name": "social sciences",
+      "parent": "13000000"
+    },
+    {
+      "id": "20000743",
+      "name": "anthropology",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000744",
+      "name": "archaeology",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000745",
+      "name": "economics",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000746",
+      "name": "geography",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000747",
+      "name": "history",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000748",
+      "name": "information science",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000749",
+      "name": "study of law",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000750",
+      "name": "linguistics",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000751",
+      "name": "philosophy",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000752",
+      "name": "political science",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000753",
+      "name": "psychology",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000754",
+      "name": "sociology",
+      "parent": "20000742"
+    },
+    {
+      "id": "20000755",
+      "name": "scientific standards",
+      "parent": "13000000"
+    },
+    {
+      "id": "20000757",
+      "name": "aerospace engineering",
+      "parent": "20000756"
+    },
+    {
+      "id": "20000758",
+      "name": "rocketry",
+      "parent": "20000757"
+    },
+    {
+      "id": "20000759",
+      "name": "agricultural technology",
+      "parent": "20000756"
+    },
+    {
+      "id": "20000760",
+      "name": "civil engineering",
+      "parent": "20000756"
+    },
+    {
+      "id": "20000761",
+      "name": "electronic engineering",
+      "parent": "20000756"
+    },
+    {
+      "id": "20000762",
+      "name": "identification technology",
+      "parent": "20000756"
+    },
+    {
+      "id": "20000763",
+      "name": "information technology and computer science",
+      "parent": "20000756"
+    },
+    {
+      "id": "20000764",
+      "name": "materials science",
+      "parent": "20000756"
+    },
+    {
+      "id": "20000765",
+      "name": "micro science",
+      "parent": "20000756"
+    },
+    {
+      "id": "20000766",
+      "name": "nanotechnology",
+      "parent": "20000765"
+    },
+    {
+      "id": "20000768",
+      "name": "communities",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000769",
+      "name": "social networking",
+      "parent": "20000768"
+    },
+    {
+      "id": "20000770",
+      "name": "demographics",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000771",
+      "name": "immigration",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000772",
+      "name": "emigration",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000773",
+      "name": "illegal immigration",
+      "parent": "20000771"
+    },
+    {
+      "id": "20000774",
+      "name": "population and census",
+      "parent": "20000770"
+    },
+    {
+      "id": "20000775",
+      "name": "discrimination",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000776",
+      "name": "ageism",
+      "parent": "20000775"
+    },
+    {
+      "id": "20000777",
+      "name": "racism",
+      "parent": "20000775"
+    },
+    {
+      "id": "20000778",
+      "name": "religious discrimination",
+      "parent": "20000775"
+    },
+    {
+      "id": "20000779",
+      "name": "sexism",
+      "parent": "20000775"
+    },
+    {
+      "id": "20000780",
+      "name": "family",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000781",
+      "name": "adoption",
+      "parent": "20000780"
+    },
+    {
+      "id": "20000782",
+      "name": "Dating and Relationships",
+      "parent": "20000780"
+    },
+    {
+      "id": "20000783",
+      "name": "divorce",
+      "parent": "20000780"
+    },
+    {
+      "id": "20000784",
+      "name": "family planning",
+      "parent": "20000780"
+    },
+    {
+      "id": "20000785",
+      "name": "abortion",
+      "parent": "20000784"
+    },
+    {
+      "id": "20000786",
+      "name": "marriage",
+      "parent": "20000780"
+    },
+    {
+      "id": "20000787",
+      "name": "parenting",
+      "parent": "20000780"
+    },
+    {
+      "id": "20000788",
+      "name": "demographic group",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000789",
+      "name": "adults",
+      "parent": "20000788"
+    },
+    {
+      "id": "20000790",
+      "name": "children",
+      "parent": "20000788"
+    },
+    {
+      "id": "20000791",
+      "name": "disabilities",
+      "parent": "20000788"
+    },
+    {
+      "id": "20000792",
+      "name": "LGBTQ",
+      "parent": "20000788"
+    },
+    {
+      "id": "20000793",
+      "name": "gender",
+      "parent": "20000788"
+    },
+    {
+      "id": "20000794",
+      "name": "infants",
+      "parent": "20000788"
+    },
+    {
+      "id": "20000795",
+      "name": "national or ethnic minority",
+      "parent": "20000788"
+    },
+    {
+      "id": "20000797",
+      "name": "senior citizens",
+      "parent": "20000788"
+    },
+    {
+      "id": "20000798",
+      "name": "teenagers",
+      "parent": "20000788"
+    },
+    {
+      "id": "20000799",
+      "name": "social condition",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000800",
+      "name": "homelessness",
+      "parent": "20000799"
+    },
+    {
+      "id": "20000801",
+      "name": "poverty",
+      "parent": "20000799"
+    },
+    {
+      "id": "20000802",
+      "name": "social problem",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000803",
+      "name": "abusive behaviour",
+      "parent": "20000802"
+    },
+    {
+      "id": "20000804",
+      "name": "addiction",
+      "parent": "20000802"
+    },
+    {
+      "id": "20000805",
+      "name": "juvenile delinquency",
+      "parent": "20000802"
+    },
+    {
+      "id": "20000806",
+      "name": "prostitution",
+      "parent": "20000802"
+    },
+    {
+      "id": "20000807",
+      "name": "slavery",
+      "parent": "20000802"
+    },
+    {
+      "id": "20000808",
+      "name": "values",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000810",
+      "name": "death and dying",
+      "parent": "20000808"
+    },
+    {
+      "id": "20000811",
+      "name": "euthanasia",
+      "parent": "20000810"
+    },
+    {
+      "id": "20000812",
+      "name": "assisted suicide",
+      "parent": "20000811"
+    },
+    {
+      "id": "20000813",
+      "name": "suicide",
+      "parent": "20000810"
+    },
+    {
+      "id": "20000814",
+      "name": "ethics",
+      "parent": "20000808"
+    },
+    {
+      "id": "20000815",
+      "name": "pornography",
+      "parent": "20000808"
+    },
+    {
+      "id": "20000816",
+      "name": "sexual behaviour",
+      "parent": "20000808"
+    },
+    {
+      "id": "20000817",
+      "name": "welfare",
+      "parent": "14000000"
+    },
+    {
+      "id": "20000818",
+      "name": "charity",
+      "parent": "20000817"
+    },
+    {
+      "id": "20000819",
+      "name": "long-term care",
+      "parent": "20000817"
+    },
+    {
+      "id": "20000820",
+      "name": "social services",
+      "parent": "20000817"
+    },
+    {
+      "id": "20000822",
+      "name": "competitive sport",
+      "parent": "15000000"
+    },
+    {
+      "id": "20000823",
+      "name": "American football",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000824",
+      "name": "archery",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000827",
+      "name": "athletics",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000828",
+      "name": "cross-country running",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000829",
+      "name": "decathlon",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000830",
+      "name": "discus throw",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000831",
+      "name": "hammer throw",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000832",
+      "name": "heptathlon",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000833",
+      "name": "high jump",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000834",
+      "name": "hurdles",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000835",
+      "name": "javelin throw",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000836",
+      "name": "long distance running",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000837",
+      "name": "long jump",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000838",
+      "name": "middle distance running",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000840",
+      "name": "pole vault",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000841",
+      "name": "race walking",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000842",
+      "name": "relay running",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000843",
+      "name": "shot put",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000844",
+      "name": "sprinting",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000845",
+      "name": "triple jump",
+      "parent": "20000827"
+    },
+    {
+      "id": "20000846",
+      "name": "Australian rules football",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000847",
+      "name": "badminton",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000848",
+      "name": "bandy",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000849",
+      "name": "baseball",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000851",
+      "name": "basketball",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000852",
+      "name": "biathlon",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000853",
+      "name": "billiards",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000854",
+      "name": "bobsleigh",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000855",
+      "name": "boules",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000856",
+      "name": "boxing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000875",
+      "name": "bullfighting",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000876",
+      "name": "Canadian football",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000877",
+      "name": "canoeing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000883",
+      "name": "casting (fishing)",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000886",
+      "name": "mountaineering",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000887",
+      "name": "sport climbing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000888",
+      "name": "cricket",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000889",
+      "name": "croquet",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000890",
+      "name": "curling",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000891",
+      "name": "icestock sport",
+      "parent": "20000890"
+    },
+    {
+      "id": "20000892",
+      "name": "cycling",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000893",
+      "name": "artistic cycling",
+      "parent": "20000892"
+    },
+    {
+      "id": "20000895",
+      "name": "bmx racing",
+      "parent": "20000892"
+    },
+    {
+      "id": "20000896",
+      "name": "cycle ball",
+      "parent": "20000892"
+    },
+    {
+      "id": "20000903",
+      "name": "mountain biking",
+      "parent": "20000892"
+    },
+    {
+      "id": "20000911",
+      "name": "competitive dancing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000912",
+      "name": "darts",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000913",
+      "name": "diving",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000914",
+      "name": "platform diving",
+      "parent": "20000913"
+    },
+    {
+      "id": "20000915",
+      "name": "springboard diving",
+      "parent": "20000913"
+    },
+    {
+      "id": "20000916",
+      "name": "synchronised diving",
+      "parent": "20000913"
+    },
+    {
+      "id": "20000917",
+      "name": "scuba diving",
+      "parent": "20000560"
+    },
+    {
+      "id": "20000919",
+      "name": "dog racing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000922",
+      "name": "duathlon",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000923",
+      "name": "equestrian",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000929",
+      "name": "fencing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000933",
+      "name": "hockey",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000934",
+      "name": "figure skating",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000936",
+      "name": "fistball",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000937",
+      "name": "floorball",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000938",
+      "name": "flying disc sport",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000939",
+      "name": "Gaelic football",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000940",
+      "name": "golf",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000941",
+      "name": "mini golf",
+      "parent": "20000940"
+    },
+    {
+      "id": "20000942",
+      "name": "gymnastics",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000951",
+      "name": "rhythmic gymnastics",
+      "parent": "20000942"
+    },
+    {
+      "id": "20000955",
+      "name": "trampoline",
+      "parent": "20000942"
+    },
+    {
+      "id": "20000958",
+      "name": "handball",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000960",
+      "name": "horse racing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000965",
+      "name": "ice hockey",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000968",
+      "name": "Jai Alai (Pelota)",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001157",
+      "name": "martial arts",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000969",
+      "name": "judo",
+      "parent": "20001157"
+    },
+    {
+      "id": "20000977",
+      "name": "jukendo",
+      "parent": "20001157"
+    },
+    {
+      "id": "20000978",
+      "name": "kabaddi",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000979",
+      "name": "kayaking",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000983",
+      "name": "karate",
+      "parent": "20001157"
+    },
+    {
+      "id": "20000984",
+      "name": "kendo",
+      "parent": "20001157"
+    },
+    {
+      "id": "20000985",
+      "name": "kyudo",
+      "parent": "20001157"
+    },
+    {
+      "id": "20000986",
+      "name": "lacrosse",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000987",
+      "name": "luge",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000988",
+      "name": "marathon",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000989",
+      "name": "modern pentathlon",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000990",
+      "name": "motorboat racing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000991",
+      "name": "motor racing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20000998",
+      "name": "motorcycle racing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001009",
+      "name": "naginata",
+      "parent": "20001157"
+    },
+    {
+      "id": "20001010",
+      "name": "netball",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001011",
+      "name": "orienteering",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001012",
+      "name": "ski orienteering",
+      "parent": "20001011"
+    },
+    {
+      "id": "20001013",
+      "name": "parachuting and skydiving",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001014",
+      "name": "polo",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001015",
+      "name": "pool",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001017",
+      "name": "rodeo",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001155",
+      "name": "roller sports",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001025",
+      "name": "roller hockey",
+      "parent": "20001155"
+    },
+    {
+      "id": "20001026",
+      "name": "rowing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001176",
+      "name": "rugby",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001035",
+      "name": "rugby league",
+      "parent": "20001176"
+    },
+    {
+      "id": "20001036",
+      "name": "rugby union",
+      "parent": "20001176"
+    },
+    {
+      "id": "20001037",
+      "name": "rugby sevens",
+      "parent": "20001176"
+    },
+    {
+      "id": "20001038",
+      "name": "sailing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001047",
+      "name": "sepak takraw",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001048",
+      "name": "shinty",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001049",
+      "name": "sport shooting",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001055",
+      "name": "skeleton",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001056",
+      "name": "skiing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001057",
+      "name": "alpine skiing",
+      "parent": "20001056"
+    },
+    {
+      "id": "20001058",
+      "name": "freestyle skiing",
+      "parent": "20001056"
+    },
+    {
+      "id": "20001061",
+      "name": "ski jumping",
+      "parent": "20001056"
+    },
+    {
+      "id": "20001063",
+      "name": "snooker",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001064",
+      "name": "snowboarding",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001065",
+      "name": "football",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001066",
+      "name": "softball",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001067",
+      "name": "speed skating",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001068",
+      "name": "squash and racquetball",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001069",
+      "name": "sumo wrestling",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001070",
+      "name": "surfing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001071",
+      "name": "swimming",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001077",
+      "name": "marathon swimming",
+      "parent": "20001071"
+    },
+    {
+      "id": "20001083",
+      "name": "table tennis",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001084",
+      "name": "Taekwon-Do",
+      "parent": "20001157"
+    },
+    {
+      "id": "20001085",
+      "name": "tennis",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001086",
+      "name": "tenpin bowling",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001087",
+      "name": "triathlon",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001089",
+      "name": "volleyball",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001090",
+      "name": "beach volleyball",
+      "parent": "20001089"
+    },
+    {
+      "id": "20001091",
+      "name": "water polo",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001092",
+      "name": "water skiing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001093",
+      "name": "weightlifting and powerlifting",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001097",
+      "name": "windsurfing",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001098",
+      "name": "wrestling",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001102",
+      "name": "wushu",
+      "parent": "20001157"
+    },
+    {
+      "id": "20001103",
+      "name": "disciplinary action in sport",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001104",
+      "name": "drug use in sport",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001108",
+      "name": "sport event",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001124",
+      "name": "sport industry",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001125",
+      "name": "sport organisation",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001126",
+      "name": "sport venue",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001128",
+      "name": "weather forecast",
+      "parent": "17000000"
+    },
+    {
+      "id": "20001129",
+      "name": "weather phenomena",
+      "parent": "17000000"
+    },
+    {
+      "id": "20001130",
+      "name": "weather statistic",
+      "parent": "17000000"
+    },
+    {
+      "id": "20001131",
+      "name": "weather warning",
+      "parent": "17000000"
+    },
+    {
+      "id": "20001132",
+      "name": "cultural policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20001133",
+      "name": "musical",
+      "parent": "20000029"
+    },
+    {
+      "id": "20001134",
+      "name": "operetta",
+      "parent": "20000029"
+    },
+    {
+      "id": "20001135",
+      "name": "art exhibition",
+      "parent": "20000038"
+    },
+    {
+      "id": "20001136",
+      "name": "trade show or expo",
+      "parent": "20001371"
+    },
+    {
+      "id": "20001142",
+      "name": "recreational hiking and climbing",
+      "parent": "20000560"
+    },
+    {
+      "id": "20001143",
+      "name": "party",
+      "parent": "20000565"
+    },
+    {
+      "id": "20001145",
+      "name": "military service",
+      "parent": "20000599"
+    },
+    {
+      "id": "20001147",
+      "name": "sports policies",
+      "parent": "20000621"
+    },
+    {
+      "id": "20001148",
+      "name": "sports transaction",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001149",
+      "name": "cross-country skiing",
+      "parent": "20001056"
+    },
+    {
+      "id": "20001150",
+      "name": "Nordic combined",
+      "parent": "20001056"
+    },
+    {
+      "id": "20001151",
+      "name": "short track speed skating",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001152",
+      "name": "artistic gymnastics",
+      "parent": "20000942"
+    },
+    {
+      "id": "20001153",
+      "name": "Telemark skiing",
+      "parent": "20001056"
+    },
+    {
+      "id": "20001154",
+      "name": "chess",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001156",
+      "name": "skateboarding",
+      "parent": "20001155"
+    },
+    {
+      "id": "20001158",
+      "name": "start-up and entrepreneurial business",
+      "parent": "20000349"
+    },
+    {
+      "id": "20001159",
+      "name": "public contract",
+      "parent": "20000192"
+    },
+    {
+      "id": "20001160",
+      "name": "handicrafts",
+      "parent": "20000243"
+    },
+    {
+      "id": "20001162",
+      "name": "asset management",
+      "parent": "20001370"
+    },
+    {
+      "id": "20001163",
+      "name": "client relationship management",
+      "parent": "20000192"
+    },
+    {
+      "id": "20001164",
+      "name": "payment service",
+      "parent": "20001371"
+    },
+    {
+      "id": "20001166",
+      "name": "railway manufacturing",
+      "parent": "20000294"
+    },
+    {
+      "id": "20001167",
+      "name": "medical equipment",
+      "parent": "20001354"
+    },
+    {
+      "id": "20001168",
+      "name": "pet product and service",
+      "parent": "20000243"
+    },
+    {
+      "id": "20001170",
+      "name": "logistics",
+      "parent": "20000337"
+    },
+    {
+      "id": "20001171",
+      "name": "sharing economy",
+      "parent": "20000344"
+    },
+    {
+      "id": "20001172",
+      "name": "small and medium enterprise",
+      "parent": "20000349"
+    },
+    {
+      "id": "20001174",
+      "name": "regional development policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20001175",
+      "name": "artistic swimming",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001177",
+      "name": "Olympic Games",
+      "parent": "20001108"
+    },
+    {
+      "id": "20001178",
+      "name": "Paralympic Games",
+      "parent": "20001108"
+    },
+    {
+      "id": "20001179",
+      "name": "series",
+      "parent": "20000002"
+    },
+    {
+      "id": "20001180",
+      "name": "drama (theatre)",
+      "parent": "20000029"
+    },
+    {
+      "id": "20001182",
+      "name": "social media",
+      "parent": "20000045"
+    },
+    {
+      "id": "20001183",
+      "name": "esports",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001184",
+      "name": "hip hop",
+      "parent": "20000021"
+    },
+    {
+      "id": "20001185",
+      "name": "r&b",
+      "parent": "20000021"
+    },
+    {
+      "id": "20001186",
+      "name": "heavy metal",
+      "parent": "20000021"
+    },
+    {
+      "id": "20001187",
+      "name": "dance band music",
+      "parent": "20000021"
+    },
+    {
+      "id": "20001188",
+      "name": "electronic dance music",
+      "parent": "20000021"
+    },
+    {
+      "id": "20001189",
+      "name": "children's music",
+      "parent": "20000021"
+    },
+    {
+      "id": "20001190",
+      "name": "stand-up comedy",
+      "parent": "20000029"
+    },
+    {
+      "id": "20001191",
+      "name": "cabaret",
+      "parent": "20000029"
+    },
+    {
+      "id": "20001192",
+      "name": "influencers",
+      "parent": "20001182"
+    },
+    {
+      "id": "20001193",
+      "name": "sexual misconduct",
+      "parent": "20000802"
+    },
+    {
+      "id": "20001194",
+      "name": "accounting crime",
+      "parent": "20000087"
+    },
+    {
+      "id": "20001195",
+      "name": "tax evasion",
+      "parent": "20000097"
+    },
+    {
+      "id": "20001196",
+      "name": "reckless driving",
+      "parent": "20000082"
+    },
+    {
+      "id": "20001197",
+      "name": "administrative law",
+      "parent": "20000121"
+    },
+    {
+      "id": "20001198",
+      "name": "court-ordered psychiatric treatment",
+      "parent": "20000134"
+    },
+    {
+      "id": "20001199",
+      "name": "suspended sentence",
+      "parent": "20000134"
+    },
+    {
+      "id": "20001200",
+      "name": "dropped criminal investigation",
+      "parent": "20000131"
+    },
+    {
+      "id": "20001201",
+      "name": "wildlife traffic accident",
+      "parent": "20000147"
+    },
+    {
+      "id": "20001202",
+      "name": "wildfire",
+      "parent": "20000150"
+    },
+    {
+      "id": "20001203",
+      "name": "textile arts",
+      "parent": "20000031"
+    },
+    {
+      "id": "20001204",
+      "name": "woodworking",
+      "parent": "20000031"
+    },
+    {
+      "id": "20001205",
+      "name": "forging",
+      "parent": "20000031"
+    },
+    {
+      "id": "20001206",
+      "name": "self-employment",
+      "parent": "20000509"
+    },
+    {
+      "id": "20001207",
+      "name": "biofuel",
+      "parent": "20000256"
+    },
+    {
+      "id": "20001208",
+      "name": "geothermal power",
+      "parent": "20000257"
+    },
+    {
+      "id": "20001209",
+      "name": "solar power",
+      "parent": "20000257"
+    },
+    {
+      "id": "20001210",
+      "name": "hydroelectric power",
+      "parent": "20000257"
+    },
+    {
+      "id": "20001211",
+      "name": "wind power",
+      "parent": "20000257"
+    },
+    {
+      "id": "20001212",
+      "name": "religious school",
+      "parent": "20000400"
+    },
+    {
+      "id": "20001213",
+      "name": "state school",
+      "parent": "20000400"
+    },
+    {
+      "id": "20001214",
+      "name": "private school",
+      "parent": "20000400"
+    },
+    {
+      "id": "20001215",
+      "name": "independent school",
+      "parent": "20000400"
+    },
+    {
+      "id": "20001216",
+      "name": "vocational education",
+      "parent": "05000000"
+    },
+    {
+      "id": "20001217",
+      "name": "educational grading",
+      "parent": "05000000"
+    },
+    {
+      "id": "20001219",
+      "name": "drug rehabilitation",
+      "parent": "20000464"
+    },
+    {
+      "id": "20001221",
+      "name": "emergency care",
+      "parent": "20000464"
+    },
+    {
+      "id": "20001225",
+      "name": "eye care",
+      "parent": "20000487"
+    },
+    {
+      "id": "20001228",
+      "name": "surgery",
+      "parent": "20000464"
+    },
+    {
+      "id": "20001229",
+      "name": "healthcare clinic",
+      "parent": "20000461"
+    },
+    {
+      "id": "20001230",
+      "name": "environmental, social and governance policy (ESG)",
+      "parent": "20000199"
+    },
+    {
+      "id": "20001231",
+      "name": "mixed martial arts",
+      "parent": "20001157"
+    },
+    {
+      "id": "20001232",
+      "name": "elderly care",
+      "parent": "20000817"
+    },
+    {
+      "id": "20001233",
+      "name": "name ceremony",
+      "parent": "20000501"
+    },
+    {
+      "id": "20001234",
+      "name": "graduation",
+      "parent": "20000501"
+    },
+    {
+      "id": "20001235",
+      "name": "funeral and memorial service",
+      "parent": "20000501"
+    },
+    {
+      "id": "20001236",
+      "name": "wedding",
+      "parent": "20000501"
+    },
+    {
+      "id": "20001237",
+      "name": "anniversary",
+      "parent": "08000000"
+    },
+    {
+      "id": "20001238",
+      "name": "birthday",
+      "parent": "08000000"
+    },
+    {
+      "id": "20001339",
+      "name": "wellness",
+      "parent": "10000000"
+    },
+    {
+      "id": "20001239",
+      "name": "exercise and fitness",
+      "parent": "20001339"
+    },
+    {
+      "id": "20001240",
+      "name": "bodybuilding",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001241",
+      "name": "horseback riding",
+      "parent": "20000560"
+    },
+    {
+      "id": "20001242",
+      "name": "steeplechase (athletics)",
+      "parent": "20000827"
+    },
+    {
+      "id": "20001245",
+      "name": "infrastructure projects",
+      "parent": "20000235"
+    },
+    {
+      "id": "20001247",
+      "name": "collecting",
+      "parent": "20000550"
+    },
+    {
+      "id": "20001248",
+      "name": "cosmetics",
+      "parent": "20000011"
+    },
+    {
+      "id": "20001249",
+      "name": "hairstyles",
+      "parent": "20000011"
+    },
+    {
+      "id": "20001250",
+      "name": "body modification",
+      "parent": "20000572"
+    },
+    {
+      "id": "20001251",
+      "name": "tattooing",
+      "parent": "20001250"
+    },
+    {
+      "id": "20001252",
+      "name": "piercing",
+      "parent": "20001250"
+    },
+    {
+      "id": "20001253",
+      "name": "cooking and baking",
+      "parent": "20000568"
+    },
+    {
+      "id": "20001254",
+      "name": "beer, wine and spirits",
+      "parent": "20000568"
+    },
+    {
+      "id": "20001255",
+      "name": "home renovation",
+      "parent": "20000570"
+    },
+    {
+      "id": "20001256",
+      "name": "interior decoration",
+      "parent": "20000570"
+    },
+    {
+      "id": "20001257",
+      "name": "gardening",
+      "parent": "20000570"
+    },
+    {
+      "id": "20001258",
+      "name": "consumer electronics",
+      "parent": "20000243"
+    },
+    {
+      "id": "20001259",
+      "name": "political party convention",
+      "parent": "20000593"
+    },
+    {
+      "id": "20001260",
+      "name": "political committee",
+      "parent": "20000593"
+    },
+    {
+      "id": "20001261",
+      "name": "head of government",
+      "parent": "20000593"
+    },
+    {
+      "id": "20001262",
+      "name": "public inquiry",
+      "parent": "20000593"
+    },
+    {
+      "id": "20001264",
+      "name": "infrastructure policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20001265",
+      "name": "local government policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20001266",
+      "name": "political debates",
+      "parent": "20000574"
+    },
+    {
+      "id": "20001267",
+      "name": "Midsummer",
+      "parent": "20000552"
+    },
+    {
+      "id": "20001268",
+      "name": "National day",
+      "parent": "20000552"
+    },
+    {
+      "id": "20001269",
+      "name": "New year",
+      "parent": "20000552"
+    },
+    {
+      "id": "20001270",
+      "name": "Halloween",
+      "parent": "20000551"
+    },
+    {
+      "id": "20001271",
+      "name": "All Saints Day",
+      "parent": "20000690"
+    },
+    {
+      "id": "20001272",
+      "name": "Walpurgis night",
+      "parent": "20000690"
+    },
+    {
+      "id": "20001273",
+      "name": "baptism",
+      "parent": "20000696"
+    },
+    {
+      "id": "20001274",
+      "name": "contraception",
+      "parent": "20000784"
+    },
+    {
+      "id": "20001275",
+      "name": "gig economy",
+      "parent": "20000523"
+    },
+    {
+      "id": "20001276",
+      "name": "parental leave",
+      "parent": "20000509"
+    },
+    {
+      "id": "20001277",
+      "name": "volunteering",
+      "parent": "20000509"
+    },
+    {
+      "id": "20001278",
+      "name": "cooperative",
+      "parent": "20000349"
+    },
+    {
+      "id": "20001279",
+      "name": "cryptocurrency",
+      "parent": "20000355"
+    },
+    {
+      "id": "20001280",
+      "name": "hurricane",
+      "parent": "20000157"
+    },
+    {
+      "id": "20001282",
+      "name": "ringette",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001283",
+      "name": "human smuggling and trafficking",
+      "parent": "20000082"
+    },
+    {
+      "id": "20001284",
+      "name": "bullying",
+      "parent": "20000802"
+    },
+    {
+      "id": "20001285",
+      "name": "vandalism",
+      "parent": "20000082"
+    },
+    {
+      "id": "20001286",
+      "name": "arm wrestling",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001287",
+      "name": "supreme and high court",
+      "parent": "20000107"
+    },
+    {
+      "id": "20001288",
+      "name": "indigenous people",
+      "parent": "20000788"
+    },
+    {
+      "id": "20001290",
+      "name": "public housing",
+      "parent": "20000817"
+    },
+    {
+      "id": "20001291",
+      "name": "heating and cooling",
+      "parent": "20001244"
+    },
+    {
+      "id": "20001292",
+      "name": "economic development incentive",
+      "parent": "20000345"
+    },
+    {
+      "id": "20001293",
+      "name": "streaming service",
+      "parent": "20000304"
+    },
+    {
+      "id": "20001294",
+      "name": "crowdfunding",
+      "parent": "20000183"
+    },
+    {
+      "id": "20001295",
+      "name": "outsourcing",
+      "parent": "20000192"
+    },
+    {
+      "id": "20001296",
+      "name": "shopping mall",
+      "parent": "20000252"
+    },
+    {
+      "id": "20001297",
+      "name": "shopping district and high street",
+      "parent": "20000252"
+    },
+    {
+      "id": "20001298",
+      "name": "artificial intelligence",
+      "parent": "20000763"
+    },
+    {
+      "id": "20001299",
+      "name": "surveillance",
+      "parent": "20000129"
+    },
+    {
+      "id": "20001300",
+      "name": "privacy",
+      "parent": "20000587"
+    },
+    {
+      "id": "20001301",
+      "name": "sport achievement",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001302",
+      "name": "sports record",
+      "parent": "20001301"
+    },
+    {
+      "id": "20001303",
+      "name": "sports medal and trophy",
+      "parent": "20001301"
+    },
+    {
+      "id": "20001304",
+      "name": "sports honour",
+      "parent": "20001301"
+    },
+    {
+      "id": "20001305",
+      "name": "padel",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001306",
+      "name": "kiting",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001307",
+      "name": "stand up paddleboarding (SUP)",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001308",
+      "name": "krav maga",
+      "parent": "20001157"
+    },
+    {
+      "id": "20001309",
+      "name": "cheerleading",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001310",
+      "name": "kickboxing",
+      "parent": "20001157"
+    },
+    {
+      "id": "20001311",
+      "name": "sambo (martial art)",
+      "parent": "20001157"
+    },
+    {
+      "id": "20001312",
+      "name": "political leadership",
+      "parent": "20000593"
+    },
+    {
+      "id": "20001313",
+      "name": "shootings",
+      "parent": "20000082"
+    },
+    {
+      "id": "20001314",
+      "name": "animal abuse",
+      "parent": "20000082"
+    },
+    {
+      "id": "20001315",
+      "name": "zoo",
+      "parent": "20000553"
+    },
+    {
+      "id": "20001316",
+      "name": "border dispute",
+      "parent": "20000638"
+    },
+    {
+      "id": "20001317",
+      "name": "child care",
+      "parent": "20000817"
+    },
+    {
+      "id": "20001318",
+      "name": "pest and pest control",
+      "parent": "20000500"
+    },
+    {
+      "id": "20001319",
+      "name": "disinformation and misinformation",
+      "parent": "20000045"
+    },
+    {
+      "id": "20001320",
+      "name": "torture",
+      "parent": "20000082"
+    },
+    {
+      "id": "20001321",
+      "name": "drowning",
+      "parent": "20000139"
+    },
+    {
+      "id": "20001322",
+      "name": "poisoning",
+      "parent": "20000446"
+    },
+    {
+      "id": "20001323",
+      "name": "sports coaching",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001324",
+      "name": "sports management and ownership",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001325",
+      "name": "sports officiating",
+      "parent": "15000000"
+    },
+    {
+      "id": "20001326",
+      "name": "women's rights",
+      "parent": "20000587"
+    },
+    {
+      "id": "20001327",
+      "name": "women",
+      "parent": "20000788"
+    },
+    {
+      "id": "20001328",
+      "name": "men",
+      "parent": "20000788"
+    },
+    {
+      "id": "20001329",
+      "name": "3x3 basketball",
+      "parent": "20000851"
+    },
+    {
+      "id": "20001330",
+      "name": "canoe slalom",
+      "parent": "20000877"
+    },
+    {
+      "id": "20001331",
+      "name": "canoe sprint",
+      "parent": "20000877"
+    },
+    {
+      "id": "20001332",
+      "name": "bmx freestyle",
+      "parent": "20000892"
+    },
+    {
+      "id": "20001333",
+      "name": "road cycling",
+      "parent": "20000892"
+    },
+    {
+      "id": "20001334",
+      "name": "track cycling",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001335",
+      "name": "football 5-a-side",
+      "parent": "20001065"
+    },
+    {
+      "id": "20001336",
+      "name": "goalball",
+      "parent": "20000822"
+    },
+    {
+      "id": "20001337",
+      "name": "online and remote learning",
+      "parent": "05000000"
+    },
+    {
+      "id": "20001338",
+      "name": "education policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20001340",
+      "name": "mental wellbeing",
+      "parent": "20001339"
+    },
+    {
+      "id": "20001341",
+      "name": "regular competition",
+      "parent": "20001108"
+    },
+    {
+      "id": "20001342",
+      "name": "playoff championship",
+      "parent": "20001108"
+    },
+    {
+      "id": "20001343",
+      "name": "final game",
+      "parent": "20001108"
+    },
+    {
+      "id": "20001344",
+      "name": "Catholicism",
+      "parent": "20000659"
+    },
+    {
+      "id": "20001345",
+      "name": "bar and bat mitzvah",
+      "parent": "20000696"
+    },
+    {
+      "id": "20001346",
+      "name": "canonisation",
+      "parent": "20000696"
+    },
+    {
+      "id": "20001347",
+      "name": "Shia Islam",
+      "parent": "20000677"
+    },
+    {
+      "id": "20001348",
+      "name": "Sunni Islam",
+      "parent": "20000677"
+    },
+    {
+      "id": "20001349",
+      "name": "atheism and agnosticism",
+      "parent": "20000657"
+    },
+    {
+      "id": "20001350",
+      "name": "Eid al-Adha",
+      "parent": "20000690"
+    },
+    {
+      "id": "20001351",
+      "name": "Hasidism",
+      "parent": "20000679"
+    },
+    {
+      "id": "20001352",
+      "name": "Hanukkah",
+      "parent": "20000690"
+    },
+    {
+      "id": "20001353",
+      "name": "tsunami",
+      "parent": "20000151"
+    },
+    {
+      "id": "20001355",
+      "name": "developmental disorder",
+      "parent": "20000446"
+    },
+    {
+      "id": "20001356",
+      "name": "depression",
+      "parent": "20000458"
+    },
+    {
+      "id": "20001357",
+      "name": "anxiety and stress",
+      "parent": "20000458"
+    },
+    {
+      "id": "20001358",
+      "name": "public health",
+      "parent": "07000000"
+    },
+    {
+      "id": "20001359",
+      "name": "pregnancy and childbirth",
+      "parent": "20000780"
+    },
+    {
+      "id": "20001360",
+      "name": "fraternal and community group",
+      "parent": "20000768"
+    },
+    {
+      "id": "20001361",
+      "name": "cyber warfare",
+      "parent": "16000000"
+    },
+    {
+      "id": "20001362",
+      "name": "public transport",
+      "parent": "20000337"
+    },
+    {
+      "id": "20001363",
+      "name": "taxi and ride-hailing",
+      "parent": "20000337"
+    },
+    {
+      "id": "20001364",
+      "name": "shared transport",
+      "parent": "20000337"
+    },
+    {
+      "id": "20001367",
+      "name": "commercial real estate",
+      "parent": "20000235"
+    },
+    {
+      "id": "20001368",
+      "name": "residential real estate",
+      "parent": "20000235"
+    },
+    {
+      "id": "20001369",
+      "name": "podcast",
+      "parent": "20000304"
+    },
+    {
+      "id": "20001372",
+      "name": "news industry",
+      "parent": "20000304"
+    },
+    {
+      "id": "20001373",
+      "name": "diversity, equity and inclusion",
+      "parent": "14000000"
+    },
+    {
+      "id": "20001374",
+      "name": "sustainability",
+      "parent": "06000000"
+    },
+    {
+      "id": "20001375",
+      "name": "profit sharing",
+      "parent": "20000518"
+    },
+    {
+      "id": "20001376",
+      "name": "corporate bond",
+      "parent": "20000183"
+    },
+    {
+      "id": "20001379",
+      "name": "breaking (breakdance)",
+      "parent": "20000911"
+    },
+    {
+      "id": "20001380",
+      "name": "by-election",
+      "parent": "20000574"
+    },
+    {
+      "id": "20001381",
+      "name": "recall election",
+      "parent": "20000574"
+    },
+    {
+      "id": "20001382",
+      "name": "coalition building",
+      "parent": "20000574"
+    },
+    {
+      "id": "20001383",
+      "name": "zoning policy",
+      "parent": "20000621"
+    },
+    {
+      "id": "20001384",
+      "name": "political party",
+      "parent": "20000593"
+    },
+    {
+      "id": "20001385",
+      "name": "political movement and association",
+      "parent": "20000593"
+    },
+    {
+      "id": "20001386",
+      "name": "communism",
+      "parent": "20000653"
+    },
+    {
+      "id": "20001387",
+      "name": "democratic socialism",
+      "parent": "20000653"
+    },
+    {
+      "id": "20001388",
+      "name": "theocracy",
+      "parent": "20000653"
+    },
+    {
+      "id": "20001389",
+      "name": "absolute monarchy",
+      "parent": "20000653"
+    },
+    {
+      "id": "20001390",
+      "name": "ski mountaineering",
+      "parent": "20001056"
+    },
+    {
+      "id": "20001391",
+      "name": "vegetarianism and veganism",
+      "parent": "20000565"
+    },
+    {
+      "id": "20001392",
+      "name": "park and playground",
+      "parent": "20000553"
+    },
+    {
+      "id": "20001393",
+      "name": "futsal",
+      "parent": "20001065"
+    },
+    {
+      "id": "20001394",
+      "name": "beach soccer",
+      "parent": "20001065"
+    },
+    {
+      "id": "20001395",
+      "name": "pesticide and herbicide",
+      "parent": "20000217"
+    },
+    {
+      "id": "20001396",
+      "name": "physical security",
+      "parent": "20001371"
+    },
+    {
+      "id": "20001397",
+      "name": "para sport",
+      "parent": "20000822"
+    }
+  ]
+}
