@@ -1,0 +1,1256 @@
+{
+  "source": {
+    "name": "Unicode CLDR",
+    "url": "https://cldr.unicode.org/",
+    "version": "49",
+    "license": "Unicode-3.0",
+    "note": "ISO 3166-1 countries and territories; English display names from CLDR."
+  },
+  "terms": [
+    {
+      "id": "AF",
+      "name": "Afghanistan",
+      "parent": ""
+    },
+    {
+      "id": "AX",
+      "name": "Åland Islands",
+      "parent": ""
+    },
+    {
+      "id": "AL",
+      "name": "Albania",
+      "parent": ""
+    },
+    {
+      "id": "DZ",
+      "name": "Algeria",
+      "parent": ""
+    },
+    {
+      "id": "AS",
+      "name": "American Samoa",
+      "parent": ""
+    },
+    {
+      "id": "AD",
+      "name": "Andorra",
+      "parent": ""
+    },
+    {
+      "id": "AO",
+      "name": "Angola",
+      "parent": ""
+    },
+    {
+      "id": "AI",
+      "name": "Anguilla",
+      "parent": ""
+    },
+    {
+      "id": "AQ",
+      "name": "Antarctica",
+      "parent": ""
+    },
+    {
+      "id": "AG",
+      "name": "Antigua & Barbuda",
+      "parent": ""
+    },
+    {
+      "id": "AR",
+      "name": "Argentina",
+      "parent": ""
+    },
+    {
+      "id": "AM",
+      "name": "Armenia",
+      "parent": ""
+    },
+    {
+      "id": "AW",
+      "name": "Aruba",
+      "parent": ""
+    },
+    {
+      "id": "AU",
+      "name": "Australia",
+      "parent": ""
+    },
+    {
+      "id": "AT",
+      "name": "Austria",
+      "parent": ""
+    },
+    {
+      "id": "AZ",
+      "name": "Azerbaijan",
+      "parent": ""
+    },
+    {
+      "id": "BS",
+      "name": "Bahamas",
+      "parent": ""
+    },
+    {
+      "id": "BH",
+      "name": "Bahrain",
+      "parent": ""
+    },
+    {
+      "id": "BD",
+      "name": "Bangladesh",
+      "parent": ""
+    },
+    {
+      "id": "BB",
+      "name": "Barbados",
+      "parent": ""
+    },
+    {
+      "id": "BY",
+      "name": "Belarus",
+      "parent": ""
+    },
+    {
+      "id": "BE",
+      "name": "Belgium",
+      "parent": ""
+    },
+    {
+      "id": "BZ",
+      "name": "Belize",
+      "parent": ""
+    },
+    {
+      "id": "BJ",
+      "name": "Benin",
+      "parent": ""
+    },
+    {
+      "id": "BM",
+      "name": "Bermuda",
+      "parent": ""
+    },
+    {
+      "id": "BT",
+      "name": "Bhutan",
+      "parent": ""
+    },
+    {
+      "id": "BO",
+      "name": "Bolivia",
+      "parent": ""
+    },
+    {
+      "id": "BA",
+      "name": "Bosnia & Herzegovina",
+      "parent": ""
+    },
+    {
+      "id": "BW",
+      "name": "Botswana",
+      "parent": ""
+    },
+    {
+      "id": "BV",
+      "name": "Bouvet Island",
+      "parent": ""
+    },
+    {
+      "id": "BR",
+      "name": "Brazil",
+      "parent": ""
+    },
+    {
+      "id": "IO",
+      "name": "British Indian Ocean Territory",
+      "parent": ""
+    },
+    {
+      "id": "VG",
+      "name": "British Virgin Islands",
+      "parent": ""
+    },
+    {
+      "id": "BN",
+      "name": "Brunei",
+      "parent": ""
+    },
+    {
+      "id": "BG",
+      "name": "Bulgaria",
+      "parent": ""
+    },
+    {
+      "id": "BF",
+      "name": "Burkina Faso",
+      "parent": ""
+    },
+    {
+      "id": "BI",
+      "name": "Burundi",
+      "parent": ""
+    },
+    {
+      "id": "KH",
+      "name": "Cambodia",
+      "parent": ""
+    },
+    {
+      "id": "CM",
+      "name": "Cameroon",
+      "parent": ""
+    },
+    {
+      "id": "CA",
+      "name": "Canada",
+      "parent": ""
+    },
+    {
+      "id": "CV",
+      "name": "Cape Verde",
+      "parent": ""
+    },
+    {
+      "id": "BQ",
+      "name": "Caribbean Netherlands",
+      "parent": ""
+    },
+    {
+      "id": "KY",
+      "name": "Cayman Islands",
+      "parent": ""
+    },
+    {
+      "id": "CF",
+      "name": "Central African Republic",
+      "parent": ""
+    },
+    {
+      "id": "TD",
+      "name": "Chad",
+      "parent": ""
+    },
+    {
+      "id": "CL",
+      "name": "Chile",
+      "parent": ""
+    },
+    {
+      "id": "CN",
+      "name": "China",
+      "parent": ""
+    },
+    {
+      "id": "CX",
+      "name": "Christmas Island",
+      "parent": ""
+    },
+    {
+      "id": "CC",
+      "name": "Cocos (Keeling) Islands",
+      "parent": ""
+    },
+    {
+      "id": "CO",
+      "name": "Colombia",
+      "parent": ""
+    },
+    {
+      "id": "KM",
+      "name": "Comoros",
+      "parent": ""
+    },
+    {
+      "id": "CG",
+      "name": "Congo - Brazzaville",
+      "parent": ""
+    },
+    {
+      "id": "CD",
+      "name": "Congo - Kinshasa",
+      "parent": ""
+    },
+    {
+      "id": "CK",
+      "name": "Cook Islands",
+      "parent": ""
+    },
+    {
+      "id": "CR",
+      "name": "Costa Rica",
+      "parent": ""
+    },
+    {
+      "id": "CI",
+      "name": "Côte d’Ivoire",
+      "parent": ""
+    },
+    {
+      "id": "HR",
+      "name": "Croatia",
+      "parent": ""
+    },
+    {
+      "id": "CU",
+      "name": "Cuba",
+      "parent": ""
+    },
+    {
+      "id": "CW",
+      "name": "Curaçao",
+      "parent": ""
+    },
+    {
+      "id": "CY",
+      "name": "Cyprus",
+      "parent": ""
+    },
+    {
+      "id": "CZ",
+      "name": "Czechia",
+      "parent": ""
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "parent": ""
+    },
+    {
+      "id": "DJ",
+      "name": "Djibouti",
+      "parent": ""
+    },
+    {
+      "id": "DM",
+      "name": "Dominica",
+      "parent": ""
+    },
+    {
+      "id": "DO",
+      "name": "Dominican Republic",
+      "parent": ""
+    },
+    {
+      "id": "EC",
+      "name": "Ecuador",
+      "parent": ""
+    },
+    {
+      "id": "EG",
+      "name": "Egypt",
+      "parent": ""
+    },
+    {
+      "id": "SV",
+      "name": "El Salvador",
+      "parent": ""
+    },
+    {
+      "id": "GQ",
+      "name": "Equatorial Guinea",
+      "parent": ""
+    },
+    {
+      "id": "ER",
+      "name": "Eritrea",
+      "parent": ""
+    },
+    {
+      "id": "EE",
+      "name": "Estonia",
+      "parent": ""
+    },
+    {
+      "id": "SZ",
+      "name": "Eswatini",
+      "parent": ""
+    },
+    {
+      "id": "ET",
+      "name": "Ethiopia",
+      "parent": ""
+    },
+    {
+      "id": "FK",
+      "name": "Falkland Islands",
+      "parent": ""
+    },
+    {
+      "id": "FO",
+      "name": "Faroe Islands",
+      "parent": ""
+    },
+    {
+      "id": "FJ",
+      "name": "Fiji",
+      "parent": ""
+    },
+    {
+      "id": "FI",
+      "name": "Finland",
+      "parent": ""
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "parent": ""
+    },
+    {
+      "id": "GF",
+      "name": "French Guiana",
+      "parent": ""
+    },
+    {
+      "id": "PF",
+      "name": "French Polynesia",
+      "parent": ""
+    },
+    {
+      "id": "TF",
+      "name": "French Southern and Antarctic Lands",
+      "parent": ""
+    },
+    {
+      "id": "GA",
+      "name": "Gabon",
+      "parent": ""
+    },
+    {
+      "id": "GM",
+      "name": "Gambia",
+      "parent": ""
+    },
+    {
+      "id": "GE",
+      "name": "Georgia",
+      "parent": ""
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "parent": ""
+    },
+    {
+      "id": "GH",
+      "name": "Ghana",
+      "parent": ""
+    },
+    {
+      "id": "GI",
+      "name": "Gibraltar",
+      "parent": ""
+    },
+    {
+      "id": "GR",
+      "name": "Greece",
+      "parent": ""
+    },
+    {
+      "id": "GL",
+      "name": "Greenland",
+      "parent": ""
+    },
+    {
+      "id": "GD",
+      "name": "Grenada",
+      "parent": ""
+    },
+    {
+      "id": "GP",
+      "name": "Guadeloupe",
+      "parent": ""
+    },
+    {
+      "id": "GU",
+      "name": "Guam",
+      "parent": ""
+    },
+    {
+      "id": "GT",
+      "name": "Guatemala",
+      "parent": ""
+    },
+    {
+      "id": "GG",
+      "name": "Guernsey",
+      "parent": ""
+    },
+    {
+      "id": "GN",
+      "name": "Guinea",
+      "parent": ""
+    },
+    {
+      "id": "GW",
+      "name": "Guinea-Bissau",
+      "parent": ""
+    },
+    {
+      "id": "GY",
+      "name": "Guyana",
+      "parent": ""
+    },
+    {
+      "id": "HT",
+      "name": "Haiti",
+      "parent": ""
+    },
+    {
+      "id": "HM",
+      "name": "Heard Island & McDonald Islands",
+      "parent": ""
+    },
+    {
+      "id": "HN",
+      "name": "Honduras",
+      "parent": ""
+    },
+    {
+      "id": "HK",
+      "name": "Hong Kong SAR China",
+      "parent": ""
+    },
+    {
+      "id": "HU",
+      "name": "Hungary",
+      "parent": ""
+    },
+    {
+      "id": "IS",
+      "name": "Iceland",
+      "parent": ""
+    },
+    {
+      "id": "IN",
+      "name": "India",
+      "parent": ""
+    },
+    {
+      "id": "ID",
+      "name": "Indonesia",
+      "parent": ""
+    },
+    {
+      "id": "IR",
+      "name": "Iran",
+      "parent": ""
+    },
+    {
+      "id": "IQ",
+      "name": "Iraq",
+      "parent": ""
+    },
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "parent": ""
+    },
+    {
+      "id": "IM",
+      "name": "Isle of Man",
+      "parent": ""
+    },
+    {
+      "id": "IL",
+      "name": "Israel",
+      "parent": ""
+    },
+    {
+      "id": "IT",
+      "name": "Italy",
+      "parent": ""
+    },
+    {
+      "id": "JM",
+      "name": "Jamaica",
+      "parent": ""
+    },
+    {
+      "id": "JP",
+      "name": "Japan",
+      "parent": ""
+    },
+    {
+      "id": "JE",
+      "name": "Jersey",
+      "parent": ""
+    },
+    {
+      "id": "JO",
+      "name": "Jordan",
+      "parent": ""
+    },
+    {
+      "id": "KZ",
+      "name": "Kazakhstan",
+      "parent": ""
+    },
+    {
+      "id": "KE",
+      "name": "Kenya",
+      "parent": ""
+    },
+    {
+      "id": "KI",
+      "name": "Kiribati",
+      "parent": ""
+    },
+    {
+      "id": "KW",
+      "name": "Kuwait",
+      "parent": ""
+    },
+    {
+      "id": "KG",
+      "name": "Kyrgyzstan",
+      "parent": ""
+    },
+    {
+      "id": "LA",
+      "name": "Laos",
+      "parent": ""
+    },
+    {
+      "id": "LV",
+      "name": "Latvia",
+      "parent": ""
+    },
+    {
+      "id": "LB",
+      "name": "Lebanon",
+      "parent": ""
+    },
+    {
+      "id": "LS",
+      "name": "Lesotho",
+      "parent": ""
+    },
+    {
+      "id": "LR",
+      "name": "Liberia",
+      "parent": ""
+    },
+    {
+      "id": "LY",
+      "name": "Libya",
+      "parent": ""
+    },
+    {
+      "id": "LI",
+      "name": "Liechtenstein",
+      "parent": ""
+    },
+    {
+      "id": "LT",
+      "name": "Lithuania",
+      "parent": ""
+    },
+    {
+      "id": "LU",
+      "name": "Luxembourg",
+      "parent": ""
+    },
+    {
+      "id": "MO",
+      "name": "Macao SAR China",
+      "parent": ""
+    },
+    {
+      "id": "MG",
+      "name": "Madagascar",
+      "parent": ""
+    },
+    {
+      "id": "MW",
+      "name": "Malawi",
+      "parent": ""
+    },
+    {
+      "id": "MY",
+      "name": "Malaysia",
+      "parent": ""
+    },
+    {
+      "id": "MV",
+      "name": "Maldives",
+      "parent": ""
+    },
+    {
+      "id": "ML",
+      "name": "Mali",
+      "parent": ""
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "parent": ""
+    },
+    {
+      "id": "MH",
+      "name": "Marshall Islands",
+      "parent": ""
+    },
+    {
+      "id": "MQ",
+      "name": "Martinique",
+      "parent": ""
+    },
+    {
+      "id": "MR",
+      "name": "Mauritania",
+      "parent": ""
+    },
+    {
+      "id": "MU",
+      "name": "Mauritius",
+      "parent": ""
+    },
+    {
+      "id": "YT",
+      "name": "Mayotte",
+      "parent": ""
+    },
+    {
+      "id": "MX",
+      "name": "Mexico",
+      "parent": ""
+    },
+    {
+      "id": "FM",
+      "name": "Micronesia",
+      "parent": ""
+    },
+    {
+      "id": "MD",
+      "name": "Moldova",
+      "parent": ""
+    },
+    {
+      "id": "MC",
+      "name": "Monaco",
+      "parent": ""
+    },
+    {
+      "id": "MN",
+      "name": "Mongolia",
+      "parent": ""
+    },
+    {
+      "id": "ME",
+      "name": "Montenegro",
+      "parent": ""
+    },
+    {
+      "id": "MS",
+      "name": "Montserrat",
+      "parent": ""
+    },
+    {
+      "id": "MA",
+      "name": "Morocco",
+      "parent": ""
+    },
+    {
+      "id": "MZ",
+      "name": "Mozambique",
+      "parent": ""
+    },
+    {
+      "id": "MM",
+      "name": "Myanmar (Burma)",
+      "parent": ""
+    },
+    {
+      "id": "NA",
+      "name": "Namibia",
+      "parent": ""
+    },
+    {
+      "id": "NR",
+      "name": "Nauru",
+      "parent": ""
+    },
+    {
+      "id": "NP",
+      "name": "Nepal",
+      "parent": ""
+    },
+    {
+      "id": "NL",
+      "name": "Netherlands",
+      "parent": ""
+    },
+    {
+      "id": "NC",
+      "name": "New Caledonia",
+      "parent": ""
+    },
+    {
+      "id": "NZ",
+      "name": "New Zealand",
+      "parent": ""
+    },
+    {
+      "id": "NI",
+      "name": "Nicaragua",
+      "parent": ""
+    },
+    {
+      "id": "NE",
+      "name": "Niger",
+      "parent": ""
+    },
+    {
+      "id": "NG",
+      "name": "Nigeria",
+      "parent": ""
+    },
+    {
+      "id": "NU",
+      "name": "Niue",
+      "parent": ""
+    },
+    {
+      "id": "NF",
+      "name": "Norfolk Island",
+      "parent": ""
+    },
+    {
+      "id": "KP",
+      "name": "North Korea",
+      "parent": ""
+    },
+    {
+      "id": "MK",
+      "name": "North Macedonia",
+      "parent": ""
+    },
+    {
+      "id": "MP",
+      "name": "Northern Mariana Islands",
+      "parent": ""
+    },
+    {
+      "id": "NO",
+      "name": "Norway",
+      "parent": ""
+    },
+    {
+      "id": "OM",
+      "name": "Oman",
+      "parent": ""
+    },
+    {
+      "id": "PK",
+      "name": "Pakistan",
+      "parent": ""
+    },
+    {
+      "id": "PW",
+      "name": "Palau",
+      "parent": ""
+    },
+    {
+      "id": "PS",
+      "name": "Palestinian Territories",
+      "parent": ""
+    },
+    {
+      "id": "PA",
+      "name": "Panama",
+      "parent": ""
+    },
+    {
+      "id": "PG",
+      "name": "Papua New Guinea",
+      "parent": ""
+    },
+    {
+      "id": "PY",
+      "name": "Paraguay",
+      "parent": ""
+    },
+    {
+      "id": "PE",
+      "name": "Peru",
+      "parent": ""
+    },
+    {
+      "id": "PH",
+      "name": "Philippines",
+      "parent": ""
+    },
+    {
+      "id": "PN",
+      "name": "Pitcairn Islands",
+      "parent": ""
+    },
+    {
+      "id": "PL",
+      "name": "Poland",
+      "parent": ""
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "parent": ""
+    },
+    {
+      "id": "PR",
+      "name": "Puerto Rico",
+      "parent": ""
+    },
+    {
+      "id": "QA",
+      "name": "Qatar",
+      "parent": ""
+    },
+    {
+      "id": "RE",
+      "name": "Réunion",
+      "parent": ""
+    },
+    {
+      "id": "RO",
+      "name": "Romania",
+      "parent": ""
+    },
+    {
+      "id": "RU",
+      "name": "Russia",
+      "parent": ""
+    },
+    {
+      "id": "RW",
+      "name": "Rwanda",
+      "parent": ""
+    },
+    {
+      "id": "WS",
+      "name": "Samoa",
+      "parent": ""
+    },
+    {
+      "id": "SM",
+      "name": "San Marino",
+      "parent": ""
+    },
+    {
+      "id": "ST",
+      "name": "São Tomé & Príncipe",
+      "parent": ""
+    },
+    {
+      "id": "SA",
+      "name": "Saudi Arabia",
+      "parent": ""
+    },
+    {
+      "id": "SN",
+      "name": "Senegal",
+      "parent": ""
+    },
+    {
+      "id": "RS",
+      "name": "Serbia",
+      "parent": ""
+    },
+    {
+      "id": "SC",
+      "name": "Seychelles",
+      "parent": ""
+    },
+    {
+      "id": "SL",
+      "name": "Sierra Leone",
+      "parent": ""
+    },
+    {
+      "id": "SG",
+      "name": "Singapore",
+      "parent": ""
+    },
+    {
+      "id": "SX",
+      "name": "Sint Maarten",
+      "parent": ""
+    },
+    {
+      "id": "SK",
+      "name": "Slovakia",
+      "parent": ""
+    },
+    {
+      "id": "SI",
+      "name": "Slovenia",
+      "parent": ""
+    },
+    {
+      "id": "SB",
+      "name": "Solomon Islands",
+      "parent": ""
+    },
+    {
+      "id": "SO",
+      "name": "Somalia",
+      "parent": ""
+    },
+    {
+      "id": "ZA",
+      "name": "South Africa",
+      "parent": ""
+    },
+    {
+      "id": "GS",
+      "name": "South Georgia & South Sandwich Islands",
+      "parent": ""
+    },
+    {
+      "id": "KR",
+      "name": "South Korea",
+      "parent": ""
+    },
+    {
+      "id": "SS",
+      "name": "South Sudan",
+      "parent": ""
+    },
+    {
+      "id": "ES",
+      "name": "Spain",
+      "parent": ""
+    },
+    {
+      "id": "LK",
+      "name": "Sri Lanka",
+      "parent": ""
+    },
+    {
+      "id": "BL",
+      "name": "St. Barthélemy",
+      "parent": ""
+    },
+    {
+      "id": "SH",
+      "name": "St. Helena, Ascension & Tristan da Cunha",
+      "parent": ""
+    },
+    {
+      "id": "KN",
+      "name": "St. Kitts & Nevis",
+      "parent": ""
+    },
+    {
+      "id": "LC",
+      "name": "St. Lucia",
+      "parent": ""
+    },
+    {
+      "id": "MF",
+      "name": "St. Martin",
+      "parent": ""
+    },
+    {
+      "id": "PM",
+      "name": "St. Pierre & Miquelon",
+      "parent": ""
+    },
+    {
+      "id": "VC",
+      "name": "St. Vincent & Grenadines",
+      "parent": ""
+    },
+    {
+      "id": "SD",
+      "name": "Sudan",
+      "parent": ""
+    },
+    {
+      "id": "SR",
+      "name": "Suriname",
+      "parent": ""
+    },
+    {
+      "id": "SJ",
+      "name": "Svalbard & Jan Mayen",
+      "parent": ""
+    },
+    {
+      "id": "SE",
+      "name": "Sweden",
+      "parent": ""
+    },
+    {
+      "id": "CH",
+      "name": "Switzerland",
+      "parent": ""
+    },
+    {
+      "id": "SY",
+      "name": "Syria",
+      "parent": ""
+    },
+    {
+      "id": "TW",
+      "name": "Taiwan",
+      "parent": ""
+    },
+    {
+      "id": "TJ",
+      "name": "Tajikistan",
+      "parent": ""
+    },
+    {
+      "id": "TZ",
+      "name": "Tanzania",
+      "parent": ""
+    },
+    {
+      "id": "TH",
+      "name": "Thailand",
+      "parent": ""
+    },
+    {
+      "id": "TL",
+      "name": "Timor-Leste",
+      "parent": ""
+    },
+    {
+      "id": "TG",
+      "name": "Togo",
+      "parent": ""
+    },
+    {
+      "id": "TK",
+      "name": "Tokelau",
+      "parent": ""
+    },
+    {
+      "id": "TO",
+      "name": "Tonga",
+      "parent": ""
+    },
+    {
+      "id": "TT",
+      "name": "Trinidad & Tobago",
+      "parent": ""
+    },
+    {
+      "id": "TN",
+      "name": "Tunisia",
+      "parent": ""
+    },
+    {
+      "id": "TR",
+      "name": "Türkiye",
+      "parent": ""
+    },
+    {
+      "id": "TM",
+      "name": "Turkmenistan",
+      "parent": ""
+    },
+    {
+      "id": "TC",
+      "name": "Turks & Caicos Islands",
+      "parent": ""
+    },
+    {
+      "id": "TV",
+      "name": "Tuvalu",
+      "parent": ""
+    },
+    {
+      "id": "UM",
+      "name": "U.S. Outlying Islands",
+      "parent": ""
+    },
+    {
+      "id": "VI",
+      "name": "U.S. Virgin Islands",
+      "parent": ""
+    },
+    {
+      "id": "UG",
+      "name": "Uganda",
+      "parent": ""
+    },
+    {
+      "id": "UA",
+      "name": "Ukraine",
+      "parent": ""
+    },
+    {
+      "id": "AE",
+      "name": "United Arab Emirates",
+      "parent": ""
+    },
+    {
+      "id": "GB",
+      "name": "United Kingdom",
+      "parent": ""
+    },
+    {
+      "id": "US",
+      "name": "United States",
+      "parent": ""
+    },
+    {
+      "id": "UY",
+      "name": "Uruguay",
+      "parent": ""
+    },
+    {
+      "id": "UZ",
+      "name": "Uzbekistan",
+      "parent": ""
+    },
+    {
+      "id": "VU",
+      "name": "Vanuatu",
+      "parent": ""
+    },
+    {
+      "id": "VA",
+      "name": "Vatican City",
+      "parent": ""
+    },
+    {
+      "id": "VE",
+      "name": "Venezuela",
+      "parent": ""
+    },
+    {
+      "id": "VN",
+      "name": "Vietnam",
+      "parent": ""
+    },
+    {
+      "id": "WF",
+      "name": "Wallis & Futuna",
+      "parent": ""
+    },
+    {
+      "id": "EH",
+      "name": "Western Sahara",
+      "parent": ""
+    },
+    {
+      "id": "YE",
+      "name": "Yemen",
+      "parent": ""
+    },
+    {
+      "id": "ZM",
+      "name": "Zambia",
+      "parent": ""
+    },
+    {
+      "id": "ZW",
+      "name": "Zimbabwe",
+      "parent": ""
+    }
+  ]
+}

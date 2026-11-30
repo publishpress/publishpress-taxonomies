@@ -1,0 +1,266 @@
+{
+  "source": {
+    "name": "U.S. Census Bureau",
+    "url": "https://www2.census.gov/geo/docs/reference/state.txt",
+    "version": "State reference list",
+    "license": "U.S. government public domain",
+    "note": "50 states and the District of Columbia."
+  },
+  "terms": [
+    {
+      "id": "AL",
+      "name": "Alabama",
+      "parent": ""
+    },
+    {
+      "id": "AK",
+      "name": "Alaska",
+      "parent": ""
+    },
+    {
+      "id": "AZ",
+      "name": "Arizona",
+      "parent": ""
+    },
+    {
+      "id": "AR",
+      "name": "Arkansas",
+      "parent": ""
+    },
+    {
+      "id": "CA",
+      "name": "California",
+      "parent": ""
+    },
+    {
+      "id": "CO",
+      "name": "Colorado",
+      "parent": ""
+    },
+    {
+      "id": "CT",
+      "name": "Connecticut",
+      "parent": ""
+    },
+    {
+      "id": "DE",
+      "name": "Delaware",
+      "parent": ""
+    },
+    {
+      "id": "DC",
+      "name": "District of Columbia",
+      "parent": ""
+    },
+    {
+      "id": "FL",
+      "name": "Florida",
+      "parent": ""
+    },
+    {
+      "id": "GA",
+      "name": "Georgia",
+      "parent": ""
+    },
+    {
+      "id": "HI",
+      "name": "Hawaii",
+      "parent": ""
+    },
+    {
+      "id": "ID",
+      "name": "Idaho",
+      "parent": ""
+    },
+    {
+      "id": "IL",
+      "name": "Illinois",
+      "parent": ""
+    },
+    {
+      "id": "IN",
+      "name": "Indiana",
+      "parent": ""
+    },
+    {
+      "id": "IA",
+      "name": "Iowa",
+      "parent": ""
+    },
+    {
+      "id": "KS",
+      "name": "Kansas",
+      "parent": ""
+    },
+    {
+      "id": "KY",
+      "name": "Kentucky",
+      "parent": ""
+    },
+    {
+      "id": "LA",
+      "name": "Louisiana",
+      "parent": ""
+    },
+    {
+      "id": "ME",
+      "name": "Maine",
+      "parent": ""
+    },
+    {
+      "id": "MD",
+      "name": "Maryland",
+      "parent": ""
+    },
+    {
+      "id": "MA",
+      "name": "Massachusetts",
+      "parent": ""
+    },
+    {
+      "id": "MI",
+      "name": "Michigan",
+      "parent": ""
+    },
+    {
+      "id": "MN",
+      "name": "Minnesota",
+      "parent": ""
+    },
+    {
+      "id": "MS",
+      "name": "Mississippi",
+      "parent": ""
+    },
+    {
+      "id": "MO",
+      "name": "Missouri",
+      "parent": ""
+    },
+    {
+      "id": "MT",
+      "name": "Montana",
+      "parent": ""
+    },
+    {
+      "id": "NE",
+      "name": "Nebraska",
+      "parent": ""
+    },
+    {
+      "id": "NV",
+      "name": "Nevada",
+      "parent": ""
+    },
+    {
+      "id": "NH",
+      "name": "New Hampshire",
+      "parent": ""
+    },
+    {
+      "id": "NJ",
+      "name": "New Jersey",
+      "parent": ""
+    },
+    {
+      "id": "NM",
+      "name": "New Mexico",
+      "parent": ""
+    },
+    {
+      "id": "NY",
+      "name": "New York",
+      "parent": ""
+    },
+    {
+      "id": "NC",
+      "name": "North Carolina",
+      "parent": ""
+    },
+    {
+      "id": "ND",
+      "name": "North Dakota",
+      "parent": ""
+    },
+    {
+      "id": "OH",
+      "name": "Ohio",
+      "parent": ""
+    },
+    {
+      "id": "OK",
+      "name": "Oklahoma",
+      "parent": ""
+    },
+    {
+      "id": "OR",
+      "name": "Oregon",
+      "parent": ""
+    },
+    {
+      "id": "PA",
+      "name": "Pennsylvania",
+      "parent": ""
+    },
+    {
+      "id": "RI",
+      "name": "Rhode Island",
+      "parent": ""
+    },
+    {
+      "id": "SC",
+      "name": "South Carolina",
+      "parent": ""
+    },
+    {
+      "id": "SD",
+      "name": "South Dakota",
+      "parent": ""
+    },
+    {
+      "id": "TN",
+      "name": "Tennessee",
+      "parent": ""
+    },
+    {
+      "id": "TX",
+      "name": "Texas",
+      "parent": ""
+    },
+    {
+      "id": "UT",
+      "name": "Utah",
+      "parent": ""
+    },
+    {
+      "id": "VT",
+      "name": "Vermont",
+      "parent": ""
+    },
+    {
+      "id": "VA",
+      "name": "Virginia",
+      "parent": ""
+    },
+    {
+      "id": "WA",
+      "name": "Washington",
+      "parent": ""
+    },
+    {
+      "id": "WV",
+      "name": "West Virginia",
+      "parent": ""
+    },
+    {
+      "id": "WI",
+      "name": "Wisconsin",
+      "parent": ""
+    },
+    {
+      "id": "WY",
+      "name": "Wyoming",
+      "parent": ""
+    }
+  ]
+}
