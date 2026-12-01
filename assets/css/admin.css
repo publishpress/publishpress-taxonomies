@@ -2756,6 +2756,10 @@ ul.st-taxonomy-tab li a:focus-visible {
     text-decoration: none;
 }
 
+.st-manage-terms-page .simple-tags-nav-tab-wrapper .nav-tab:last-child {
+    margin-top: 10px;
+}
+
 .taxopress-manage-terms-content {
     max-width: 960px;
 }
