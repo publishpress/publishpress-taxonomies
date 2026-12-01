@@ -267,6 +267,9 @@ IBW Watson is one of the most powerful AI tools available today. The PublishPres
 
 == Changelog ==
 
+= [4.0.4] - 01 December, 2026 =
+* Fixed: Fatal error: Call to undefined function get_current_screen() in term-authors.php, #3162
+
 = [4.0.3] - 30 November, 2026 =
 * Update: configurable term colors for auto terms preview, #3143
 * Update: Adapt Free and Pro to translation delivery, #3135
