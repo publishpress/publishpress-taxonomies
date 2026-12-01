@@ -1,0 +1,17 @@
+name: Retry language packs
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Existing stable release tag, for example v1.2.3.
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  language-packs:
+    uses: publishpress/github-workflows/.github/workflows/language-pack.yml@v3
+    with:
+      text_domain: simple-tags
+      release_tag: ${{ inputs.release_tag }}
+    secrets: inherit
