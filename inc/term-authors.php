@@ -220,7 +220,7 @@ class Taxopress_Term_Authors
     /** Only the native list and its count receive the selected filter, never parent selectors. */
     public static function native_query_args($args, $taxonomies)
     {
-        if (!is_admin() || wp_doing_ajax()) {
+        if (!is_admin() || wp_doing_ajax() || !function_exists('get_current_screen')) {
             return $args;
         }
         $screen = get_current_screen();
