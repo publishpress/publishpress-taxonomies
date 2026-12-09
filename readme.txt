@@ -2,7 +2,7 @@
 Contributors: publishpress, kevinB, stevejburge, andergmartins, olatechpro, ojopaul, deji98
 Tags: category, tag, taxonomy, categories, tag cloud
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 4.0.4
 Requires PHP: 8.2
 License: GPLv2 or later
