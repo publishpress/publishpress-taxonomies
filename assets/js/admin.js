@@ -3070,11 +3070,11 @@
           
           if (button.hasClass('all-selected')) {
               button.removeClass('all-selected');
-              button.html(button.attr('data-select-all'));
+              button.text(button.attr('data-select-all'));
               $('.merge-suggestion').prop('checked', false);
           } else {
               button.addClass('all-selected');
-              button.html(button.attr('data-deselect-all'));
+              button.text(button.attr('data-deselect-all'));
               $('.merge-suggestion').prop('checked', true);
           }
       });
@@ -3122,66 +3122,76 @@
     }
 
     function showMergeSuggestions(data) {
-        let html = '<div id="taxopress-merge-suggestions">';
-        html += '<h4>' + st_admin_localize.suggested_terms_title + '</h4>';
+        const $suggestions = $('<div id="taxopress-merge-suggestions">');
+        $suggestions.append($('<h4>').text(st_admin_localize.suggested_terms_title));
         
         if (data.suggestions.length === 0) {
-            html += '<p class="taxopress-no-suggestions">' + st_admin_localize.no_merge_suggestions + '</p>';
+            $suggestions.append($('<p class="taxopress-no-suggestions">').text(st_admin_localize.no_merge_suggestions));
         } else {
-            html += '<div class="taxopress-select-all-suggestions">';
-            html += '<a href="#" class="ai-select-all" data-select-all="' + st_admin_localize.select_all_label + '" data-deselect-all="' + st_admin_localize.deselect_all_label + '">' + st_admin_localize.select_all_label + '</a>';
-            html += '</div>';
+            const $selectAll = $('<a href="#" class="ai-select-all">')
+                .attr('data-select-all', st_admin_localize.select_all_label)
+                .attr('data-deselect-all', st_admin_localize.deselect_all_label)
+                .text(st_admin_localize.select_all_label);
+            $suggestions.append($('<div class="taxopress-select-all-suggestions">').append($selectAll));
 
             const initialLimit = 10;
             const showAll = data.suggestions.length <= initialLimit;
 
             const visibleSuggestions = data.suggestions.slice(0, showAll ? data.suggestions.length : initialLimit);
-            html += renderSuggestions(visibleSuggestions, data.type);
+            $suggestions.append(renderSuggestions(visibleSuggestions, data.type));
 
             if (!showAll) {
-                html += '<div id="taxopress-hidden-suggestions">';
                 const hiddenSuggestions = data.suggestions.slice(initialLimit);
-                html += renderSuggestions(hiddenSuggestions, data.type);
-                html += '</div>';
-                html += '<button type="button" id="taxopress-toggle-suggestions" class="button">' + st_admin_localize.see_more_suggestions + '</button><br>';
+                $suggestions.append($('<div id="taxopress-hidden-suggestions">').append(renderSuggestions(hiddenSuggestions, data.type)));
+                $suggestions.append($('<button type="button" id="taxopress-toggle-suggestions" class="button">').text(st_admin_localize.see_more_suggestions));
+                $suggestions.append($('<br>'));
             }
         }
         
-        html += '<button type="button" id="apply-suggestions" class="button button-primary">' + st_admin_localize.apply_selected + '</button> ';
-        html += '<button type="button" id="close-suggestions" class="button">' + st_admin_localize.close_suggestions + '</button>';
-        html += '</div>';
+        $suggestions.append($('<button type="button" id="apply-suggestions" class="button button-primary">').text(st_admin_localize.apply_selected));
+        $suggestions.append(document.createTextNode(' '));
+        $suggestions.append($('<button type="button" id="close-suggestions" class="button">').text(st_admin_localize.close_suggestions));
         
-        $('#merge-progress').html(html);
+        $('#merge-progress').empty().append($suggestions);
     }
 
     function renderSuggestions(suggestions, type) {
-        let html = '';
+        const fragment = document.createDocumentFragment();
         suggestions.forEach(function(suggestion) {
-            html += '<div class="taxopress-suggestion-item">';
+            const $item = $('<div class="taxopress-suggestion-item">');
+            const $checkbox = $('<input type="checkbox" class="merge-suggestion">');
             if (type === 'same_name') {
-                html += '<label>';
-                html += '<span class="taxopress-merge-badge"></span> ';
-                html += '<input type="checkbox" class="merge-suggestion" data-terms="' + suggestion.terms + '"> ';
-                html += '<strong>' + suggestion.name + '</strong> (' + suggestion.count + ' ' + st_admin_localize.duplicates_text + ')</label>';
+                $checkbox.data('terms', suggestion.terms);
+                const $label = $('<label>')
+                    .append($('<span class="taxopress-merge-badge">'))
+                    .append(document.createTextNode(' '))
+                    .append($checkbox)
+                    .append(document.createTextNode(' '))
+                    .append($('<strong>').text(suggestion.name))
+                    .append(document.createTextNode(' (' + suggestion.count + ' ' + st_admin_localize.duplicates_text + ')'));
+                $item.append($label);
             } else {
-                html += '<label class="taxopress-merge-label">';
-                html += '<div class="taxopress-merge-meta">';
-                html += '<div class="taxopress-merge-meta-line">';
-                html += '<input type="checkbox" class="merge-suggestion" data-term1="' + suggestion.term1 + '" data-term2="' + suggestion.term2 + '" data-suggested="' + suggestion.suggested_name + '"> ';
-                html += '<strong>' + st_admin_localize.terms_to_merge_text + '</strong> ' + suggestion.term1 + ', ' + suggestion.term2;
-                html += '</div>';
-                html += '<div class="taxopress-merge-meta-line">';
-                html += '<strong>' + st_admin_localize.new_term_text + '</strong> ' + suggestion.suggested_name;
-                html += '</div>';
-                html += '<div class="taxopress-merge-meta-line">';
-                html += '<strong>' + st_admin_localize.reasons_text + '</strong> ' + suggestion.reasons;
-                html += '</div>';
-                html += '</div>';
-                html += '</label>';
+                // Keep original values for Apply Selected without parsing them as HTML or data attributes.
+                $checkbox.data('term1', suggestion.term1)
+                    .data('term2', suggestion.term2)
+                    .data('suggested', suggestion.suggested_name);
+                const $terms = $('<div class="taxopress-merge-meta-line">')
+                    .append($checkbox)
+                    .append(document.createTextNode(' '))
+                    .append($('<strong>').text(st_admin_localize.terms_to_merge_text))
+                    .append(document.createTextNode(' ' + suggestion.term1 + ', ' + suggestion.term2));
+                const $name = $('<div class="taxopress-merge-meta-line">')
+                    .append($('<strong>').text(st_admin_localize.new_term_text))
+                    .append(document.createTextNode(' ' + suggestion.suggested_name));
+                const $reasons = $('<div class="taxopress-merge-meta-line">')
+                    .append($('<strong>').text(st_admin_localize.reasons_text))
+                    .append(document.createTextNode(' ' + suggestion.reasons));
+                const $meta = $('<div class="taxopress-merge-meta">').append($terms, $name, $reasons);
+                $item.append($('<label class="taxopress-merge-label">').append($meta));
             }
-            html += '</div>';
+            fragment.appendChild($item[0]);
         });
-        return html;
+        return fragment;
     }
 
     $(document).on('click', '#close-suggestions', function(e) {
