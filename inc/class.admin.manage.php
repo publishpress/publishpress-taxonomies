@@ -981,8 +981,11 @@ class SimpleTags_Admin_Manage
 
         $show_slug = (int) SimpleTags_Plugin::get_option_value('enable_merge_terms_slug');
 
-        if (!$show_slug) {
-            foreach ($results as &$result) {
+        foreach ($results as $result) {
+            // The client renders these values as text, so return plain names rather than HTML entities.
+            $result->name = html_entity_decode((string) $result->name, ENT_QUOTES, get_bloginfo('charset'));
+            $result->terms = html_entity_decode((string) $result->terms, ENT_QUOTES, get_bloginfo('charset'));
+            if (!$show_slug) {
                 $result->terms = preg_replace('/\s*\([^)]+\)/', '', $result->terms);
             }
         }
@@ -1078,15 +1081,19 @@ class SimpleTags_Admin_Manage
                         $suggested_clean = strtolower(trim($suggested_name));
                     }
 
-                    $term1_display = $show_slug ? $term1->name . ' (' . $term1->slug . ')' : $term1->name;
-                    $term2_display = $show_slug ? $term2->name . ' (' . $term2->slug . ')' : $term2->name;
+                    $term1_display = self::decodedTermName($term1);
+                    $term2_display = self::decodedTermName($term2);
+                    if ($show_slug) {
+                        $term1_display .= ' (' . $term1->slug . ')';
+                        $term2_display .= ' (' . $term2->slug . ')';
+                    }
 
                     $suggestions[] = [
                         'term1' => $term1_display,
                         'term2' => $term2_display,
                         'score' => $similarity_score,
-                        'reasons' => implode(', ', $reasons),
-                        'suggested_name' => $suggested_name
+                        'reasons' => html_entity_decode(implode(', ', $reasons), ENT_QUOTES, get_bloginfo('charset')),
+                        'suggested_name' => html_entity_decode($suggested_name, ENT_QUOTES, get_bloginfo('charset'))
                     ];
                 }
             }
