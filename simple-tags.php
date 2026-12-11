@@ -219,10 +219,6 @@ add_action('plugins_loaded', function () {
     }
 }, 10);
 
-add_filter('publishpress_bundled_translations_hub_notice_enabled', function ($enabled, $domain) {
-    return 'simple-tags' === $domain ? true : $enabled;
-}, 10, 2);
-
 add_filter('publishpress_bundled_translations_hub_notice_screens', function ($screens, $domain) {
     if ('simple-tags' !== $domain) {
         return $screens;
