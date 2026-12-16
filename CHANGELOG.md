@@ -1,5 +1,11 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [4.0.5] - 16 December, 2026
+* Fixed: Render merge suggestions safely and preserve term names- #3173⁠
+* Fixed: Terms Display: "Random" ordering always shows the same terms (get_terms() does not support orderby=random) (4.0.4), #3175*
+* Update: use the shared Hub license screen, #3179
+* Update: Disable the Hub translation notices for now, #3170
+
 ## [4.0.4] - 01 December, 2026
 * Fixed: Fatal error: Call to undefined function get_current_screen() in term-authors.php, #3162
 

@@ -306,7 +306,8 @@ class SimpleTags_Client_TagCloud
         $order = strtolower($order);
 
         if (in_array($format, ['parent/child']) && $args['display_mode'] === 'parents_and_sub') {
-            $terms = self::getTags($args, $taxonomy);
+            // Reuse this display's filtered selection rather than drawing another random sample.
+            $terms = array_values($terms_data);
 
             // Check if terms is empty or invalid
             if (empty($terms)) {
@@ -652,10 +653,13 @@ class SimpleTags_Client_TagCloud
      */
     public static function getTags($args = '', $taxonomy = 'post_tag', $post_type = '')
     {
-        $key = md5(maybe_serialize($args) . $taxonomy . (isset($args['parent_term']) ? $args['parent_term'] : '') . (isset($args['display_mode']) ? $args['display_mode'] : ''));
+        $random = isset($args['orderby']) && strtolower($args['orderby']) === 'random';
+        $min_usage = isset($args['min_usage']) ? max(0, (int) $args['min_usage']) : 0;
+        // Ignore selections cached before eligibility was applied ahead of the limit.
+        $key = md5('eligible-v1:' . maybe_serialize($args) . $taxonomy . (isset($args['parent_term']) ? $args['parent_term'] : '') . (isset($args['display_mode']) ? $args['display_mode'] : ''));
 
         // Get cache if exist
-        if ($cache = wp_cache_get('st_get_tags', 'simple-tags')) {
+        if (!$random && ($cache = wp_cache_get('st_get_tags', 'simple-tags'))) {
             if (isset($cache[ $key ])) {
                 return apply_filters('get_tags', $cache[ $key ], $args);
             }
@@ -680,6 +684,7 @@ class SimpleTags_Client_TagCloud
             $max_terms = 20;
         }
 
+        $hide_terms = false;
         if (isset($args['hide_terms'])) {
             $hide_terms = $args['hide_terms'];
         }
@@ -715,6 +720,9 @@ class SimpleTags_Client_TagCloud
                         'hide_empty' => false
                     ]);
 
+                    if (is_wp_error($parent_terms)) {
+                        return [];
+                    }
                     $parent_ids = wp_list_pluck($parent_terms, 'term_id');
 
                     if (!empty($parent_ids)) {
@@ -724,16 +732,16 @@ class SimpleTags_Client_TagCloud
                                 'taxonomy'   => $taxonomy,
                                 'parent'     => $parent_id,
                                 'hide_empty' => false,
-                                'number'     => $max_terms
+                                'number'     => 0
                             ]);
-                            $sub_terms = array_merge($sub_terms, $terms);
-                            if (count($sub_terms) >= $max_terms) {
-                                break;
+                            if (is_wp_error($terms)) {
+                                return [];
                             }
+                            $sub_terms = array_merge($sub_terms, $terms);
                         }
                         $term_args['include'] = wp_list_pluck($sub_terms, 'term_id');
                     } else {
-                        $term_args['parent'] = -1;
+                        return [];
                     }
                 }
             } else {
@@ -753,23 +761,30 @@ class SimpleTags_Client_TagCloud
                         'taxonomy'   => $taxonomy,
                         'parent'     => $parent_term,
                         'hide_empty' => false,
-                        'number'     => $max_terms
+                        'number'     => 0
                     ]);
+                    if (is_wp_error($parent_terms) || is_wp_error($sub_terms)) {
+                        return [];
+                    }
 
                     $all_terms = array_merge($parent_terms, $sub_terms);
-                    $term_args['include'] = wp_list_pluck(array_slice($all_terms, 0, $max_terms), 'term_id');
+                    $term_args['include'] = wp_list_pluck($all_terms, 'term_id');
                 }
             }
         }
 
-        // Ensure `max_terms` is always applied
-        if (!empty($term_args['include'])) {
-            $term_args['include'] = array_slice($term_args['include'], 0, $max_terms);
+        // Do not limit a hierarchy before filtering and sampling its eligible terms.
+        // WordPress ignores exclude when include is set, so retain hidden-term exclusions here.
+        if (isset($term_args['include'])) {
+            $term_args['include'] = array_values(array_diff($term_args['include'], $term_args['exclude'] ?? []));
+            if (empty($term_args['include'])) {
+                return [];
+            }
         }
 
 
         if (isset($args['orderby'])) {
-            $term_args['orderby'] = $args['orderby'];
+            $term_args['orderby'] = $random ? 'none' : $args['orderby'];
         }
         if (isset($args['order'])) {
             $term_args['order'] = $args['order'];
@@ -798,25 +813,16 @@ class SimpleTags_Client_TagCloud
                 $page++;
             } while (count($recent_posts_batch) === $recent_posts_args['posts_per_page']);
             if (!empty($recent_posts)) {
-                $terms = get_terms([
-                    'taxonomy'   => $taxonomy,
-                    'object_ids' => $recent_posts,
-                    'hide_empty' => false,
-                    'number'     => $max_terms,
-                ]);
+                // Keep hierarchy, ordering and exclusions when restricting terms to recent posts.
+                $term_args['object_ids'] = $recent_posts;
+                $terms = self::getEligibleCloudTerms($term_args, $args, $max_terms, $min_usage, $random);
             } else {
                 $terms = [];
             }
         } else {
-            $terms = get_terms($term_args);
+            $terms = self::getEligibleCloudTerms($term_args, $args, $max_terms, $min_usage, $random);
         }
 
-        if (isset($args['orderby']) && strtolower($args['orderby']) === 'random' && is_array($terms)) {
-            shuffle($terms);
-            if (isset($args['order']) && strtolower($args['order']) === 'desc') {
-                $terms = array_reverse($terms);
-            }
-        }
         if (empty($terms)) {
             return [];
         }
@@ -831,14 +837,93 @@ class SimpleTags_Client_TagCloud
             }
         }
 
-        // Cache the result
-        $cache = [];
-        $cache[$key] = $terms;
-        wp_cache_set('st_get_tags', $cache, 'simple-tags');
+        // Preserve the existing cache for non-random displays; random samples must stay fresh.
+        if (!$random) {
+            $cache = [];
+            $cache[$key] = $terms;
+            wp_cache_set('st_get_tags', $cache, 'simple-tags');
+        }
 
         $terms = apply_filters('st_get_tags', $terms, $args);
 
         return $terms;
+    }
+
+    /**
+     * Apply eligibility before limiting results and hydrate only the selected terms.
+     *
+     * @param array $term_args WordPress term query arguments.
+     * @param array $args Display arguments.
+     * @param int $max_terms Maximum terms, or zero for no limit.
+     * @param int $min_usage Minimum stored term count.
+     * @param bool $random Whether to randomly sample eligible terms.
+     * @return array
+     */
+    private static function getEligibleCloudTerms($term_args, $args, $max_terms, $min_usage, $random)
+    {
+        $excluded_names = [];
+        if (!empty($args['exclude_terms'])) {
+            $excluded_names = array_flip(array_map('strtolower', array_map('trim', explode(',', $args['exclude_terms']))));
+        }
+        $query_args = $term_args;
+        $sample_candidates = $random || !empty($excluded_names);
+        // The ID/name map allows exclusions to use the same comparison as the display renderer.
+        if ($sample_candidates) {
+            $query_args['fields'] = empty($excluded_names) ? 'ids' : 'id=>name';
+            $query_args['number'] = 0;
+            $query_args['update_term_meta_cache'] = false;
+        }
+        if ($min_usage > 0) {
+            // A unique marker scopes this predicate to this query, including nested queries from filters.
+            $marker = new stdClass();
+            $query_args['taxopress_cloud_min_usage'] = $marker;
+            $count_filter = static function ($clauses, $taxonomies, $query) use ($marker, $min_usage) {
+                if (($query['taxopress_cloud_min_usage'] ?? null) === $marker) {
+                    global $wpdb;
+                    $clauses['where'] .= $wpdb->prepare(' AND tt.count >= %d', $min_usage);
+                }
+                return $clauses;
+            };
+            add_filter('terms_clauses', $count_filter, 10, 3);
+        }
+        try {
+            $candidates = get_terms($query_args);
+        } finally {
+            if (isset($count_filter)) {
+                remove_filter('terms_clauses', $count_filter, 10);
+            }
+        }
+        if (is_wp_error($candidates) || empty($candidates)) {
+            return [];
+        }
+        if (!$sample_candidates) {
+            return $candidates;
+        }
+        if (!empty($excluded_names)) {
+            $candidates = array_filter($candidates, static function ($name) use ($excluded_names) {
+                return !isset($excluded_names[strtolower($name)]);
+            });
+            $candidates = array_keys($candidates);
+        }
+        if (empty($candidates)) {
+            return [];
+        }
+        if ($random) {
+            shuffle($candidates);
+        }
+        if ($max_terms > 0) {
+            $candidates = array_slice($candidates, 0, $max_terms);
+        }
+        $term_args['include'] = $candidates;
+        $term_args['orderby'] = 'include';
+        $term_args['order'] = 'ASC';
+        $term_args['number'] = count($candidates);
+        if ($random) {
+            // Do not fill the query cache with a different random include list on every request.
+            $term_args['cache_results'] = false;
+        }
+        $terms = get_terms($term_args);
+        return is_wp_error($terms) ? [] : $terms;
     }
 
     /**

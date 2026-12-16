@@ -4,7 +4,7 @@
  * Plugin Name: PublishPress Taxonomies Free
  * Plugin URI: https://wordpress.org/plugins/simple-tags/
  * Description: PublishPress Taxonomies allows you to create and manage Tags, Categories, and all your WordPress taxonomy terms.
- * Version: 4.0.4
+ * Version: 4.0.5
  * Author: PublishPress
  * Author URI: https://publishpress.com
  * Text Domain: simple-tags
@@ -74,7 +74,7 @@ if (version_compare($wp_version, $publishpress_taxonomies_minimum_wp_version, '<
 }
 
 if (!defined('STAGS_VERSION')) {
-    define('STAGS_VERSION', '4.0.4');
+    define('STAGS_VERSION', '4.0.5');
 }
 
 if (! defined('PUBLISHPRESS_TAXONOMIES_VERSION')) {
@@ -218,10 +218,6 @@ add_action('plugins_loaded', function () {
         $bundledTranslations->init();
     }
 }, 10);
-
-add_filter('publishpress_bundled_translations_hub_notice_enabled', function ($enabled, $domain) {
-    return 'simple-tags' === $domain ? true : $enabled;
-}, 10, 2);
 
 add_filter('publishpress_bundled_translations_hub_notice_screens', function ($screens, $domain) {
     if ('simple-tags' !== $domain) {
