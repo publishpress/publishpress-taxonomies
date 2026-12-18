@@ -1,0 +1,37 @@
+# Started by Jidocs to map this plugin's admin UI or capture a how-to's screenshots.
+# The work happens in MetaSlider/docs-capture at the pinned commit; results come back as an artifact.
+name: docs-capture
+run-name: docs-capture ${{ inputs.job }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Plugin commit to check out
+        required: true
+        type: string
+      mode:
+        description: map or capture
+        required: true
+        type: string
+      job:
+        description: Jidocs's capture job ID
+        required: true
+        type: string
+      spec_url:
+        description: Capture spec URL (capture mode only)
+        required: false
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  docs-capture:
+    uses: MetaSlider/docs-capture/.github/workflows/capture.yml@c3b7cde05f23200dd3d37847629921afa465aa90 # v1.14.0
+    with:
+      commit: ${{ inputs.commit }}
+      mode: ${{ inputs.mode }}
+      job: ${{ inputs.job }}
+      spec_url: ${{ inputs.spec_url }}
