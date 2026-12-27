@@ -1200,7 +1200,7 @@ class SimpleTags_Client_TagCloud
         // ST Features : Limit posts date
         if ((int)$limit_days > 0) {
             if ($post_type) {
-                $post_type = "AND post_type = '$post_type'";
+                $post_type = $wpdb->prepare("AND post_type = %s", $post_type);
             } else {
                 $post_type = '';
             }
@@ -1212,7 +1212,7 @@ class SimpleTags_Client_TagCloud
         } else {
             if ($post_type) {
                 $where .= " AND tr.object_id IN ( ";
-                $where .= "SELECT DISTINCT ID FROM $wpdb->posts AS p WHERE post_type = '$post_type'";
+                $where .= $wpdb->prepare("SELECT DISTINCT ID FROM {$wpdb->posts} AS p WHERE post_type = %s", $post_type);
                 $where .= " ) ";
                 $join_relation = true;
             }
@@ -1224,7 +1224,7 @@ class SimpleTags_Client_TagCloud
         }
 
         if (! empty($name__like)) {
-            $where .= " AND t.name LIKE '{$name__like}%'";
+            $where .= $wpdb->prepare(" AND t.name LIKE %s", $wpdb->esc_like($name__like) . '%');
         }
 
         if ('' !== $parent) {
@@ -1246,7 +1246,7 @@ class SimpleTags_Client_TagCloud
             $where .= " AND ( " . explode(' OR ', $st_terms_formatted) . " ) ";
             unset($st_term, $st_terms_formatted, $st_terms);
         } elseif (! empty($st_name__like)) {
-            $where .= " AND t.name LIKE '%{$st_name__like}%'";
+            $where .= $wpdb->prepare(" AND t.name LIKE %s", '%' . $wpdb->esc_like($st_name__like) . '%');
         }
 
         if (in_array($taxonomies[0], ['post_tag', 'category'])) {
