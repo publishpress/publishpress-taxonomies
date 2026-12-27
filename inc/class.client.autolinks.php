@@ -1224,7 +1224,14 @@ class SimpleTags_Client_Autolinks
             return $value;
         }
 
-        $field_value = maybe_unserialize($meta_cache[$meta_key][0]);
+        // Never instantiate objects from stored post meta: allowed_classes=>false blocks
+        // PHP object injection (CWE-502). Autolink custom-field sources are plain strings,
+        // so a serialized object here would only be an attack payload whose magic methods
+        // would otherwise run during this front-end render.
+        $raw_field_value = $meta_cache[$meta_key][0];
+        $field_value = is_serialized($raw_field_value)
+            ? @unserialize($raw_field_value, array('allowed_classes' => false)) // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged
+            : $raw_field_value;
         if (!is_string($field_value) || '' === trim($field_value) || filter_var($field_value, FILTER_VALIDATE_URL)) {
             return $value;
         }
